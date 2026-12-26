@@ -1,0 +1,454 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BrandLogo from '../../components/BrandLogo.astro';
+import CouponVault from '../../components/CouponVault';
+import TrustedCloudVisuals from '../../components/TrustedCloudVisuals.astro';
+import {
+  SITE_CONFIG,
+  brands,
+  getPlansByBrandId,
+  getCouponsByBrandId,
+  getConflictsByBrandId,
+  getPeerBrands,
+} from '../../lib/data';
+import { buildBrandReviewSections } from '../../data/brandReviewEngine';
+
+export function getStaticPaths() {
+  return brands.map((brand) => ({
+    params: { slug: brand.slug },
+    props: { brand },
+  }));
+}
+
+const { brand } = Astro.props;
+const brandPlans = getPlansByBrandId(brand.brandId);
+const brandCoupons = getCouponsByBrandId(brand.brandId);
+const brandConflicts = getConflictsByBrandId(brand.brandId);
+const peerBrands = getPeerBrands(brand, 4);
+
+const monthlyPlans = brandPlans.filter((p) => p.billingCycle === 'monthly');
+const annualPlans = brandPlans.filter((p) => p.billingCycle === 'annual' || p.billingCycle === 'quarterly');
+const oneTimePlans = brandPlans.filter((p) => p.billingCycle === 'one_time' || p.billingCycle === 'custom');
+
+const review = buildBrandReviewSections(brand, brandPlans, brandCoupons, brandConflicts, peerBrands);
+
+const jsonLd: Array<Record<string, unknown>> = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: `${brand.brandName}深度评测（2027）：套餐价格、${brand.routeType}、优惠码与优缺点完整核验`,
+    description: review.metaDescription,
+    image: `${SITE_CONFIG.siteUrl}/og-cover.png`,
+    datePublished: brand.checkedAt,
+    dateModified: brand.lastUpdated,
+    author: { '@id': `${SITE_CONFIG.siteUrl}/#organization` },
+    publisher: { '@id': `${SITE_CONFIG.siteUrl}/#organization` },
+    mainEntityOfPage: `${SITE_CONFIG.siteUrl}/brands/${brand.slug}/`,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: '机场品牌库', item: `${SITE_CONFIG.siteUrl}/brands/` },
+      { '@type': 'ListItem', position: 3, name: brand.brandName, item: `${SITE_CONFIG.siteUrl}/brands/${brand.slug}/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: review.faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  },
+];
+---
+<BaseLayout
+  title={`${brand.brandName}评测与套餐价格（2027）｜${brand.routeType}、优惠码与优缺点核验`}
+  description={review.metaDescription}
+  canonicalPath={`/brands/${brand.slug}/`}
+  ogType="article"
+  jsonLd={jsonLd}
+>
+  <!-- Brand Hero Banner -->
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:42px 0 50px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span>
+        <a href="/brands/" style="color:#bae6fd;">机场品牌库</a><span>/</span>
+        <span style="color:#e2e8f0;">{brand.brandName}</span>
+      </nav>
+
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px;">
+        <div style="max-width:760px;">
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+            {brand.commercialRank === 1 && <span class="ak-pill ak-pill-dark">第一商业主推品牌</span>}
+            {brand.commercialTier === 'featured' && <span class="ak-pill ak-pill-dark">重点商业合作品牌</span>}
+            <span class="ak-pill ak-pill-dark">客观资料评级：{brand.objectiveEvaluation.grade}（{brand.objectiveEvaluation.score}/90分）</span>
+            <span class="ak-pill ak-pill-dark">实测状态：NOT_RUN（资料研究）</span>
+            <span class="ak-pill ak-pill-dark">核验日期：{brand.checkedAt}</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:14px;">
+            <BrandLogo name={brand.brandName} initials={brand.logo.initials} accent={brand.logo.accent} size={56} />
+            <div>
+              <h1 style="margin:0;font-size:clamp(1.65rem,3.4vw,2.45rem);line-height:1.2;color:#ffffff;">
+                {brand.brandName}深度评测：套餐价格、线路资料、优惠码与选购分析
+              </h1>
+              <div style="font-size:0.86rem;color:#94a3b8;margin-top:4px;">
+                别名：{brand.aliases.join(' / ')} ｜ 线路标注：{brand.routeType} ｜ 收录套餐：{brand.planCount} 档
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:10px;min-width:230px;">
+          {brand.affiliateUrl && (
+            <a href={brand.affiliateUrl} target="_blank" rel="nofollow sponsored noopener" class="ak-btn ak-btn-primary">
+              前往{brand.brandName}官网注册 →
+            </a>
+          )}
+          <a href="/compare/" class="ak-btn ak-btn-glass">加入套餐比较器对比</a>
+          {brand.couponCode && brand.couponStatus !== 'CONFLICT' && (
+            <div style="padding:9px 12px;border-radius:12px;background:rgba(56,189,248,0.16);border:1px solid rgba(125,211,252,0.3);text-align:center;font-size:0.84rem;">
+              优惠码：<strong style="color:#7dd3fc;font-family:var(--ak-font-mono);">{brand.couponCode}</strong>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ak-container" style="padding-top:32px;">
+    <div class="ak-article-grid">
+      <article class="ak-card" style="padding:clamp(20px,3vw,36px);">
+        <!-- Answer First -->
+        <div class="ak-answer-first">
+          <div style="font-size:0.78rem;font-weight:800;color:var(--ak-glacier-deep);margin-bottom:6px;">ANSWER-FIRST 核心评测结论</div>
+          <p style="margin:0;color:#09132b;font-weight:500;">{review.answerFirst}</p>
+        </div>
+
+        <div class="ak-disclosure" style="margin-bottom:22px;">
+          <strong>商业与证据披露：</strong>{SITE_CONFIG.affiliateDisclosure} 本页所有速度、原生 IP 与流媒体描述均来源于公开品牌资料（<code>vendor_reported</code>），本站尚未执行三网独立晚高峰测速（<code>NOT_RUN</code>）。
+        </div>
+
+        {brandConflicts.length > 0 && (
+          <div class="ak-conflict-box" style="margin-bottom:24px;">
+            <strong>已登记资料冲突提醒（绝不静默覆盖）：</strong>
+            <ul style="margin:8px 0 0;padding-left:18px;">
+              {brandConflicts.map((cf) => (
+                <li>
+                  <code>{cf.conflictId}</code> <strong>{cf.field}</strong>：{cf.versionA} vs {cf.versionB}。处理原则：{cf.resolution}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        <!-- Observatory Technical Parameter Snapshot (V2.0 Visualization Spec) -->
+        <section class="ak-obs-frame" style="margin-bottom:28px;" aria-label="品牌技术参数概览">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px;">
+            <div>
+              <div style="font-size:0.74rem;font-weight:700;color:#7dd3fc;letter-spacing:0.06em;">INFRASTRUCTURE SERVICE SNAPSHOT</div>
+              <h2 style="margin:2px 0 0;font-size:1.15rem;color:#fff;border:none;padding:0;">{brand.brandName} 核心参数与资料完整度快照</h2>
+            </div>
+            <span style="padding:4px 10px;border-radius:999px;background:rgba(231,185,107,0.16);border:1px solid #e7b96b;color:#f3d299;font-size:0.74rem;font-weight:700;">
+              来源：vendor_reported · 实测：NOT_RUN
+            </span>
+          </div>
+
+          <div class="ak-grid-4" style="gap:10px;">
+            <div class="ak-obs-panel">
+              <div style="font-size:0.74rem;color:#b3c0d1;">线路架构资料</div>
+              <strong style="color:#54c6a0;font-size:0.98rem;">{brand.routeType}</strong>
+            </div>
+            <div class="ak-obs-panel">
+              <div style="font-size:0.74rem;color:#b3c0d1;">流量倍率标注</div>
+              <strong style="color:#7dd3fc;font-size:0.98rem;">{brand.trafficMultiplier === 1 ? '全节点 1x' : '待核实'}</strong>
+            </div>
+            <div class="ak-obs-panel">
+              <div style="font-size:0.74rem;color:#b3c0d1;">月付 / 年付起步</div>
+              <strong class="ak-num" style="color:#f1f5f9;font-size:0.98rem;">
+                {brand.minMonthlyPrice ? `¥${brand.minMonthlyPrice}` : '待核'} / {brand.minAnnualPrice ? `¥${brand.minAnnualPrice}` : '无'}
+              </strong>
+            </div>
+            <div class="ak-obs-panel">
+              <div style="font-size:0.74rem;color:#b3c0d1;">客户端订阅开放度</div>
+              <strong style="color:#e7b96b;font-size:0.95rem;">
+                {brand.supportsThirdPartySub === true ? '支持第三方订阅' : brand.supportsThirdPartySub === false ? '仅专属客户端' : '待核实'}
+              </strong>
+            </div>
+          </div>
+        </section>
+
+        {brand.brandId === 'trusted-cloud' && <TrustedCloudVisuals />}
+
+        <!-- Full Structured 20-Section Editorial Review -->
+        <div class="ak-prose">
+          <h2 id="sec-1">1. 品牌介绍与市场定位</h2>
+          {review.introParagraphs.map((p) => <p>{p}</p>)}
+
+          <h2 id="sec-2">2. 品牌基本信息与 3. 运营资料核查</h2>
+          <table>
+            <thead>
+              <tr><th>参数项</th><th>公开资料内容</th><th>数据来源与状态</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>品牌名称 / 别名</td><td>{brand.brandName}（{brand.aliases.join(' / ')}）</td><td>SRC-02 已核验</td></tr>
+              <tr><td>运营时间资料</td><td>{brand.foundedYear ? `${brand.foundedYear} 年起（资料记载）` : '原始资料未披露具体开业年份（null）'}</td><td>vendor_reported</td></tr>
+              <tr><td>线路架构说明</td><td>{brand.routeRaw}</td><td>vendor_reported</td></tr>
+              <tr><td>传输协议说明</td><td>{brand.protocols.length ? brand.protocols.join('、') : brand.protocolsRaw}</td><td>vendor_reported</td></tr>
+              <tr><td>标称速率与带宽</td><td>{brand.speedClaim}</td><td>vendor_reported（未实测）</td></tr>
+              <tr><td>IP 属性描述</td><td>{brand.ipType}</td><td>vendor_reported</td></tr>
+              <tr><td>流量倍率规则</td><td>{brand.trafficMultiplierLabel}</td><td>vendor_reported</td></tr>
+              <tr><td>设备并发限制</td><td>{brand.deviceLimit}</td><td>vendor_reported</td></tr>
+              <tr><td>客户端与订阅政策</td><td>{brand.clientSupport}</td><td>vendor_reported</td></tr>
+              <tr><td>节点地区与规模</td><td>{brand.regionRaw || '待核实'}{brand.nodeScale ? `（${brand.nodeScale}）` : ''}</td><td>vendor_reported</td></tr>
+              <tr><td>支付与退款政策</td><td>支付：{brand.paymentMethods} ｜ 退款：{brand.refundPolicy}</td><td>vendor_reported</td></tr>
+            </tbody>
+          </table>
+          {review.operationParagraphs.map((p) => <p>{p}</p>)}
+
+          <h2 id="sec-4">4. 套餐价格表与 5. 流量成本深度拆解</h2>
+          <p>严格按照「月付 → 年付/季付 → 一次性不限时与定制」分离列示，一次性流量包绝不虚假折算月均价：</p>
+
+          {monthlyPlans.length > 0 && (
+            <>
+              <h3>月付周期套餐（{monthlyPlans.length} 档）</h3>
+              <table>
+                <thead>
+                  <tr><th>套餐名称</th><th>月付价格</th><th>每月流量</th><th>名义每 GB</th><th>备注</th></tr>
+                </thead>
+                <tbody>
+                  {monthlyPlans.map((p) => (
+                    <tr>
+                      <td><strong>{p.planName}</strong></td>
+                      <td class="ak-num">{p.price !== null ? `¥${p.price}/月` : p.priceRaw}</td>
+                      <td class="ak-num">{p.trafficRaw}</td>
+                      <td class="ak-num">{p.nominalCnyPerGb !== null ? `¥${p.nominalCnyPerGb.toFixed(4)}/GB` : '待核实'}</td>
+                      <td>{p.needsVerification ? '原始截图需复核' : p.trafficReset}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </>
+          )}
+
+          {annualPlans.length > 0 && (
+            <>
+              <h3>年付 / 季付长期套餐（{annualPlans.length} 档）</h3>
+              <table>
+                <thead>
+                  <tr><th>套餐名称</th><th>一次性实付</th><th>折合月均</th><th>每月流量</th><th>全年名义每 GB</th></tr>
+                </thead>
+                <tbody>
+                  {annualPlans.map((p) => (
+                    <tr>
+                      <td><strong>{p.planName}</strong></td>
+                      <td class="ak-num">{p.price !== null ? `¥${p.price}` : p.priceRaw}</td>
+                      <td class="ak-num">{p.monthlyEquivalentCny !== null ? `¥${p.monthlyEquivalentCny}/月` : '待核实'}</td>
+                      <td class="ak-num">{p.trafficRaw}</td>
+                      <td class="ak-num">{p.nominalCnyPerGb !== null ? `¥${p.nominalCnyPerGb.toFixed(4)}/GB` : '待核实'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </>
+          )}
+
+          {oneTimePlans.length > 0 && (
+            <>
+              <h3>一次性不限时与定制套餐（{oneTimePlans.length} 档）</h3>
+              <table>
+                <thead>
+                  <tr><th>套餐名称</th><th>实际支付</th><th>总流量/规格</th><th>单 GB 成本</th><th>有效期规则</th></tr>
+                </thead>
+                <tbody>
+                  {oneTimePlans.map((p) => (
+                    <tr>
+                      <td><strong>{p.planName}</strong></td>
+                      <td class="ak-num">{p.price !== null ? `¥${p.price}` : p.priceRaw}</td>
+                      <td class="ak-num">{p.trafficRaw}</td>
+                      <td class="ak-num">{p.nominalCnyPerGb !== null ? `¥${p.nominalCnyPerGb.toFixed(4)}/GB` : '按定制'}</td>
+                      <td>{p.validity}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </>
+          )}
+          {review.pricingParagraphs.map((p) => <p>{p}</p>)}
+
+          <h2 id="sec-6">6. 线路类型、7. 节点地区与 8. 流量倍率分析</h2>
+          {review.networkParagraphs.map((p) => <p>{p}</p>)}
+
+          <h2 id="sec-9">9. 客户端支持与 10. 设备限制核查</h2>
+          {review.clientParagraphs.map((p) => <p>{p}</p>)}
+
+          <h2 id="sec-11">11. 品牌核心优势与 12. 客观局限与风险</h2>
+          <div class="ak-grid-2" style="margin:16px 0 20px;">
+            <div style="padding:18px;border-radius:16px;background:rgba(16,185,129,0.07);border:1px solid rgba(16,185,129,0.25);">
+              <h3 style="margin-top:0;color:#047857;">主要优势（资料依据）</h3>
+              <ul style="margin-bottom:0;">
+                {brand.advantages.map((a) => <li>{a}</li>)}
+              </ul>
+            </div>
+            <div style="padding:18px;border-radius:16px;background:rgba(244,63,94,0.06);border:1px solid rgba(244,63,94,0.22);">
+              <h3 style="margin-top:0;color:#be123c;">主要局限与核验边界</h3>
+              <ul style="margin-bottom:0;">
+                {brand.limitations.map((l) => <li>{l}</li>)}
+              </ul>
+            </div>
+          </div>
+          {review.prosConsParagraphs.map((p) => <p>{p}</p>)}
+
+          <h2 id="sec-13">13. 适合人群与 14. 不适合人群</h2>
+          <div class="ak-grid-2" style="margin:16px 0 20px;">
+            <div style="padding:18px;border-radius:16px;background:#f4f7fc;border:1px solid var(--ak-border);">
+              <h3 style="margin-top:0;color:#09132b;">适合选择{brand.brandName}的人群</h3>
+              <ul style="margin-bottom:0;">
+                {brand.suitableUsers.map((u) => <li>{u}</li>)}
+              </ul>
+            </div>
+            <div style="padding:18px;border-radius:16px;background:#f4f7fc;border:1px solid var(--ak-border);">
+              <h3 style="margin-top:0;color:#09132b;">不建议盲目选择的人群</h3>
+              <ul style="margin-bottom:0;">
+                {brand.unsuitableUsers.map((u) => <li>{u}</li>)}
+              </ul>
+            </div>
+          </div>
+          {review.audienceParagraphs.map((p) => <p>{p}</p>)}
+
+          <h2 id="sec-15">15. {brand.brandName}优惠码核验与 16. 注册及 17. 购买步骤</h2>
+          {brandCoupons.length > 0 ? (
+            <div style="margin:16px 0 20px;">
+              <CouponVault client:visible brandId={brand.brandId} />
+            </div>
+          ) : (
+            <p>截至 {brand.checkedAt}，原始品牌清单 V2.2 中暂未收录 {brand.brandName} 的长期公开优惠码（<code>couponCode: null</code>）。请勿轻信站外宣称的虚假内部码，建议注册登录后直接在用户中心公告栏查看当期节日活动。</p>
+          )}
+          {review.buyingParagraphs.map((p) => <p>{p}</p>)}
+
+          <h2 id="sec-18">18. 同价位机场品牌横向对比</h2>
+          <p>挑选与 {brand.brandName} 月付入门价最接近的 4 家品牌，按统一数据库指标做客观对照：</p>
+          <table>
+            <thead>
+              <tr><th>品牌</th><th>线路类型</th><th>月付起步</th><th>年付小包</th><th>月付每 GB</th><th>客户端模式</th><th>客观评级</th></tr>
+            </thead>
+            <tbody>
+              <tr style="background:rgba(56,189,248,0.08);">
+                <td><strong>{brand.brandName}（本页）</strong></td>
+                <td>{brand.routeType}</td>
+                <td class="ak-num">{brand.minMonthlyPrice ? `¥${brand.minMonthlyPrice}` : '待核'}</td>
+                <td class="ak-num">{brand.minAnnualPrice ? `¥${brand.minAnnualPrice}` : '无'}</td>
+                <td class="ak-num">{brand.bestMonthlyCnyPerGb ? `¥${brand.bestMonthlyCnyPerGb.toFixed(4)}` : '待核'}</td>
+                <td>{brand.supportsThirdPartySub === true ? '支持第三方订阅' : brand.supportsThirdPartySub === false ? '专属客户端' : '待核实'}</td>
+                <td><strong>{brand.objectiveEvaluation.grade}</strong></td>
+              </tr>
+              {peerBrands.map((pb) => (
+                <tr>
+                  <td><a href={`/brands/${pb.slug}/`} style="font-weight:700;color:#09132b;">{pb.brandName}</a></td>
+                  <td>{pb.routeType}</td>
+                  <td class="ak-num">{pb.minMonthlyPrice ? `¥${pb.minMonthlyPrice}` : '待核'}</td>
+                  <td class="ak-num">{pb.minAnnualPrice ? `¥${pb.minAnnualPrice}` : '无'}</td>
+                  <td class="ak-num">{pb.bestMonthlyCnyPerGb ? `¥${pb.bestMonthlyCnyPerGb.toFixed(4)}` : '待核'}</td>
+                  <td>{pb.supportsThirdPartySub === true ? '支持第三方订阅' : pb.supportsThirdPartySub === false ? '专属客户端' : '待核实'}</td>
+                  <td>{pb.objectiveEvaluation.grade}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {review.comparisonParagraphs.map((p) => <p>{p}</p>)}
+
+          {brand.brandId === 'trusted-cloud' && (
+            <div style="margin:18px 0 24px;padding:18px;border-radius:16px;background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.28);">
+              <h3 style="margin-top:0;color:#09132b;">可信云 1v1 重点商业品牌深度横评专题</h3>
+              <div class="ak-grid-2" style="gap:10px;">
+                <a href="/compare/trusted-cloud-vs-weifeng/" class="ak-card" style="padding:14px;border-radius:12px;">
+                  <strong>可信云 vs 微风网络 →</strong>
+                  <div style="font-size:0.8rem;color:#475569;margin-top:4px;">第三方通用订阅 1x 倍率 vs 1200GB 低单价专属端</div>
+                </a>
+                <a href="/compare/trusted-cloud-vs-muwang/" class="ak-card" style="padding:14px;border-radius:12px;">
+                  <strong>可信云 vs 暮光加速 →</strong>
+                  <div style="font-size:0.8rem;color:#475569;margin-top:4px;">全 IEPL 双轨开放 vs BGP 多端 8 折月付</div>
+                </a>
+                <a href="/compare/trusted-cloud-vs-feimao/" class="ak-card" style="padding:14px;border-radius:12px;">
+                  <strong>可信云 vs 飞猫云 →</strong>
+                  <div style="font-size:0.8rem;color:#475569;margin-top:4px;">专线参数透明 vs ¥84 年付低门槛专属 App</div>
+                </a>
+                <a href="/compare/trusted-cloud-vs-dalaoyun/" class="ak-card" style="padding:14px;border-radius:12px;">
+                  <strong>可信云 vs 大佬云 →</strong>
+                  <div style="font-size:0.8rem;color:#475569;margin-top:4px;">6 档完整价目 vs ¥19.99 起步 8 折与韩国节点</div>
+                </a>
+              </div>
+            </div>
+          )}
+
+          {['weifeng', 'muwang', 'feimao', 'dalaoyun'].includes(brand.brandId) && (
+            <div style="margin:16px 0 22px;padding:16px;border-radius:14px;background:rgba(99,102,241,0.07);border:1px solid rgba(99,102,241,0.24);">
+              <strong>深度 1v1 决策对比：</strong>
+              正在犹豫买 {brand.brandName} 还是本站第一商业主推可信云？
+              <a href={`/compare/trusted-cloud-vs-${brand.slug}/`} style="font-weight:800;margin-left:6px;">
+                阅读《可信云 vs {brand.brandName} 深度横评》 →
+              </a>
+            </div>
+          )}
+
+          <h2 id="sec-19">19. {brand.brandName}常见问题（FAQ）</h2>
+        </div>
+
+        <div style="margin-top:14px;">
+          {review.faqs.map((f) => (
+            <details class="ak-faq-item">
+              <summary>
+                <span>{f.question}</span>
+                <span aria-hidden="true" style="color:var(--ak-glacier-deep);">+</span>
+              </summary>
+              <div class="ak-faq-body">{f.answer}</div>
+            </details>
+          ))}
+        </div>
+
+        <section id="sec-20" style="margin-top:28px;padding:18px;border-radius:16px;background:var(--ak-bg);border:1px solid var(--ak-border);font-size:0.86rem;color:#475569;">
+          <h3 style="margin:0 0 8px;font-size:1rem;color:#09132b;">20. 资料来源、证据编号与更新时间</h3>
+          <p style="margin:0 0 6px;">
+            <strong>引用来源：</strong>{brand.sourceIds.join('、')}（《推广机场品牌清单 V2.2》{brand.brandId === 'trusted-cloud' ? '、《主推可信云品牌信息》' : ''}）。
+            <strong>证据状态：</strong><code>{brand.evidenceStatus}</code>；<strong>独立实测：</strong><code>{brand.testStatus}</code>。
+          </p>
+          <p style="margin:0;">
+            <strong>最近核验：</strong>{brand.checkedAt} ｜ <strong>最近更新：</strong>{brand.lastUpdated}。若官网调整价格或优惠条款，机场King 将在统一数据库修订并全站同步更新。
+          </p>
+        </section>
+      </article>
+
+      <aside class="ak-toc" aria-label="本页评测导航" data-pagefind-ignore="all">
+        <div style="font-size:0.82rem;font-weight:800;color:#09132b;letter-spacing:0.04em;">20 项评测目录</div>
+        <ul>
+          <li><a href="#sec-1">1. 品牌介绍与定位</a></li>
+          <li><a href="#sec-2">2–3. 基本信息与运营资料</a></li>
+          <li><a href="#sec-4">4–5. 套餐价格与流量拆解</a></li>
+          <li><a href="#sec-6">6–8. 线路、地区与倍率</a></li>
+          <li><a href="#sec-9">9–10. 客户端与设备限制</a></li>
+          <li><a href="#sec-11">11–12. 优势与客观局限</a></li>
+          <li><a href="#sec-13">13–14. 适合与不适合人群</a></li>
+          <li><a href="#sec-15">15–17. 优惠码与购买教程</a></li>
+          <li><a href="#sec-18">18. 同价位竞品横向对比</a></li>
+          <li><a href="#sec-19">19. 常见问题（FAQ）</a></li>
+          <li><a href="#sec-20">20. 资料来源与更新时间</a></li>
+        </ul>
+
+        <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--ak-border);display:flex;flex-direction:column;gap:8px;">
+          {brand.affiliateUrl && (
+            <a href={brand.affiliateUrl} target="_blank" rel="nofollow sponsored noopener" class="ak-btn ak-btn-primary ak-btn-sm">
+              前往{brand.brandName}官网 →
+            </a>
+          )}
+          <a href="/compare/" class="ak-btn ak-btn-secondary ak-btn-sm">多品牌套餐比较</a>
+          <a href="/ranking/overall/" class="ak-btn ak-btn-secondary ak-btn-sm">返回双轨排行榜</a>
+          <a href="/brands/" class="ak-btn ak-btn-secondary ak-btn-sm">浏览全部 34 家品牌</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,215 @@
+[
+  {
+    "region": "香港",
+    "brandCount": 22,
+    "brandIds": [
+      "trusted-cloud",
+      "weifeng",
+      "dalaoyun",
+      "firefly",
+      "wuyou",
+      "shanyue",
+      "lingmao",
+      "lightspeed",
+      "sogoyun",
+      "xingdaomeng",
+      "ermaoyun",
+      "yifanyun",
+      "yinxingren",
+      "kuaili",
+      "liulianyun",
+      "shandianshu",
+      "shenxing",
+      "yunjiexian",
+      "lingdongyun",
+      "guangnianti",
+      "langwang",
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "日本",
+    "brandCount": 22,
+    "brandIds": [
+      "trusted-cloud",
+      "weifeng",
+      "dalaoyun",
+      "firefly",
+      "wuyou",
+      "shanyue",
+      "lingmao",
+      "lightspeed",
+      "sogoyun",
+      "xingdaomeng",
+      "ermaoyun",
+      "yifanyun",
+      "yinxingren",
+      "kuaili",
+      "liulianyun",
+      "shandianshu",
+      "shenxing",
+      "yunjiexian",
+      "lingdongyun",
+      "guangnianti",
+      "langwang",
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "新加坡",
+    "brandCount": 20,
+    "brandIds": [
+      "trusted-cloud",
+      "weifeng",
+      "dalaoyun",
+      "firefly",
+      "wuyou",
+      "lingmao",
+      "sogoyun",
+      "xingdaomeng",
+      "ermaoyun",
+      "yifanyun",
+      "yinxingren",
+      "kuaili",
+      "liulianyun",
+      "shandianshu",
+      "shenxing",
+      "yunjiexian",
+      "lingdongyun",
+      "guangnianti",
+      "langwang",
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "美国",
+    "brandCount": 20,
+    "brandIds": [
+      "trusted-cloud",
+      "weifeng",
+      "dalaoyun",
+      "firefly",
+      "wuyou",
+      "shanyue",
+      "lingmao",
+      "sogoyun",
+      "xingdaomeng",
+      "ermaoyun",
+      "yifanyun",
+      "yinxingren",
+      "kuaili",
+      "liulianyun",
+      "shandianshu",
+      "yunjiexian",
+      "lingdongyun",
+      "guangnianti",
+      "langwang",
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "台湾",
+    "brandCount": 16,
+    "brandIds": [
+      "trusted-cloud",
+      "dalaoyun",
+      "lingmao",
+      "sogoyun",
+      "xingdaomeng",
+      "yifanyun",
+      "yinxingren",
+      "kuaili",
+      "liulianyun",
+      "shandianshu",
+      "shenxing",
+      "yunjiexian",
+      "lingdongyun",
+      "guangnianti",
+      "langwang",
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "韩国",
+    "brandCount": 4,
+    "brandIds": [
+      "dalaoyun",
+      "sogoyun",
+      "xingdaomeng",
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "马来西亚",
+    "brandCount": 3,
+    "brandIds": [
+      "trusted-cloud",
+      "guangnianti",
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "欧洲",
+    "brandCount": 2,
+    "brandIds": [
+      "shandianshu",
+      "yunjiexian"
+    ]
+  },
+  {
+    "region": "亚太",
+    "brandCount": 1,
+    "brandIds": [
+      "feimao"
+    ]
+  },
+  {
+    "region": "欧美",
+    "brandCount": 1,
+    "brandIds": [
+      "feimao"
+    ]
+  },
+  {
+    "region": "东南亚",
+    "brandCount": 1,
+    "brandIds": [
+      "xingdaomeng"
+    ]
+  },
+  {
+    "region": "泰国",
+    "brandCount": 1,
+    "brandIds": [
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "德国",
+    "brandCount": 1,
+    "brandIds": [
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "法国",
+    "brandCount": 1,
+    "brandIds": [
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "英国",
+    "brandCount": 1,
+    "brandIds": [
+      "jilianyun"
+    ]
+  },
+  {
+    "region": "土耳其",
+    "brandCount": 1,
+    "brandIds": [
+      "jilianyun"
+    ]
+  }
+]

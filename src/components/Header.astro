@@ -1,0 +1,126 @@
+---
+import { PRIMARY_NAV } from '../data/navigation';
+
+export interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+---
+<header class="ak-header" data-pagefind-ignore="all">
+  <div class="ak-container ak-header-inner">
+    <a href="/" class="ak-brand" aria-label="机场King 首页">
+      <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="hdr-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#09132B" />
+            <stop offset="55%" stop-color="#1E3A8A" />
+            <stop offset="100%" stop-color="#6366F1" />
+          </linearGradient>
+          <linearGradient id="hdr-crown" x1="14" y1="16" x2="50" y2="48" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#7DD3FC" />
+            <stop offset="55%" stop-color="#38BDF8" />
+            <stop offset="100%" stop-color="#C4B5FD" />
+          </linearGradient>
+        </defs>
+        <rect width="64" height="64" rx="16" fill="url(#hdr-bg)" />
+        <path d="M15 43L19 23L27 31L32 18L37 31L45 23L49 43H15Z" fill="url(#hdr-crown)" fill-opacity="0.22" stroke="url(#hdr-crown)" stroke-width="2.6" stroke-linejoin="round" />
+        <circle cx="19" cy="22" r="3" fill="#7DD3FC" />
+        <circle cx="32" cy="17" r="3.4" fill="#F8FAFC" />
+        <circle cx="45" cy="22" r="3" fill="#C4B5FD" />
+        <rect x="17" y="45" width="30" height="3.5" rx="1.75" fill="url(#hdr-crown)" />
+      </svg>
+      <span class="ak-brand-title">
+        <span class="ak-brand-zh">机场King</span>
+        <span class="ak-brand-en">AIRPORT KING</span>
+      </span>
+    </a>
+
+    <nav class="ak-nav-desktop" aria-label="主导航">
+      {PRIMARY_NAV.map((item) => {
+        const isActive = item.href === '/' ? currentPath === '/' : currentPath.startsWith(item.href);
+        return (
+          <div class="ak-nav-item">
+            <a href={item.href} class:list={['ak-nav-link', { active: isActive }]}>
+              {item.label}
+              {item.children && (
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              )}
+            </a>
+            {item.children && (
+              <div class="ak-nav-dropdown">
+                {item.children.map((child) => (
+                  <a href={child.href} class="ak-dropdown-link">
+                    <strong>{child.label}</strong>
+                    <span>{child.desc}</span>
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </nav>
+
+    <div class="ak-header-actions">
+      <button type="button" class="ak-icon-btn" id="ak-search-trigger" aria-label="打开全站搜索">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8" />
+          <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>搜索</span>
+      </button>
+      <button
+        type="button"
+        class="ak-icon-btn ak-mobile-toggle"
+        id="ak-mobile-menu-btn"
+        aria-label="展开移动端导航菜单"
+        aria-expanded="false"
+        aria-controls="ak-mobile-drawer"
+      >
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="ak-mobile-drawer" id="ak-mobile-drawer" aria-label="移动端导航">
+    {PRIMARY_NAV.map((item) => (
+      <div class="ak-mobile-group">
+        <a href={item.href} class="ak-mobile-group-head">
+          <span>{item.label}</span>
+          <span style="font-size:0.78rem;color:#0284c7;">进入栏目 →</span>
+        </a>
+        {item.children && (
+          <div class="ak-mobile-sublinks">
+            {item.children.map((child) => (
+              <a href={child.href}>{child.label}</a>
+            ))}
+          </div>
+        )}
+      </div>
+    ))}
+  </div>
+</header>
+
+<script is:inline>
+  (function () {
+    const menuBtn = document.getElementById('ak-mobile-menu-btn');
+    const drawer = document.getElementById('ak-mobile-drawer');
+    if (menuBtn && drawer) {
+      menuBtn.addEventListener('click', function () {
+        const isOpen = drawer.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+    const searchBtn = document.getElementById('ak-search-trigger');
+    if (searchBtn) {
+      searchBtn.addEventListener('click', function () {
+        window.dispatchEvent(new CustomEvent('ak:open-search'));
+      });
+    }
+  })();
+</script>

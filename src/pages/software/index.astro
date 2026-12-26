@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { knowledgeExtensions } from '../../lib/data';
+
+const tasks = knowledgeExtensions.softwareTasks;
+const domains = Array.from(new Set(tasks.map((t) => t.domain)));
+---
+<BaseLayout
+  title="实用软件工具与操作任务百科（50项高频问题解答）"
+  description="基于《通用软件工具与实用教程大全 V1.0》整理 Windows、macOS、网络客户端、开发者、浏览器与开源软件 50 项真实任务直答清单。"
+  canonicalPath="/software/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">软件工具教程</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">PRACTICAL SOFTWARE TASKS · {tasks.length} 项任务</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.5rem);color:#ffffff;">实用软件工具与网络排错任务速查库</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        聚焦读者高频实操问题（含 Clash/Mihomo/Shadowrocket 辨识与日志排错、浏览器 DevTools 耗时分析、Pagefind 检索与系统设置），提供直接答案与前置检查方向。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      {domains.map((dom) => (
+        <div class="ak-card" style="margin-bottom:24px;">
+          <h2 style="margin:0 0 14px;font-size:1.2rem;color:#09132b;">{dom}</h2>
+          <div class="ak-table-wrap">
+            <table class="ak-table">
+              <thead>
+                <tr><th>编号</th><th>涉及工具</th><th>核心实操问题</th><th>直接答案摘要</th></tr>
+              </thead>
+              <tbody>
+                {tasks
+                  .filter((t) => t.domain === dom)
+                  .map((t) => (
+                    <tr>
+                      <td><code>{t.taskId}</code></td>
+                      <td><strong>{t.toolName}</strong></td>
+                      <td>{t.question}</td>
+                      <td style="font-size:0.84rem;">{t.directAnswer}</td>
+                    </tr>
+                  ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

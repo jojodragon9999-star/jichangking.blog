@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '../../lib/data';
+---
+<BaseLayout
+  title="隐私保护、本地计算与推广披露政策"
+  description="说明机场King 的零私人订阅收集原则、本地消费工具计算机制、商业推广关系披露及外部链接边界。"
+  canonicalPath="/privacy/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">隐私与披露</span>
+      </nav>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.5rem);color:#ffffff;">隐私保护与商业推广披露政策</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:760px;">最后更新：{SITE_CONFIG.updatedAt}</p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-card ak-prose" style="max-width:920px;">
+        <h2>1. 不收集私人订阅与账户凭据</h2>
+        <p>机场King 提供的 6 款消费决策工具（套餐比较器、预算选择器、流量倍率计算器、每 GB 性价比计算器、优惠码助手与新手机场选择器）全部在您的浏览器本地执行纯前端运算，不上传用户输入，也不要求提交任何订阅链接、账号密码或支付信息。</p>
+        <h2>2. 站内全文搜索机制</h2>
+        <p>本站采用 Pagefind 静态本地分片索引，搜索词在浏览器本地完成匹配，不向第三方搜索广告服务发送用户查询记录。</p>
+        <h2>3. 商业推广与免责声明</h2>
+        <p>{SITE_CONFIG.affiliateDisclosure} 本站不运营任何机场节点服务，不代表任何第三方服务商作出速度、解锁或退款保证。请用户在遵守当地适用法律法规及服务平台条款的前提下理性消费。</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

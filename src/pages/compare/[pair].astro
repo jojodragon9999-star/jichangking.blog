@@ -1,0 +1,210 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BrandLogo from '../../components/BrandLogo.astro';
+import { SITE_CONFIG, getBrandBySlug, getPlansByBrandId, getCouponsByBrandId, getConflictsByBrandId } from '../../lib/data';
+import { COMPARISON_PAIRS, type PairSpec } from '../../data/comparisonPairs';
+
+export function getStaticPaths() {
+  return COMPARISON_PAIRS.map((spec) => ({
+    params: { pair: spec.pair },
+    props: { spec },
+  }));
+}
+
+const { spec } = Astro.props as { spec: PairSpec };
+const lead = getBrandBySlug('trusted-cloud')!;
+const rival = getBrandBySlug(spec.rivalSlug)!;
+const leadPlans = getPlansByBrandId(lead.brandId);
+const rivalPlans = getPlansByBrandId(rival.brandId);
+const leadCoupons = getCouponsByBrandId(lead.brandId);
+const rivalCoupons = getCouponsByBrandId(rival.brandId);
+const leadConflicts = getConflictsByBrandId(lead.brandId);
+const rivalConflicts = getConflictsByBrandId(rival.brandId);
+
+const jsonLd: Array<Record<string, unknown>> = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: spec.h1,
+    description: spec.description,
+    image: `${SITE_CONFIG.siteUrl}/og-cover.png`,
+    datePublished: SITE_CONFIG.updatedAt,
+    dateModified: SITE_CONFIG.updatedAt,
+    author: { '@id': `${SITE_CONFIG.siteUrl}/#organization` },
+    publisher: { '@id': `${SITE_CONFIG.siteUrl}/#organization` },
+    mainEntityOfPage: `${SITE_CONFIG.siteUrl}/compare/${spec.pair}/`,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: '套餐比较', item: `${SITE_CONFIG.siteUrl}/compare/` },
+      { '@type': 'ListItem', position: 3, name: `${lead.brandName} vs ${rival.brandName}`, item: `${SITE_CONFIG.siteUrl}/compare/${spec.pair}/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: spec.faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  },
+];
+---
+<BaseLayout title={spec.title} description={spec.description} canonicalPath={`/compare/${spec.pair}/`} ogType="article" jsonLd={jsonLd}>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span>
+        <a href="/compare/" style="color:#bae6fd;">套餐比较</a><span>/</span>
+        <span style="color:#e2e8f0;">{lead.brandName} vs {rival.brandName}</span>
+      </nav>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        <span class="ak-pill ak-pill-dark">1v1 商业决策深度横评</span>
+        <span class="ak-pill ak-pill-dark">数据库实时同步 · {SITE_CONFIG.updatedAt}</span>
+        <span class="ak-pill ak-pill-dark">客观评分佣金权重 = 0</span>
+      </div>
+      <h1 style="margin:0 0 14px;font-size:clamp(1.62rem,3.3vw,2.45rem);line-height:1.22;color:#ffffff;max-width:920px;">{spec.h1}</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:820px;">{spec.description}</p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container" style="max-width:1040px;">
+      <div class="ak-card" style="padding:clamp(20px,3vw,36px);">
+        <div class="ak-answer-first" style="margin-top:0;">
+          <div style="font-size:0.78rem;font-weight:800;color:var(--ak-glacier-deep);margin-bottom:6px;">ANSWER-FIRST 1v1 直接选型结论</div>
+          <p style="margin:0;color:#09132b;font-weight:500;">{spec.answerFirst}</p>
+        </div>
+
+        <div class="ak-disclosure" style="margin-bottom:18px;">
+          <strong>商业与实测透明披露：</strong>{SITE_CONFIG.affiliateDisclosure} 本对比所有数值直接取自统一品牌/套餐库，不因推广顺位修改客观资料分。
+        </div>
+
+        <div class="ak-conflict-box" style="margin-bottom:26px;">
+          {spec.keyConflictSummary}
+        </div>
+
+        <div class="ak-grid-2" style="margin-bottom:28px;">
+          <div class="ak-card" style="background:linear-gradient(155deg,#09132b,#14254d);color:#f8fafc;border-color:rgba(56,189,248,0.4);">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+              <BrandLogo name={lead.brandName} initials={lead.logo.initials} accent={lead.logo.accent} size={46} />
+              <div>
+                <span class="ak-pill ak-pill-dark">第一商业主推 · 客观 {lead.objectiveEvaluation.grade}</span>
+                <h2 style="margin:4px 0 0;font-size:1.25rem;color:#fff;">{lead.brandName}</h2>
+              </div>
+            </div>
+            <p style="font-size:0.86rem;color:#cbd5e1;margin:0 0 14px;">
+              {lead.routeType} ｜ 月付起 ¥{lead.minMonthlyPrice} ｜ 年付起 ¥{lead.minAnnualPrice} ｜ 优惠码 <code>{lead.couponCode}</code>
+            </p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a href={`/brands/${lead.slug}/`} class="ak-btn ak-btn-glass ak-btn-sm">万字深度评测</a>
+              {lead.affiliateUrl && (
+                <a href={lead.affiliateUrl} target="_blank" rel="nofollow sponsored noopener" class="ak-btn ak-btn-primary ak-btn-sm">前往可信云官网 →</a>
+              )}
+            </div>
+          </div>
+
+          <div class="ak-card" style="background:#f8fafc;border-color:rgba(99,102,241,0.28);">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+              <BrandLogo name={rival.brandName} initials={rival.logo.initials} accent={rival.logo.accent} size={46} />
+              <div>
+                <span class="ak-pill ak-pill-indigo">重点商业品牌 · 客观 {rival.objectiveEvaluation.grade}</span>
+                <h2 style="margin:4px 0 0;font-size:1.25rem;color:#09132b;">{rival.brandName}</h2>
+              </div>
+            </div>
+            <p style="font-size:0.86rem;color:#475569;margin:0 0 14px;">
+              {rival.routeType} ｜ 月付起 {rival.minMonthlyPrice ? `¥${rival.minMonthlyPrice}` : '待核实'} ｜ 年付起 {rival.minAnnualPrice ? `¥${rival.minAnnualPrice}` : '待核实'} ｜ 优惠码 <code>{rival.couponCode || '无'}</code>
+            </p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a href={`/brands/${rival.slug}/`} class="ak-btn ak-btn-secondary ak-btn-sm">完整品牌评测</a>
+              {rival.affiliateUrl && (
+                <a href={rival.affiliateUrl} target="_blank" rel="nofollow sponsored noopener" class="ak-btn ak-btn-primary ak-btn-sm">前往{rival.brandName}官网 →</a>
+              )}
+            </div>
+          </div>
+        </div>
+
+        <h2 style="margin:0 0 14px;font-size:1.3rem;color:#09132b;">核心参数逐项对表（实时读取数据库）</h2>
+        <div class="ak-table-wrap" style="margin-bottom:28px;">
+          <table class="ak-table">
+            <thead>
+              <tr>
+                <th>比较维度</th>
+                <th>{lead.brandName}</th>
+                <th>{rival.brandName}</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>客观资料评级（权重=0）</strong></td><td><strong>{lead.objectiveEvaluation.grade}</strong>（{lead.objectiveEvaluation.score}/90分）</td><td><strong>{rival.objectiveEvaluation.grade}</strong>（{rival.objectiveEvaluation.score}/90分）</td></tr>
+              <tr><td><strong>线路与协议资料</strong></td><td>{lead.routeRaw}（{lead.protocols.join('、') || lead.protocolsRaw}）</td><td>{rival.routeRaw}（{rival.protocols.join('、') || rival.protocolsRaw}）</td></tr>
+              <tr><td><strong>流量倍率</strong></td><td>{lead.trafficMultiplierLabel}</td><td>{rival.trafficMultiplierLabel}</td></tr>
+              <tr><td><strong>客户端与第三方订阅</strong></td><td>{lead.clientSupport}</td><td>{rival.clientSupport}</td></tr>
+              <tr><td><strong>设备并发限制</strong></td><td>{lead.deviceLimit}</td><td>{rival.deviceLimit}</td></tr>
+              <tr><td><strong>月付起步与最低单 GB</strong></td><td class="ak-num">¥{lead.minMonthlyPrice}/月（最低 ¥{lead.bestMonthlyCnyPerGb?.toFixed(4)}/GB）</td><td class="ak-num">{rival.minMonthlyPrice ? `¥${rival.minMonthlyPrice}/月` : '待核实'}{rival.bestMonthlyCnyPerGb ? `（最低 ¥${rival.bestMonthlyCnyPerGb.toFixed(4)}/GB）` : ''}</td></tr>
+              <tr><td><strong>年付小包</strong></td><td class="ak-num">¥{lead.minAnnualPrice}/年（60GB/月）</td><td class="ak-num">{rival.minAnnualPrice ? `¥${rival.minAnnualPrice}/年` : '暂未收录/待核实'}</td></tr>
+              <tr><td><strong>一次性不限时包</strong></td><td>提供（¥50 / 50GB）</td><td>{rival.hasOneTimePlan ? `提供（共 ${rivalPlans.filter((p) => p.billingCycle === 'one_time').length} 档）` : '暂未收录'}</td></tr>
+              <tr><td><strong>收录套餐总数</strong></td><td class="ak-num">{leadPlans.length} 档</td><td class="ak-num">{rivalPlans.length} 档</td></tr>
+              <tr><td><strong>优惠码与折数</strong></td><td><code>{leadCoupons[0]?.code || '—'}</code>（{leadCoupons[0]?.discountLabel || '待核实'}）</td><td><code>{rivalCoupons[0]?.code || '—'}</code>（{rivalCoupons[0]?.discountLabel || '待核实'}）</td></tr>
+              <tr><td><strong>节点地区覆盖</strong></td><td>{lead.regions.join('、')}（{lead.nodeScale || '60+'}）</td><td>{rival.regions.length ? rival.regions.join('、') : '完整列表待核实'}</td></tr>
+              <tr><td><strong>冲突留痕记录数</strong></td><td class="ak-num">{leadConflicts.length} 项</td><td class="ak-num">{rivalConflicts.length} 项</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="ak-grid-2" style="margin-bottom:28px;">
+          <div style="padding:20px;border-radius:16px;background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.3);">
+            <h3 style="margin:0 0 10px;color:#0369a1;font-size:1.06rem;">什么情况下优先选「{lead.brandName}」？</h3>
+            <ul style="margin:0;padding-left:18px;font-size:0.9rem;color:#1e293b;">
+              {spec.chooseLeadReasons.map((r) => <li style="margin-bottom:6px;">{r}</li>)}
+            </ul>
+          </div>
+          <div style="padding:20px;border-radius:16px;background:rgba(99,102,241,0.07);border:1px solid rgba(99,102,241,0.28);">
+            <h3 style="margin:0 0 10px;color:#4338ca;font-size:1.06rem;">什么情况下优先选「{rival.brandName}」？</h3>
+            <ul style="margin:0;padding-left:18px;font-size:0.9rem;color:#1e293b;">
+              {spec.chooseRivalReasons.map((r) => <li style="margin-bottom:6px;">{r}</li>)}
+            </ul>
+          </div>
+        </div>
+
+        <div class="ak-prose">
+          {spec.deepAnalysis.map((sec) => (
+            <>
+              <h2>{sec.heading}</h2>
+              {sec.paragraphs.map((p) => <p>{p}</p>)}
+            </>
+          ))}
+        </div>
+
+        <section style="margin-top:32px;">
+          <h2 style="margin:0 0 14px;font-size:1.25rem;color:#09132b;">对比常见问题（FAQ）</h2>
+          {spec.faqs.map((f) => (
+            <details class="ak-faq-item">
+              <summary>
+                <span>{f.question}</span>
+                <span aria-hidden="true" style="color:var(--ak-glacier-deep);">+</span>
+              </summary>
+              <div class="ak-faq-body">{f.answer}</div>
+            </details>
+          ))}
+        </section>
+
+        <section style="margin-top:30px;padding-top:22px;border-top:1px solid var(--ak-border);">
+          <h3 style="margin:0 0 12px;font-size:1.05rem;color:#09132b;">更多可信云 1v1 横评与决策工具</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            {COMPARISON_PAIRS.filter((p) => p.pair !== spec.pair).map((other) => (
+              <a href={`/compare/${other.pair}/`} class="ak-btn ak-btn-secondary ak-btn-sm">
+                可信云 vs {getBrandBySlug(other.rivalSlug)?.brandName}
+              </a>
+            ))}
+            <a href="/compare/" class="ak-btn ak-btn-primary ak-btn-sm">打开多品牌交互比较器</a>
+            <a href="/coupons/trusted-cloud/" class="ak-btn ak-btn-secondary ak-btn-sm">可信云优惠码专区</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

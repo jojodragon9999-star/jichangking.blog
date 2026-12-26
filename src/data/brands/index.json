@@ -1,0 +1,4031 @@
+[
+  {
+    "brandId": "trusted-cloud",
+    "brandName": "可信云",
+    "aliases": [
+      "KexinCloud",
+      "Xinyun",
+      "可信云机场"
+    ],
+    "slug": "trusted-cloud",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "可信",
+      "accent": "#38BDF8",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "lead",
+    "commercialRank": 1,
+    "foundedYear": 2024,
+    "description": "可信云收录于机场King品牌数据库，资料标注线路为「IEPL专线」，月付起步 ¥25，年付小包 ¥96/年，共整理 6 档公开套餐资料。",
+    "registrationUrl": "https://work.kosingaff.com/#/?code=rjPHiANt",
+    "affiliateUrl": "https://work.kosingaff.com/#/?code=rjPHiANt",
+    "couponCode": "kexin888",
+    "couponDiscountRate": null,
+    "couponDiscountLabel": "实时折扣以结账页核验为准（资料未写死固定折数）",
+    "couponConditions": "轻量不限时包不参与活动；另在《主推可信云品牌信息》中曾出现新人优惠码 xinyun888，存在新旧版本冲突，当前优先以 kexin888 核验",
+    "couponExcluded": [
+      "轻量不限时包"
+    ],
+    "couponStatus": "CONFLICT_CHECK",
+    "routeType": "IEPL专线",
+    "routeRaw": "全 IEPL 专线（截图描述）",
+    "protocols": [
+      "VLESS"
+    ],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "截图标注晚高峰不降速；单节点峰值最高 2.5Gbps（官方资料描述）",
+    "ipType": "原生 IP（官方资料描述）",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚"
+    ],
+    "regionRaw": "截图列出：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2；另有“60+节点”描述。",
+    "nodeScale": "60+ 节点（截图描述）",
+    "deviceLimit": "不限设备，多设备同时在线",
+    "clientSupport": "提供自研客户端，并支持 Clash、Shadowrocket 等第三方客户端订阅（来源：主推可信云品牌信息）",
+    "clientMode": "hybrid",
+    "supportsThirdPartySub": true,
+    "refundPolicy": "截图未明确，待核实",
+    "paymentMethods": "支付宝 / 微信 / USDT",
+    "minMonthlyPrice": 25,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1200,
+    "bestMonthlyCnyPerGb": 0.1667,
+    "hasOneTimePlan": true,
+    "planCount": 6,
+    "planIds": [
+      "trusted-cloud-plan-01",
+      "trusted-cloud-plan-02",
+      "trusted-cloud-plan-03",
+      "trusted-cloud-plan-04",
+      "trusted-cloud-plan-05",
+      "trusted-cloud-plan-06"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "全 IEPL 专线。",
+      "全节点 x1 倍率。",
+      "官方描述原生 IP。",
+      "多设备不限量同时在线。",
+      "60+节点覆盖。"
+    ],
+    "limitations": [
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户",
+      "同时需要自研客户端与 Clash / Shadowrocket 第三方灵活分流规则的用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 87,
+      "maxVerifiableScore": 90,
+      "grade": "S级",
+      "dimensions": {
+        "valueScore": 13,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 12,
+        "regionTransparency": 10,
+        "operationInfo": 8,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02",
+      "SRC-03"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "muwang",
+    "brandName": "暮光加速",
+    "aliases": [
+      "Twilight",
+      "暮光机场"
+    ],
+    "slug": "muwang",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "暮光",
+      "accent": "#818CF8",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "featured",
+    "commercialRank": 2,
+    "foundedYear": null,
+    "description": "暮光加速收录于机场King品牌数据库，资料标注线路为「BGP优化线路」，月付起步 ¥20，年付小包 ¥109/年，共整理 9 档公开套餐资料。",
+    "registrationUrl": "https://varnexa.twilightaff.com/#/?code=llbRhVlt",
+    "affiliateUrl": "https://varnexa.twilightaff.com/#/?code=llbRhVlt",
+    "couponCode": "mm88",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "截图优惠码 mm88；标注8折，年包不适用。",
+    "couponExcluded": [
+      "年付套餐"
+    ],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "BGP优化线路",
+    "routeRaw": "BGP智能调度、专线级出口（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "截图未明确",
+    "ipType": "截图未明确",
+    "regions": [],
+    "regionRaw": "截图未提供完整节点清单。",
+    "nodeScale": null,
+    "deviceLimit": "支持多设备同时在线（截图描述）",
+    "clientSupport": "专属客户端；截图称不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 20,
+    "minAnnualPrice": 109,
+    "maxMonthlyTraffic": 1500,
+    "bestMonthlyCnyPerGb": 0.12,
+    "hasOneTimePlan": true,
+    "planCount": 9,
+    "planIds": [
+      "muwang-plan-01",
+      "muwang-plan-02",
+      "muwang-plan-03",
+      "muwang-plan-04",
+      "muwang-plan-05",
+      "muwang-plan-06",
+      "muwang-plan-07",
+      "muwang-plan-08",
+      "muwang-plan-09"
+    ],
+    "scenarios": [
+      "高性价比月付",
+      "备用不限时",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "BGP智能调度与专线级出口。",
+      "Windows、macOS、iOS、Android、Linux多平台（官方描述）。",
+      "多设备同时在线。",
+      "官方介绍7×24小时真人客服。",
+      "支持 Netflix、Disney+、HBO、Hulu 等（官方描述）。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "作为主机场之外的备用不限时流量池用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 64,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 9,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 2,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "weifeng",
+    "brandName": "微风网络",
+    "aliases": [
+      "BreezeNet",
+      "微风机场"
+    ],
+    "slug": "weifeng",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "微风",
+      "accent": "#34D399",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "featured",
+    "commercialRank": 3,
+    "foundedYear": null,
+    "description": "微风网络收录于机场King品牌数据库，资料标注线路为「IEPL专线」，月付起步 ¥27，年付小包 ¥137/年，共整理 6 档公开套餐资料。",
+    "registrationUrl": "https://edp01.breezenetaff.com/#/?code=bjcyp1nF",
+    "affiliateUrl": "https://edp01.breezenetaff.com/#/?code=bjcyp1nF",
+    "couponCode": "weifengse",
+    "couponDiscountRate": 0.9,
+    "couponDiscountLabel": "9折（资料标注）",
+    "couponConditions": "优惠码 weifengse；截图标注9折。",
+    "couponExcluded": [],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "IEPL专线",
+    "routeRaw": "IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "protocolsRaw": "VLESS",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "截图未明确",
+    "ipType": "多地原生 IP 节点（官方资料描述）",
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "香港、新加坡、日本、美国等；截图未给出节点数量。",
+    "nodeScale": null,
+    "deviceLimit": "专属客户端使用；截图未明确并发数量",
+    "clientSupport": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 27,
+    "minAnnualPrice": 137,
+    "maxMonthlyTraffic": 1200,
+    "bestMonthlyCnyPerGb": 0.1058,
+    "hasOneTimePlan": true,
+    "planCount": 6,
+    "planIds": [
+      "weifeng-plan-01",
+      "weifeng-plan-02",
+      "weifeng-plan-03",
+      "weifeng-plan-04",
+      "weifeng-plan-05",
+      "weifeng-plan-06"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "大流量重度"
+    ],
+    "advantages": [
+      "IEPL 专线与 VLESS 协议。",
+      "面向入门及轻度用户的套餐定位。",
+      "支持 Netflix、Disney+、ChatGPT、Claude 等（官方描述）。",
+      "官方介绍客服7×24小时在线。",
+      "提供永久有效流量包。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 77,
+      "maxVerifiableScore": 90,
+      "grade": "S级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 8,
+        "operationInfo": 3,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "feimao",
+    "brandName": "飞猫云",
+    "aliases": [
+      "FlyCat",
+      "飞猫机场"
+    ],
+    "slug": "feimao",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "飞猫",
+      "accent": "#F59E0B",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "featured",
+    "commercialRank": 4,
+    "foundedYear": null,
+    "description": "飞猫云收录于机场King品牌数据库，资料标注线路为「待核实」，月付起步 ¥25，年付小包 ¥84/年，共整理 7 档公开套餐资料。",
+    "registrationUrl": "https://flycat1.flycatvipaff.cc/#/?code=V6XVfgUf",
+    "affiliateUrl": "https://flycat1.flycatvipaff.cc/#/?code=V6XVfgUf",
+    "couponCode": "flycatess",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 flycatess；截图标注8折。",
+    "couponExcluded": [],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "待核实",
+    "routeRaw": "截图未明确为专线；品牌介绍侧重专属客户端",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "截图未明确",
+    "ipType": "截图未明确",
+    "regions": [
+      "亚太",
+      "欧美"
+    ],
+    "regionRaw": "亚太及欧美热门地区；截图未给出具体地区和数量。",
+    "nodeScale": null,
+    "deviceLimit": "截图未明确",
+    "clientSupport": "专属客户端，下载App登录即用；不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 25,
+    "minAnnualPrice": 84,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.1417,
+    "hasOneTimePlan": true,
+    "planCount": 7,
+    "planIds": [
+      "feimao-plan-01",
+      "feimao-plan-02",
+      "feimao-plan-03",
+      "feimao-plan-04",
+      "feimao-plan-05",
+      "feimao-plan-06",
+      "feimao-plan-07"
+    ],
+    "scenarios": [
+      "学生低预算",
+      "备用不限时",
+      "大流量重度"
+    ],
+    "advantages": [
+      "专属客户端登录使用，降低新手配置门槛。",
+      "套餐覆盖轻量到高流量。",
+      "可作为日常使用或备用方案（截图介绍定位）。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "作为主机场之外的备用不限时流量池用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 58,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 13,
+        "routeTransparency": 4,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 5,
+        "operationInfo": 1,
+        "scenarioSupport": 4,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "aliases": [
+      "Dalaoyun",
+      "大佬机场"
+    ],
+    "slug": "dalaoyun",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "大佬",
+      "accent": "#A78BFA",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "featured",
+    "commercialRank": 5,
+    "foundedYear": null,
+    "description": "大佬云收录于机场King品牌数据库，资料标注线路为「IEPL专线」，月付起步 ¥19.99，共整理 1 档公开套餐资料。",
+    "registrationUrl": "https://a01vipaff.dalaoyunaff.com/#/?code=idILmFfa",
+    "affiliateUrl": "https://a01vipaff.dalaoyunaff.com/#/?code=idILmFfa",
+    "couponCode": "dly88",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 dly88；8折。",
+    "couponExcluded": [],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "IEPL专线",
+    "routeRaw": "IEPL专线直连",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "官方承诺晚高峰不限速",
+    "ipType": "官方称原生IP",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国"
+    ],
+    "regionRaw": "香港、台湾、日本、韩国、美国、新加坡。",
+    "nodeScale": null,
+    "deviceLimit": "官方描述不限设备数量",
+    "clientSupport": "自带客户端；不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "支付宝（截图介绍）",
+    "minMonthlyPrice": 19.99,
+    "minAnnualPrice": null,
+    "maxMonthlyTraffic": 150,
+    "bestMonthlyCnyPerGb": 0.1333,
+    "hasOneTimePlan": false,
+    "planCount": 1,
+    "planIds": [
+      "dalaoyun-plan-01"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "高性价比月付",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭"
+    ],
+    "advantages": [
+      "IEPL专线直连。",
+      "智能优选路由。",
+      "官方承诺全节点1倍率、晚高峰不限速。",
+      "官方称节点为原生IP。",
+      "不限设备数量。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "需要购买前对比全套价目表与续费细则的严谨比价型消费者（当前资料待补齐）",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 64,
+      "maxVerifiableScore": 90,
+      "grade": "待核实",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 5,
+        "billingFlexibility": 4,
+        "clientCompatibility": 7,
+        "regionTransparency": 10,
+        "operationInfo": 3,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "aliases": [
+      "萤火虫机场",
+      "Firefly机场"
+    ],
+    "slug": "firefly",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "FI",
+      "accent": "#38BDF8",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "Firefly收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥25，年付小包 ¥96/年，共整理 6 档公开套餐资料。",
+    "registrationUrl": "https://vip02.fireflyaff.com/#/?code=C0n61tH0",
+    "affiliateUrl": "https://vip02.fireflyaff.com/#/?code=C0n61tH0",
+    "couponCode": "firefly",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 firefly；截图标注8折，年付版不适用。",
+    "couponExcluded": [
+      "年付特惠小包"
+    ],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "IPLC专线",
+    "routeRaw": "IPLC 专线",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "官方描述全节点不限速",
+    "ipType": "原生 IP（官方资料描述）",
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "香港、新加坡、日本、美国。",
+    "nodeScale": null,
+    "deviceLimit": "不限客户端及设备数量",
+    "clientSupport": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 25,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.1417,
+    "hasOneTimePlan": true,
+    "planCount": 6,
+    "planIds": [
+      "firefly-plan-01",
+      "firefly-plan-02",
+      "firefly-plan-03",
+      "firefly-plan-04",
+      "firefly-plan-05",
+      "firefly-plan-06"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "备用不限时",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "IPLC 专线接入，主打低延迟与稳定性。",
+      "官方描述全节点不限速。",
+      "原生 IP 节点。",
+      "支持 Netflix、Disney+ 等流媒体。",
+      "专属客户端登录使用。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 73,
+      "maxVerifiableScore": 90,
+      "grade": "S级",
+      "dimensions": {
+        "valueScore": 13,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 8,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "wuyou",
+    "brandName": "无忧链接",
+    "aliases": [
+      "WorryFree",
+      "无忧机场"
+    ],
+    "slug": "wuyou",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "无忧",
+      "accent": "#60A5FA",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "无忧链接收录于机场King品牌数据库，资料标注线路为「待核实」，月付起步 ¥19，年付小包 ¥79/年，共整理 7 档公开套餐资料。",
+    "registrationUrl": "https://wep01.worryfreeaff.com/#/?code=vKWEkO9a",
+    "affiliateUrl": "https://wep01.worryfreeaff.com/#/?code=vKWEkO9a",
+    "couponCode": "wuyou666",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 wuyou666；截图标注8折，年付MINI链接不适用。",
+    "couponExcluded": [
+      "年付特惠小包"
+    ],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "待核实",
+    "routeRaw": "截图未明确；需核实是否为专线或中转",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "官方描述不限速",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "香港、新加坡、日本、美国；截图未提供数量。",
+    "nodeScale": null,
+    "deviceLimit": "官方描述不限设备数量",
+    "clientSupport": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 19,
+    "minAnnualPrice": 79,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.077,
+    "hasOneTimePlan": true,
+    "planCount": 7,
+    "planIds": [
+      "wuyou-plan-01",
+      "wuyou-plan-02",
+      "wuyou-plan-03",
+      "wuyou-plan-04",
+      "wuyou-plan-05",
+      "wuyou-plan-06",
+      "wuyou-plan-07"
+    ],
+    "scenarios": [
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "面向轻度用户及跨境电商场景。",
+      "官方介绍支持 TikTok 跨区直连。",
+      "官方描述全线节点无倍率、不限速、不限设备。",
+      "专属客户端降低配置门槛。",
+      "支持 Netflix、Disney+、YouTube 等（官方描述）。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "作为主机场之外的备用不限时流量池用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 65,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 4,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 8,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "shanyue",
+    "brandName": "闪跃",
+    "aliases": [
+      "FlashLeap",
+      "闪跃机场"
+    ],
+    "slug": "shanyue",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "闪跃",
+      "accent": "#22D3EE",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "闪跃收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥24，年付小包 ¥96/年，共整理 5 档公开套餐资料。",
+    "registrationUrl": "https://vip02.flashleapaff.com/#/?code=W6Um323D",
+    "affiliateUrl": "https://vip02.flashleapaff.com/#/?code=W6Um323D",
+    "couponCode": "shanyue",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 shanyue；截图标注部分套餐8折，年付版不适用。",
+    "couponExcluded": [
+      "年付特惠小包"
+    ],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "IPLC专线",
+    "routeRaw": "纯 IPLC 专线",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "官方描述晚高峰稳定、全节点不限速",
+    "ipType": "原生 IP（官方资料描述）",
+    "regions": [
+      "香港",
+      "日本",
+      "美国"
+    ],
+    "regionRaw": "香港、日本、美国等热门地区。",
+    "nodeScale": null,
+    "deviceLimit": "专属客户端使用；具体并发数量截图未明确",
+    "clientSupport": "专属客户端，下载登录即用；不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 24,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.134,
+    "hasOneTimePlan": false,
+    "planCount": 5,
+    "planIds": [
+      "shanyue-plan-01",
+      "shanyue-plan-02",
+      "shanyue-plan-03",
+      "shanyue-plan-04",
+      "shanyue-plan-05"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "AI工具场景",
+      "流媒体场景",
+      "大流量重度"
+    ],
+    "advantages": [
+      "纯 IPLC 专线。",
+      "官方强调骨干网接入及晚高峰稳定。",
+      "原生 IP（官方描述）。",
+      "官方介绍支持 Netflix、Disney+、HBO。",
+      "支持 ChatGPT、Claude、Gemini 等AI工具。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 68,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 8,
+        "clientCompatibility": 7,
+        "regionTransparency": 5,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "lingmao",
+    "brandName": "灵猫网络",
+    "aliases": [
+      "灵猫",
+      "Civet"
+    ],
+    "slug": "lingmao",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "灵猫",
+      "accent": "#818CF8",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "灵猫网络收录于机场King品牌数据库，资料标注线路为「中转优化线路」，月付起步 ¥25，年付小包 ¥85/年，共整理 6 档公开套餐资料。",
+    "registrationUrl": "https://vip02.civetaff.com/#/?code=DvsXt8dj",
+    "affiliateUrl": "https://vip02.civetaff.com/#/?code=DvsXt8dj",
+    "couponCode": "lingmao",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 lingmao；截图标注8折，年付小包不适用。",
+    "couponExcluded": [
+      "年付特惠小包"
+    ],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "中转优化线路",
+    "routeRaw": "中转优化线路（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "官方描述不限速",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "香港、台湾、日本、美国、新加坡等。",
+    "nodeScale": null,
+    "deviceLimit": "官方描述不限设备",
+    "clientSupport": "专属客户端，下载登录即用；不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 25,
+    "minAnnualPrice": 85,
+    "maxMonthlyTraffic": 300,
+    "bestMonthlyCnyPerGb": 0.15,
+    "hasOneTimePlan": false,
+    "planCount": 6,
+    "planIds": [
+      "lingmao-plan-01",
+      "lingmao-plan-02",
+      "lingmao-plan-03",
+      "lingmao-plan-04",
+      "lingmao-plan-05",
+      "lingmao-plan-06"
+    ],
+    "scenarios": [
+      "学生低预算",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭"
+    ],
+    "advantages": [
+      "中转优化线路。",
+      "官方描述1倍流量、不限速、不限设备。",
+      "支持 Netflix、Disney+、YouTube、ChatGPT、TikTok（官方描述）。",
+      "专属客户端，无需自行导入订阅。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 59,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 13,
+        "routeTransparency": 9,
+        "trafficConfig": 9,
+        "billingFlexibility": 8,
+        "clientCompatibility": 7,
+        "regionTransparency": 8,
+        "operationInfo": 1,
+        "scenarioSupport": 4,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "kuajie",
+    "brandName": "跨界云",
+    "aliases": [
+      "KuajieCloud"
+    ],
+    "slug": "kuajie",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "跨界",
+      "accent": "#6366F1",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "跨界云收录于机场King品牌数据库，资料标注线路为「专线网络」，月付起步 ¥20，年付小包 ¥96/年，共整理 5 档公开套餐资料。",
+    "registrationUrl": "https://vip02.kuajieaff.com/#/?code=2o1dZMVg",
+    "affiliateUrl": "https://vip02.kuajieaff.com/#/?code=2o1dZMVg",
+    "couponCode": "kuajie",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 kuajie；截图标注8折。",
+    "couponExcluded": [],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "专线网络",
+    "routeRaw": "专线网络（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "主打低延迟、高速连接（官方描述）",
+    "ipType": "截图未明确",
+    "regions": [],
+    "regionRaw": "截图未明确。",
+    "nodeScale": null,
+    "deviceLimit": "截图未明确",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "微信、支付宝（截图描述）",
+    "minMonthlyPrice": 20,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1500,
+    "bestMonthlyCnyPerGb": 0.0867,
+    "hasOneTimePlan": false,
+    "planCount": 5,
+    "planIds": [
+      "kuajie-plan-01",
+      "kuajie-plan-02",
+      "kuajie-plan-03",
+      "kuajie-plan-04",
+      "kuajie-plan-05"
+    ],
+    "scenarios": [
+      "学生低预算",
+      "高性价比月付",
+      "大流量重度"
+    ],
+    "advantages": [
+      "多档流量选择。",
+      "支持月付、季付、年付（官方描述）。",
+      "专线网络，主打低延迟与高速连接。",
+      "支持微信、支付宝付款。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 57,
+      "maxVerifiableScore": 90,
+      "grade": "B级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 9,
+        "trafficConfig": 12,
+        "billingFlexibility": 8,
+        "clientCompatibility": 4,
+        "regionTransparency": 2,
+        "operationInfo": 3,
+        "scenarioSupport": 4,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "aliases": [
+      "唯免云(OCR误识)",
+      "V2Yun",
+      "Rabbit"
+    ],
+    "slug": "weitu",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "唯兔",
+      "accent": "#EC4899",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "唯兔云收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥14.9，年付小包 ¥79.9/年，共整理 10 档公开套餐资料。",
+    "registrationUrl": "https://fast.v2yunvipaff.com/#/?code=WK64VcLQ",
+    "affiliateUrl": "https://fast.v2yunvipaff.com/#/?code=WK64VcLQ",
+    "couponCode": "rabbit",
+    "couponDiscountRate": 0.9,
+    "couponDiscountLabel": "9折（资料标注）",
+    "couponConditions": "优惠码 rabbit；截图标注9折，年付加强专线与年付版限量款不适用。",
+    "couponExcluded": [
+      "年付特惠小包"
+    ],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "IPLC专线",
+    "routeRaw": "IPLC 专线",
+    "protocols": [
+      "Trojan"
+    ],
+    "protocolsRaw": "Trojan",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "官方描述不限速",
+    "ipType": "截图未明确",
+    "regions": [],
+    "regionRaw": "截图未明确。",
+    "nodeScale": null,
+    "deviceLimit": "官方描述不限设备连接",
+    "clientSupport": "专属客户端；不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 14.9,
+    "minAnnualPrice": 79.9,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.1198,
+    "hasOneTimePlan": true,
+    "planCount": 10,
+    "planIds": [
+      "weitu-plan-01",
+      "weitu-plan-02",
+      "weitu-plan-03",
+      "weitu-plan-04",
+      "weitu-plan-05",
+      "weitu-plan-06",
+      "weitu-plan-07",
+      "weitu-plan-08",
+      "weitu-plan-09",
+      "weitu-plan-10"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "IPLC 专线、Trojan 协议。",
+      "官方描述1倍流量、不限速、不限设备。",
+      "支持 ChatGPT、Gemini、Claude、Netflix、Disney+、YouTube Premium、TikTok（官方描述）。",
+      "海外技术团队与多人客服支持。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 69,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 2,
+        "operationInfo": 3,
+        "scenarioSupport": 4,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "aliases": [
+      "U1S1机场"
+    ],
+    "slug": "u1s1",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "U1",
+      "accent": "#14B8A6",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": 2025,
+    "description": "U1S1收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥20，年付小包 ¥96/年，共整理 5 档公开套餐资料。",
+    "registrationUrl": "https://pkdj7.vipaff.cc/#/?code=CdGJZMU4",
+    "affiliateUrl": "https://pkdj7.vipaff.cc/#/?code=CdGJZMU4",
+    "couponCode": "U1S1",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 U1S1；截图标注8折，特定年付包不适用。",
+    "couponExcluded": [
+      "年付特惠小包"
+    ],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "IPLC专线",
+    "routeRaw": "IPLC 专线",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "官方宣传2000Mbps带宽、晚高峰不限速",
+    "ipType": "截图未明确",
+    "regions": [],
+    "regionRaw": "截图未明确。",
+    "nodeScale": null,
+    "deviceLimit": "官方描述不限设备同时连接",
+    "clientSupport": "专属客户端，下载登录即用；不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 20,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1500,
+    "bestMonthlyCnyPerGb": 0.12,
+    "hasOneTimePlan": false,
+    "planCount": 5,
+    "planIds": [
+      "u1s1-plan-01",
+      "u1s1-plan-02",
+      "u1s1-plan-03",
+      "u1s1-plan-04",
+      "u1s1-plan-05"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "2025年起运营（截图介绍）。",
+      "IPLC 专线。",
+      "官方宣传2000Mbps高速带宽及晚高峰不限速。",
+      "不限设备同时连接。",
+      "支持 Netflix、TikTok、ChatGPT 等（官方描述）。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 68,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 8,
+        "clientCompatibility": 7,
+        "regionTransparency": 2,
+        "operationInfo": 4,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "lightspeed",
+    "brandName": "光速云",
+    "aliases": [
+      "LightSpeed",
+      "GSY"
+    ],
+    "slug": "lightspeed",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "光速",
+      "accent": "#0EA5E9",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "光速云收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥23，年付小包 ¥99/年，共整理 7 档公开套餐资料。",
+    "registrationUrl": "https://mdlky.gsyaff.com/#/?code=V1gaNiqM",
+    "affiliateUrl": "https://mdlky.gsyaff.com/#/?code=V1gaNiqM",
+    "couponCode": "AMM",
+    "couponDiscountRate": null,
+    "couponDiscountLabel": "待核实（仅记录 AMM 字样）",
+    "couponConditions": "原始资料仅出现 AMM 字样，具体折数、适用套餐与有效期均待核实",
+    "couponExcluded": [],
+    "couponStatus": "PENDING",
+    "routeType": "IPLC专线",
+    "routeRaw": "IPLC 专线 + 隧道中转",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "截图未明确",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "日本"
+    ],
+    "regionRaw": "香港、日本等；截图未列完整地区及数量。",
+    "nodeScale": null,
+    "deviceLimit": "截图未明确",
+    "clientSupport": "专属客户端（品牌资料卡）",
+    "clientMode": "proprietary_client",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "特殊商品不支持退款（截图介绍）",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 23,
+    "minAnnualPrice": 99,
+    "maxMonthlyTraffic": 900,
+    "bestMonthlyCnyPerGb": 0.1444,
+    "hasOneTimePlan": true,
+    "planCount": 7,
+    "planIds": [
+      "lightspeed-plan-01",
+      "lightspeed-plan-02",
+      "lightspeed-plan-03",
+      "lightspeed-plan-04",
+      "lightspeed-plan-05",
+      "lightspeed-plan-06",
+      "lightspeed-plan-07"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "备用不限时",
+      "流媒体场景"
+    ],
+    "advantages": [
+      "IPLC 专线与隧道中转结合。",
+      "截图称香港、日本节点表现较好。",
+      "支持 Netflix、Disney+、YouTube 等（官方/资料描述）。",
+      "多档流量及定制套餐。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "资料明确标注：特殊商品不支持退款（截图介绍），首次购买请先用最低档试水",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 68,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 13,
+        "routeTransparency": 14,
+        "trafficConfig": 9,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 5,
+        "operationInfo": 4,
+        "scenarioSupport": 4,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "sogoyun",
+    "brandName": "Sogo云",
+    "aliases": [
+      "SogoCloud",
+      "搜狗云(别名)"
+    ],
+    "slug": "sogoyun",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "SO",
+      "accent": "#8B5CF6",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "Sogo云收录于机场King品牌数据库，资料标注线路为「BGP+IEPL专线」，月付起步 ¥25，年付小包 ¥98/年，共整理 9 档公开套餐资料。",
+    "registrationUrl": "https://wzjc.sogoyunaff.cc/#/?code=Je7ERkqH",
+    "affiliateUrl": "https://wzjc.sogoyunaff.cc/#/?code=Je7ERkqH",
+    "couponCode": null,
+    "couponDiscountRate": 0.9,
+    "couponDiscountLabel": "截图标注9折（优惠码字符待复核）",
+    "couponConditions": "截图优惠码字段存在两种显示，未核实前不展示猜测代码",
+    "couponExcluded": [],
+    "couponStatus": "CONFLICT",
+    "routeType": "BGP+IEPL专线",
+    "routeRaw": "IEPL 专线，三网 BGP 优化",
+    "protocols": [
+      "VLESS"
+    ],
+    "protocolsRaw": "VLESS",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "官方描述不限速",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国"
+    ],
+    "regionRaw": "香港、台湾、日本、新加坡、美国、韩国等15个国家和地区（截图描述）。",
+    "nodeScale": null,
+    "deviceLimit": "官方描述不限设备",
+    "clientSupport": "自研客户端；不提供订阅链接，第三方客户端兼容性受限",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 25,
+    "minAnnualPrice": 98,
+    "maxMonthlyTraffic": 1100,
+    "bestMonthlyCnyPerGb": 0.1286,
+    "hasOneTimePlan": true,
+    "planCount": 9,
+    "planIds": [
+      "sogoyun-plan-01",
+      "sogoyun-plan-02",
+      "sogoyun-plan-03",
+      "sogoyun-plan-04",
+      "sogoyun-plan-05",
+      "sogoyun-plan-06",
+      "sogoyun-plan-07",
+      "sogoyun-plan-08",
+      "sogoyun-plan-09"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "备用不限时",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "IEPL 专线接入与三网BGP优化。",
+      "VLESS协议。",
+      "官方描述不限速、不限设备。",
+      "自研客户端支持 Windows、macOS、iOS、Android 与主流软路由。",
+      "海外团队运营（截图介绍）。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 79,
+      "maxVerifiableScore": 90,
+      "grade": "S级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 10,
+        "operationInfo": 3,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "aliases": [
+      "Xingdaomeng"
+    ],
+    "slug": "xingdaomeng",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "星岛",
+      "accent": "#6366F1",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "星岛梦收录于机场King品牌数据库，资料标注线路为「IEPL专线」，月付起步 ¥25，年付小包 ¥96/年，共整理 8 档公开套餐资料。",
+    "registrationUrl": "https://kfccbb.xingdaomeng.com/#/?code=u9hlehtH",
+    "affiliateUrl": "https://kfccbb.xingdaomeng.com/#/?code=u9hlehtH",
+    "couponCode": "nmw88s",
+    "couponDiscountRate": 0.9,
+    "couponDiscountLabel": "9折（资料标注）",
+    "couponConditions": "优惠码 nmw88s；截图标注9折，年付小包不适用。",
+    "couponExcluded": [
+      "年付特惠小包"
+    ],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "IEPL专线",
+    "routeRaw": "IEPL 专线",
+    "protocols": [
+      "Trojan"
+    ],
+    "protocolsRaw": "Trojan",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "截图未明确",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国",
+      "东南亚"
+    ],
+    "regionRaw": "香港、台湾、日本、美国、新加坡，并延伸至韩国及东南亚地区（截图描述）。",
+    "nodeScale": null,
+    "deviceLimit": "官方描述不限设备",
+    "clientSupport": "专属客户端；不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 25,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.13,
+    "hasOneTimePlan": true,
+    "planCount": 8,
+    "planIds": [
+      "xingdaomeng-plan-01",
+      "xingdaomeng-plan-02",
+      "xingdaomeng-plan-03",
+      "xingdaomeng-plan-04",
+      "xingdaomeng-plan-05",
+      "xingdaomeng-plan-06",
+      "xingdaomeng-plan-07",
+      "xingdaomeng-plan-08"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "IEPL专线、Trojan协议。",
+      "1倍流量、不限设备（官方描述）。",
+      "支持 Netflix、Disney+、YouTube Premium。",
+      "支持 ChatGPT、Gemini及TikTok跨区使用（官方描述）。",
+      "海外技术团队与多人客服（截图介绍）。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 79,
+      "maxVerifiableScore": 90,
+      "grade": "S级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 10,
+        "operationInfo": 3,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "aliases": [
+      "2maoyun"
+    ],
+    "slug": "ermaoyun",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "二猫",
+      "accent": "#F97316",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "二猫云收录于机场King品牌数据库，资料标注线路为「IEPL专线」，月付起步 ¥20，年付小包 ¥89/年，共整理 4 档公开套餐资料。",
+    "registrationUrl": "https://waaa.2maoyunaff.cc/#/?code=BJUrjOwg",
+    "affiliateUrl": "https://waaa.2maoyunaff.cc/#/?code=BJUrjOwg",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "IEPL专线",
+    "routeRaw": "IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "protocolsRaw": "VLESS",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "截图未明确",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "香港、日本、美国；截图未显示新加坡节点。",
+    "nodeScale": null,
+    "deviceLimit": "官方描述不限设备连接数",
+    "clientSupport": "独家定制客户端（截图介绍）",
+    "clientMode": "proprietary_client",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 20,
+    "minAnnualPrice": 89,
+    "maxMonthlyTraffic": 230,
+    "bestMonthlyCnyPerGb": 0.1538,
+    "hasOneTimePlan": true,
+    "planCount": 4,
+    "planIds": [
+      "ermaoyun-plan-01",
+      "ermaoyun-plan-02",
+      "ermaoyun-plan-03",
+      "ermaoyun-plan-04"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭"
+    ],
+    "advantages": [
+      "IEPL专线与VLESS协议。",
+      "不限设备连接数（官方描述）。",
+      "独家定制客户端。",
+      "支持 Netflix、YouTube、ChatGPT 等日常服务（官方描述）。",
+      "套餐包含一次性流量包。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 68,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 13,
+        "routeTransparency": 14,
+        "trafficConfig": 5,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 8,
+        "operationInfo": 3,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "aliases": [
+      "1FlyYun"
+    ],
+    "slug": "yifanyun",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "一翻",
+      "accent": "#06B6D4",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "一翻云收录于机场King品牌数据库，资料标注线路为「IEPL专线」，月付起步 ¥20，年付小包 ¥98/年，共整理 5 档公开套餐资料。",
+    "registrationUrl": "https://wzjc.1flyunaff.cc/#/?code=5MAi5dms",
+    "affiliateUrl": "https://wzjc.1flyunaff.cc/#/?code=5MAi5dms",
+    "couponCode": "1FLYYUN",
+    "couponDiscountRate": 0.9,
+    "couponDiscountLabel": "9折（资料标注）",
+    "couponConditions": "优惠码 1FLYYUN；截图标注9折。",
+    "couponExcluded": [],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "IEPL专线",
+    "routeRaw": "IEPL 物理专线",
+    "protocols": [
+      "VLESS-Reality",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "protocolsRaw": "Hysteria 2、VLESS-Reality、Shadowsocks",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "官方描述单节点2Gbps",
+    "ipType": "原生住宅 IP（官方资料描述）",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "香港、日本、美国、新加坡、台湾。",
+    "nodeScale": null,
+    "deviceLimit": "官方描述不限设备",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 20,
+    "minAnnualPrice": 98,
+    "maxMonthlyTraffic": 1200,
+    "bestMonthlyCnyPerGb": 0.0792,
+    "hasOneTimePlan": false,
+    "planCount": 5,
+    "planIds": [
+      "yifanyun-plan-01",
+      "yifanyun-plan-02",
+      "yifanyun-plan-03",
+      "yifanyun-plan-04",
+      "yifanyun-plan-05"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "IEPL物理专线。",
+      "原生住宅IP（官方描述）。",
+      "Hysteria 2、VLESS-Reality、Shadowsocks三种协议。",
+      "官方称晚高峰0丢包、单节点2Gbps。",
+      "不限速、不限设备。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 70,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 8,
+        "clientCompatibility": 4,
+        "regionTransparency": 8,
+        "operationInfo": 3,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "quanqiuyun",
+    "brandName": "全球云",
+    "aliases": [
+      "GlobalCloud"
+    ],
+    "slug": "quanqiuyun",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "全球",
+      "accent": "#3B82F6",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "全球云收录于机场King品牌数据库，资料标注线路为「IEPL/IPLC专线」，月付起步 ¥20，年付小包 ¥99/年，共整理 9 档公开套餐资料。",
+    "registrationUrl": "https://sswdh.gcvipaff.com/#/?code=cB4xdWBt",
+    "affiliateUrl": "https://sswdh.gcvipaff.com/#/?code=cB4xdWBt",
+    "couponCode": "988",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码988（截图识别）；标注8折。",
+    "couponExcluded": [],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "IEPL/IPLC专线",
+    "routeRaw": "IPLC/IEPL专线中转（截图描述）",
+    "protocols": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "protocolsRaw": "Trojan、Shadowsocks",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "官方资料提及2Gbps+带宽资源",
+    "ipType": "截图未明确",
+    "regions": [],
+    "regionRaw": "截图称全球60多个节点；具体地区清单未完整显示。",
+    "nodeScale": null,
+    "deviceLimit": "专属客户端登录使用",
+    "clientSupport": "专属客户端；不需要配置订阅",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 20,
+    "minAnnualPrice": 99,
+    "maxMonthlyTraffic": 1500,
+    "bestMonthlyCnyPerGb": 0.12,
+    "hasOneTimePlan": true,
+    "planCount": 9,
+    "planIds": [
+      "quanqiuyun-plan-01",
+      "quanqiuyun-plan-02",
+      "quanqiuyun-plan-03",
+      "quanqiuyun-plan-04",
+      "quanqiuyun-plan-05",
+      "quanqiuyun-plan-06",
+      "quanqiuyun-plan-07",
+      "quanqiuyun-plan-08",
+      "quanqiuyun-plan-09"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "大流量重度"
+    ],
+    "advantages": [
+      "Trojan与Shadowsocks双协议。",
+      "IPLC/IEPL专线中转。",
+      "60+节点（官方描述）。",
+      "2Gbps+带宽资源（官方描述）。",
+      "专属客户端登录使用。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 71,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 2,
+        "operationInfo": 3,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "yinxingren",
+    "brandName": "隐形人",
+    "aliases": [
+      "Invisible"
+    ],
+    "slug": "yinxingren",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "隐形",
+      "accent": "#64748B",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "隐形人收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥24，年付小包 ¥109/年，共整理 9 档公开套餐资料。",
+    "registrationUrl": "https://varnexa.invisibleaff.com/#/?code=FB8Iexpc",
+    "affiliateUrl": "https://varnexa.invisibleaff.com/#/?code=FB8Iexpc",
+    "couponCode": "moonse",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 moonse；截图标注8折。",
+    "couponExcluded": [],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "IPLC专线",
+    "routeRaw": "企业级 IPLC 专线直连",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "官方称晚高峰稳定、支持4K/8K流媒体",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "香港、日本、美国、新加坡、台湾。",
+    "nodeScale": null,
+    "deviceLimit": "设备数量以套餐为准（截图介绍）",
+    "clientSupport": "自带客户端；不提供订阅链接",
+    "clientMode": "proprietary_only",
+    "supportsThirdPartySub": false,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 24,
+    "minAnnualPrice": 109,
+    "maxMonthlyTraffic": 1600,
+    "bestMonthlyCnyPerGb": 0.1156,
+    "hasOneTimePlan": true,
+    "planCount": 9,
+    "planIds": [
+      "yinxingren-plan-01",
+      "yinxingren-plan-02",
+      "yinxingren-plan-03",
+      "yinxingren-plan-04",
+      "yinxingren-plan-05",
+      "yinxingren-plan-06",
+      "yinxingren-plan-07",
+      "yinxingren-plan-08",
+      "yinxingren-plan-09"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "大流量重度"
+    ],
+    "advantages": [
+      "企业级IPLC专线直连。",
+      "官方描述晚高峰稳定。",
+      "支持 Netflix、Disney+、YouTube、HBO Max、Spotify、ChatGPT（官方描述）。",
+      "自带客户端，不提供订阅链接。",
+      "多档周期与一次性流量包。"
+    ],
+    "limitations": [
+      "资料显示采用专属客户端且不提供通用订阅链接，无法直接导入 Clash / Shadowrocket / v2rayN 等第三方客户端",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户",
+      "不愿手动折腾 Clash 规则、偏好下载专属 App 登录即用的新手"
+    ],
+    "unsuitableUsers": [
+      "必须在软路由（OpenWrt）、Clash Verge Rev 或 Shadowrocket 中导入订阅链接的高阶分流玩家",
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 75,
+      "maxVerifiableScore": 90,
+      "grade": "S级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 7,
+        "regionTransparency": 8,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "aliases": [
+      "KuailiCloud"
+    ],
+    "slug": "kuaili",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "快狸",
+      "accent": "#10B981",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "快狸收录于机场King品牌数据库，资料标注线路为「IEPL专线」，月付起步 ¥15，年付小包 ¥120/年，共整理 6 档公开套餐资料。",
+    "registrationUrl": "https://work.kuailicloud.cc/#/?code=C0PFl2nJ",
+    "affiliateUrl": "https://work.kuailicloud.cc/#/?code=C0PFl2nJ",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "IEPL专线",
+    "routeRaw": "全 IEPL 专线（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "截图标注晚高峰不降速；单节点最高2.5Gbps（官方描述）",
+    "ipType": "原生IP（官方描述）",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "截图可辨认香港×20、台湾×10、日本×10、新加坡×10、美国×10等；其余节点待核实。",
+    "nodeScale": null,
+    "deviceLimit": "不限设备",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 15,
+    "minAnnualPrice": 120,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.1167,
+    "hasOneTimePlan": true,
+    "planCount": 6,
+    "planIds": [
+      "kuaili-plan-01",
+      "kuaili-plan-02",
+      "kuaili-plan-03",
+      "kuaili-plan-04",
+      "kuaili-plan-05",
+      "kuaili-plan-06"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "高性价比月付",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "全 IEPL 专线。",
+      "全节点x1、晚高峰不降速（截图描述）。",
+      "单节点最高2.5Gbps（官方描述）。",
+      "支持 Netflix、Disney+、ChatGPT、TikTok（截图描述）。",
+      "多设备同时在线。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 72,
+      "maxVerifiableScore": 90,
+      "grade": "S级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 8,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "aliases": [
+      "DurianCloud"
+    ],
+    "slug": "liulianyun",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "榴莲",
+      "accent": "#EAB308",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "榴莲云收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥24，年付小包 ¥96/年，共整理 7 档公开套餐资料。",
+    "registrationUrl": "https://a01vipaff.liulianyunaff.com/#/?code=n0zjGxBM",
+    "affiliateUrl": "https://a01vipaff.liulianyunaff.com/#/?code=n0zjGxBM",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "IPLC专线",
+    "routeRaw": "全 IPLC 专线（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "官方描述晚高峰不降速，单节点峰值最高2.5Gbps",
+    "ipType": "原生IP（截图描述）",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "香港、台湾、日本、新加坡、美国等（截图描述）；数量未明确。",
+    "nodeScale": null,
+    "deviceLimit": "不限设备",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 24,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.1,
+    "hasOneTimePlan": true,
+    "planCount": 7,
+    "planIds": [
+      "liulianyun-plan-01",
+      "liulianyun-plan-02",
+      "liulianyun-plan-03",
+      "liulianyun-plan-04",
+      "liulianyun-plan-05",
+      "liulianyun-plan-06",
+      "liulianyun-plan-07"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "全 IPLC 专线。",
+      "全节点x1倍率。",
+      "原生IP（截图描述）。",
+      "单节点峰值最高2.5Gbps（官方描述）。",
+      "支持 Netflix、Disney+、ChatGPT、TikTok（截图描述）。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 72,
+      "maxVerifiableScore": 90,
+      "grade": "S级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 8,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "aliases": [
+      "FlashMouse"
+    ],
+    "slug": "shandianshu",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "闪电",
+      "accent": "#F59E0B",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "闪电鼠收录于机场King品牌数据库，资料标注线路为「IEPL专线」，月付起步 ¥19.88，年付小包 ¥96/年，共整理 7 档公开套餐资料。",
+    "registrationUrl": "https://a01vipaff.shandianshuaff.com/#/?code=w4SiAP9N",
+    "affiliateUrl": "https://a01vipaff.shandianshuaff.com/#/?code=w4SiAP9N",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "IEPL专线",
+    "routeRaw": "IEPL专线直连（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "截图描述智能优选路由、单节点最高2.5Gbps；不限速",
+    "ipType": "原生IP（截图描述）",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "欧洲"
+    ],
+    "regionRaw": "香港、台湾、日本、新加坡、美国及欧洲等热门地区（截图描述）。",
+    "nodeScale": null,
+    "deviceLimit": "不限设备，同时在线",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 19.88,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 500,
+    "bestMonthlyCnyPerGb": 0.1378,
+    "hasOneTimePlan": true,
+    "planCount": 7,
+    "planIds": [
+      "shandianshu-plan-01",
+      "shandianshu-plan-02",
+      "shandianshu-plan-03",
+      "shandianshu-plan-04",
+      "shandianshu-plan-05",
+      "shandianshu-plan-06",
+      "shandianshu-plan-07"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭"
+    ],
+    "advantages": [
+      "IEPL专线直连。",
+      "全节点x1。",
+      "智能优选路由。",
+      "原生IP，支持 Netflix、Disney+、ChatGPT、TikTok（截图描述）。",
+      "7×24小时真人客服（截图描述）。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 71,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 9,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 10,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "aliases": [
+      "GlobalLadder"
+    ],
+    "slug": "huanqiuti",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "环球",
+      "accent": "#2563EB",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "环球梯收录于机场King品牌数据库，资料标注线路为「待核实」，月付起步 ¥19，年付小包 ¥96/年，共整理 9 档公开套餐资料。",
+    "registrationUrl": "https://a01vipaff.huanqiutiaff.com/#/?code=y6dhTRFx",
+    "affiliateUrl": "https://a01vipaff.huanqiutiaff.com/#/?code=y6dhTRFx",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "待核实",
+    "routeRaw": "截图未明确",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "截图未明确",
+    "ipType": "截图未明确",
+    "regions": [],
+    "regionRaw": "截图未完整显示。",
+    "nodeScale": null,
+    "deviceLimit": "部分套餐截图描述支持多设备并发，具体限制待核实",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 19,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1200,
+    "bestMonthlyCnyPerGb": 0.1067,
+    "hasOneTimePlan": true,
+    "planCount": 9,
+    "planIds": [
+      "huanqiuti-plan-01",
+      "huanqiuti-plan-02",
+      "huanqiuti-plan-03",
+      "huanqiuti-plan-04",
+      "huanqiuti-plan-05",
+      "huanqiuti-plan-06",
+      "huanqiuti-plan-07",
+      "huanqiuti-plan-08",
+      "huanqiuti-plan-09"
+    ],
+    "scenarios": [
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "套餐按学生、轻享、畅游、进阶、尊享及高阶需求分层。",
+      "提供一次性流量包。",
+      "多档流量选择，覆盖日常与高用量场景。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 54,
+      "maxVerifiableScore": 90,
+      "grade": "B级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 4,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 2,
+        "operationInfo": 1,
+        "scenarioSupport": 4,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "shenxing",
+    "brandName": "神行",
+    "aliases": [
+      "Shenxing"
+    ],
+    "slug": "shenxing",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "神行",
+      "accent": "#0284C7",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "神行收录于机场King品牌数据库，资料标注线路为「BGP优化线路」，月付起步 ¥19.88，年付小包 ¥96/年，共整理 7 档公开套餐资料。",
+    "registrationUrl": "https://a01vipaff.shenxingaff.com/#/?code=sb7gf05b",
+    "affiliateUrl": "https://a01vipaff.shenxingaff.com/#/?code=sb7gf05b",
+    "couponCode": "yjx888",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 yjx888；截图标注8折，部分档位折扣及首单价需以后台核实。",
+    "couponExcluded": [],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "BGP优化线路",
+    "routeRaw": "BGP三网优化（截图描述）",
+    "protocols": [
+      "VLESS"
+    ],
+    "protocolsRaw": "VLESS（截图描述）",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "官方描述晚高峰不降速",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡"
+    ],
+    "regionRaw": "香港×20、台湾×10、日本×10、新加坡×10，另有其他地区节点；截图显示节点总数50+。",
+    "nodeScale": "50+",
+    "deviceLimit": "不限设备连接数",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图明确“不接受退款服务”",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 19.88,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.099,
+    "hasOneTimePlan": false,
+    "planCount": 7,
+    "planIds": [
+      "shenxing-plan-01",
+      "shenxing-plan-02",
+      "shenxing-plan-03",
+      "shenxing-plan-04",
+      "shenxing-plan-05",
+      "shenxing-plan-06",
+      "shenxing-plan-07"
+    ],
+    "scenarios": [
+      "学生低预算",
+      "高性价比月付",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "BGP三网优化与VLESS协议。",
+      "全节点x1倍率。",
+      "不限设备连接数。",
+      "官方描述晚高峰不降速。",
+      "多档月付及永久流量包。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "资料明确标注：截图明确“不接受退款服务”，首次购买请先用最低档试水",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 68,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 9,
+        "trafficConfig": 12,
+        "billingFlexibility": 8,
+        "clientCompatibility": 4,
+        "regionTransparency": 8,
+        "operationInfo": 6,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "aliases": [
+      "CloudBorder"
+    ],
+    "slug": "yunjiexian",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "云界",
+      "accent": "#7C3AED",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "云界线收录于机场King品牌数据库，资料标注线路为「BGP+IEPL专线」，月付起步 ¥19.88，年付小包 ¥96/年，共整理 11 档公开套餐资料。",
+    "registrationUrl": "https://a01vipaff.yunjiexianaff.com/#/?code=VhWwFlMr",
+    "affiliateUrl": "https://a01vipaff.yunjiexianaff.com/#/?code=VhWwFlMr",
+    "couponCode": "yjx888",
+    "couponDiscountRate": 0.8,
+    "couponDiscountLabel": "8折（资料标注）",
+    "couponConditions": "优惠码 yjx888；截图标注8折，首单优惠价格需复核。",
+    "couponExcluded": [],
+    "couponStatus": "ACTIVE_REPORTED",
+    "routeType": "BGP+IEPL专线",
+    "routeRaw": "BGP+IEPL高速专线（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "截图描述不限速",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "欧洲"
+    ],
+    "regionRaw": "截图可辨认香港、台湾、日本、新加坡、美国及欧洲等；具体节点数量未明确。",
+    "nodeScale": null,
+    "deviceLimit": "不限设备（截图卡片）",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 19.88,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 520,
+    "bestMonthlyCnyPerGb": 0.1296,
+    "hasOneTimePlan": true,
+    "planCount": 11,
+    "planIds": [
+      "yunjiexian-plan-01",
+      "yunjiexian-plan-02",
+      "yunjiexian-plan-03",
+      "yunjiexian-plan-04",
+      "yunjiexian-plan-05",
+      "yunjiexian-plan-06",
+      "yunjiexian-plan-07",
+      "yunjiexian-plan-08",
+      "yunjiexian-plan-09",
+      "yunjiexian-plan-10",
+      "yunjiexian-plan-11"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "多设备家庭"
+    ],
+    "advantages": [
+      "BGP+IEPL高速专线。",
+      "全节点x1倍率。",
+      "不限设备、不限速（截图描述）。",
+      "多档一次性流量包。",
+      "私人定制专线服务。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 71,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 9,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 10,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "yuzhouyun",
+    "brandName": "宇宙云",
+    "aliases": [
+      "CosmosCloud",
+      "YuzhouCloud"
+    ],
+    "slug": "yuzhouyun",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "宇宙",
+      "accent": "#4F46E5",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "宇宙云收录于机场King品牌数据库，资料标注线路为「待核实」，月付起步 ¥25，年付小包 ¥96/年，共整理 8 档公开套餐资料。",
+    "registrationUrl": "https://wzjc.yuzoucloud.cc/#/?code=50k7pq4E",
+    "affiliateUrl": "https://wzjc.yuzoucloud.cc/#/?code=50k7pq4E",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "待核实",
+    "routeRaw": "截图未明确",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "待核实",
+    "speedClaim": "截图标注不限速",
+    "ipType": "截图未明确",
+    "regions": [],
+    "regionRaw": "截图描述70+节点，覆盖地区未完整显示。",
+    "nodeScale": "70+节点（资料描述）",
+    "deviceLimit": "截图标注不限设备",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 25,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1500,
+    "bestMonthlyCnyPerGb": 0.1333,
+    "hasOneTimePlan": true,
+    "planCount": 8,
+    "planIds": [
+      "yuzhouyun-plan-01",
+      "yuzhouyun-plan-02",
+      "yuzhouyun-plan-03",
+      "yuzhouyun-plan-04",
+      "yuzhouyun-plan-05",
+      "yuzhouyun-plan-06",
+      "yuzhouyun-plan-07",
+      "yuzhouyun-plan-08"
+    ],
+    "scenarios": [
+      "学生低预算",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "多档月付与不限时套餐。",
+      "70+节点（截图描述）。",
+      "支持 Netflix、ChatGPT（截图描述）。",
+      "家宽定制节点，需联系官方确认线路与地区。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 54,
+      "maxVerifiableScore": 90,
+      "grade": "B级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 4,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 2,
+        "operationInfo": 1,
+        "scenarioSupport": 4,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "feiv",
+    "brandName": "飞V",
+    "aliases": [
+      "FlyV"
+    ],
+    "slug": "feiv",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "飞V",
+      "accent": "#0EA5E9",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "飞V收录于机场King品牌数据库，资料标注线路为「待核实」，月付起步 ¥25，年付小包 ¥99/年，共整理 9 档公开套餐资料。",
+    "registrationUrl": "https://varnexa.flyvaff.com/#/?code=4WuFiDyC",
+    "affiliateUrl": "https://varnexa.flyvaff.com/#/?code=4WuFiDyC",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "待核实",
+    "routeRaw": "截图未明确",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "截图标注不限速",
+    "ipType": "截图未明确",
+    "regions": [],
+    "regionRaw": "截图未完整列出。",
+    "nodeScale": null,
+    "deviceLimit": "截图标注不限设备",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 25,
+    "minAnnualPrice": 99,
+    "maxMonthlyTraffic": 1800,
+    "bestMonthlyCnyPerGb": 0.1056,
+    "hasOneTimePlan": true,
+    "planCount": 9,
+    "planIds": [
+      "feiv-plan-01",
+      "feiv-plan-02",
+      "feiv-plan-03",
+      "feiv-plan-04",
+      "feiv-plan-05",
+      "feiv-plan-06",
+      "feiv-plan-07",
+      "feiv-plan-08",
+      "feiv-plan-09"
+    ],
+    "scenarios": [
+      "学生低预算",
+      "备用不限时",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "多档周期流量方案。",
+      "永久有效一次性流量包。",
+      "原创IP独享黄金专线（套餐名称描述）。",
+      "适配日常、办公及高流量需求（套餐介绍）。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 54,
+      "maxVerifiableScore": 90,
+      "grade": "B级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 4,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 2,
+        "operationInfo": 1,
+        "scenarioSupport": 4,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "aliases": [
+      "LadderCloud"
+    ],
+    "slug": "tiziyun",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "梯子",
+      "accent": "#06B6D4",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "梯子云收录于机场King品牌数据库，资料标注线路为「IEPL专线」，月付起步 ¥25，年付小包 ¥89/年，共整理 9 档公开套餐资料。",
+    "registrationUrl": "https://varnexa.ladderaff.com/#/?code=YbZWtcH5",
+    "affiliateUrl": "https://varnexa.ladderaff.com/#/?code=YbZWtcH5",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "IEPL专线",
+    "routeRaw": "IEPL专线（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "截图标注不限速",
+    "ipType": "截图未明确",
+    "regions": [],
+    "regionRaw": "截图描述节点地区覆盖多个国家和地区；完整名单及数量未显示。",
+    "nodeScale": null,
+    "deviceLimit": "不限设备",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 25,
+    "minAnnualPrice": 89,
+    "maxMonthlyTraffic": 1600,
+    "bestMonthlyCnyPerGb": 0.1187,
+    "hasOneTimePlan": true,
+    "planCount": 9,
+    "planIds": [
+      "tiziyun-plan-01",
+      "tiziyun-plan-02",
+      "tiziyun-plan-03",
+      "tiziyun-plan-04",
+      "tiziyun-plan-05",
+      "tiziyun-plan-06",
+      "tiziyun-plan-07",
+      "tiziyun-plan-08",
+      "tiziyun-plan-09"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "备用不限时",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "IEPL专线。",
+      "全节点x1倍率。",
+      "不限设备、不限速（截图描述）。",
+      "永久有效买断流量包。",
+      "商业级大流量及私人定制专线。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 66,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 2,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "lingdongyun",
+    "brandName": "灵动云",
+    "aliases": [
+      "LingdongCloud"
+    ],
+    "slug": "lingdongyun",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "灵动",
+      "accent": "#14B8A6",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "灵动云收录于机场King品牌数据库，资料标注线路为「IEPL专线」，月付起步 ¥20，年付小包 ¥99/年，共整理 9 档公开套餐资料。",
+    "registrationUrl": "https://varnexa.lingdongaff.com/#/?code=F7UxEXaY",
+    "affiliateUrl": "https://varnexa.lingdongaff.com/#/?code=F7UxEXaY",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "IEPL专线",
+    "routeRaw": "IEPL优化线路（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "截图标注不限速",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "香港、台湾、日本、新加坡、美国等（截图描述）。",
+    "nodeScale": null,
+    "deviceLimit": "不限设备",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 20,
+    "minAnnualPrice": 99,
+    "maxMonthlyTraffic": 1500,
+    "bestMonthlyCnyPerGb": 0.12,
+    "hasOneTimePlan": true,
+    "planCount": 9,
+    "planIds": [
+      "lingdongyun-plan-01",
+      "lingdongyun-plan-02",
+      "lingdongyun-plan-03",
+      "lingdongyun-plan-04",
+      "lingdongyun-plan-05",
+      "lingdongyun-plan-06",
+      "lingdongyun-plan-07",
+      "lingdongyun-plan-08",
+      "lingdongyun-plan-09"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "IEPL优化线路。",
+      "全节点1倍倍率。",
+      "不限速、不限设备（截图描述）。",
+      "一次性永久流量包。",
+      "提供私人定制专线。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 72,
+      "maxVerifiableScore": 90,
+      "grade": "S级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 8,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "sujie",
+    "brandName": "速界",
+    "aliases": [
+      "SpeedWorld"
+    ],
+    "slug": "sujie",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "速界",
+      "accent": "#3B82F6",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "速界收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥15，年付小包 ¥90/年，共整理 6 档公开套餐资料。",
+    "registrationUrl": "https://work.speedworldaff.cc/#/?code=4LSDv7Qw",
+    "affiliateUrl": "https://work.speedworldaff.cc/#/?code=4LSDv7Qw",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "IPLC专线",
+    "routeRaw": "全 IPLC 专线（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "官方标注不限速、单节点最高2.5Gbps",
+    "ipType": "截图未明确",
+    "regions": [],
+    "regionRaw": "截图未完整列出。",
+    "nodeScale": null,
+    "deviceLimit": "不限设备",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 15,
+    "minAnnualPrice": 90,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.18,
+    "hasOneTimePlan": false,
+    "planCount": 6,
+    "planIds": [
+      "sujie-plan-01",
+      "sujie-plan-02",
+      "sujie-plan-03",
+      "sujie-plan-04",
+      "sujie-plan-05",
+      "sujie-plan-06"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "全 IPLC 专线。",
+      "全节点x1倍率。",
+      "单节点最高2.5Gbps（官方描述）。",
+      "晚高峰不降速（官方描述）。",
+      "支持 Netflix、Disney+、ChatGPT 等（截图描述）。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 60,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 13,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 8,
+        "clientCompatibility": 4,
+        "regionTransparency": 2,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "aliases": [
+      "LightYearLadder"
+    ],
+    "slug": "guangnianti",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "光年",
+      "accent": "#6366F1",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "光年梯收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥18，年付小包 ¥89/年，共整理 7 档公开套餐资料。",
+    "registrationUrl": "https://ggmq.gntaff.com/#/?code=PGWKvyWl",
+    "affiliateUrl": "https://ggmq.gntaff.com/#/?code=PGWKvyWl",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "IPLC专线",
+    "routeRaw": "全程IPLC专线（截图描述）",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "截图标注晚高峰不限速，单节点最高2.5Gbps",
+    "ipType": "原生IP（截图描述）",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚"
+    ],
+    "regionRaw": "香港、台湾、日本、新加坡、马来西亚、美国等；截图未给出节点数量。",
+    "nodeScale": null,
+    "deviceLimit": "不限设备",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 18,
+    "minAnnualPrice": 89,
+    "maxMonthlyTraffic": 900,
+    "bestMonthlyCnyPerGb": 0.1444,
+    "hasOneTimePlan": true,
+    "planCount": 7,
+    "planIds": [
+      "guangnianti-plan-01",
+      "guangnianti-plan-02",
+      "guangnianti-plan-03",
+      "guangnianti-plan-04",
+      "guangnianti-plan-05",
+      "guangnianti-plan-06",
+      "guangnianti-plan-07"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "AI工具场景",
+      "多设备家庭"
+    ],
+    "advantages": [
+      "全程IPLC专线。",
+      "全节点x1倍率。",
+      "原生IP（截图描述）。",
+      "官方标注单节点最高2.5Gbps。",
+      "支持 ChatGPT、TikTok（截图描述）。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 69,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 13,
+        "routeTransparency": 14,
+        "trafficConfig": 9,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 10,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "langwang",
+    "brandName": "浪网",
+    "aliases": [
+      "WaveNet"
+    ],
+    "slug": "langwang",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "浪网",
+      "accent": "#0284C7",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "浪网收录于机场King品牌数据库，资料标注线路为「BGP优化线路」，月付起步 ¥30，年付小包 ¥119/年，共整理 9 档公开套餐资料。",
+    "registrationUrl": "https://varnexa.wavenetaff.com/#/?code=wd3PC2Dd",
+    "affiliateUrl": "https://varnexa.wavenetaff.com/#/?code=wd3PC2Dd",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "BGP优化线路",
+    "routeRaw": "截图描述BGP多线路智能调度+专线级出口",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "截图描述不限速",
+    "ipType": "截图未明确",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "regionRaw": "截图提及香港、台湾、日本、新加坡、美国等，具体节点数量未明确。",
+    "nodeScale": null,
+    "deviceLimit": "不限设备",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "截图未明确",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 30,
+    "minAnnualPrice": 119,
+    "maxMonthlyTraffic": 2000,
+    "bestMonthlyCnyPerGb": 0.1,
+    "hasOneTimePlan": true,
+    "planCount": 9,
+    "planIds": [
+      "langwang-plan-01",
+      "langwang-plan-02",
+      "langwang-plan-03",
+      "langwang-plan-04",
+      "langwang-plan-05",
+      "langwang-plan-06",
+      "langwang-plan-07",
+      "langwang-plan-08",
+      "langwang-plan-09"
+    ],
+    "scenarios": [
+      "备用不限时",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "BGP多线路智能调度与专线级出口（截图描述）。",
+      "全节点x1倍率。",
+      "不限速、不限设备（截图描述）。",
+      "多档周期套餐与一次性流量包。",
+      "支持AI、流媒体等使用场景（截图介绍）。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 67,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 9,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 8,
+        "operationInfo": 1,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "bianyuan",
+    "brandName": "边缘节点",
+    "aliases": [
+      "EdgeNode",
+      "Lonka"
+    ],
+    "slug": "bianyuan",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "边缘",
+      "accent": "#8B5CF6",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "边缘节点收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥15，年付小包 ¥89/年，共整理 10 档公开套餐资料。",
+    "registrationUrl": "https://erfdd.lonka.click/#/?code=KdpRYr5Q",
+    "affiliateUrl": "https://erfdd.lonka.click/#/?code=KdpRYr5Q",
+    "couponCode": "by668 / xk808",
+    "couponDiscountRate": 0.78,
+    "couponDiscountLabel": "78折（by668 限标准套餐）/ 8折（xk808 适用专享至极限及限时年付）",
+    "couponConditions": "不同套餐对应不同优惠码：极界·标准套餐使用 by668（78折）；专享/进阶/高级/极限及限时年付小包使用 xk808（8折）；限时体验月付小包暂无优惠",
+    "couponExcluded": [
+      "限时体验月付小包"
+    ],
+    "couponStatus": "VERIFIED_FROM_SOURCE",
+    "routeType": "IPLC专线",
+    "routeRaw": "IPLC 国际专线",
+    "protocols": [],
+    "protocolsRaw": "待核实",
+    "trafficMultiplier": null,
+    "trafficMultiplierLabel": "全节点 1 倍倍率",
+    "speedClaim": "最高 2.5Gbps",
+    "ipType": "原生 IP 线路",
+    "regions": [],
+    "regionRaw": "待核实",
+    "nodeScale": null,
+    "deviceLimit": "不限制设备连接数量",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "待核实",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 15,
+    "minAnnualPrice": 89,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.175,
+    "hasOneTimePlan": true,
+    "planCount": 10,
+    "planIds": [
+      "bianyuan-plan-01",
+      "bianyuan-plan-02",
+      "bianyuan-plan-03",
+      "bianyuan-plan-04",
+      "bianyuan-plan-05",
+      "bianyuan-plan-06",
+      "bianyuan-plan-07",
+      "bianyuan-plan-08",
+      "bianyuan-plan-09",
+      "bianyuan-plan-10"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "AI工具场景",
+      "流媒体场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "退款与售后细则尚未在公开资料中完整披露，建议优先选择月付体验",
+      "完整节点地区与具体节点数量尚未完整公示，需在后台列表复核",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 62,
+      "maxVerifiableScore": 90,
+      "grade": "A级",
+      "dimensions": {
+        "valueScore": 13,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 2,
+        "operationInfo": 1,
+        "scenarioSupport": 4,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  },
+  {
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "aliases": [
+      "JilianCloud"
+    ],
+    "slug": "jilianyun",
+    "logo": {
+      "type": "monogram_svg",
+      "initials": "极连",
+      "accent": "#2563EB",
+      "source": "site_generated_emblem"
+    },
+    "commercialTier": "standard",
+    "commercialRank": null,
+    "foundedYear": null,
+    "description": "极连云收录于机场King品牌数据库，资料标注线路为「IPLC专线」，月付起步 ¥18，年付小包 ¥96/年，共整理 8 档公开套餐资料。",
+    "registrationUrl": "https://kdjhao.jlyvipaff.com/#/?code=CujGkODF",
+    "affiliateUrl": "https://kdjhao.jlyvipaff.com/#/?code=CujGkODF",
+    "couponCode": null,
+    "couponDiscountRate": null,
+    "couponDiscountLabel": null,
+    "couponConditions": null,
+    "couponExcluded": [],
+    "couponStatus": "NONE",
+    "routeType": "IPLC专线",
+    "routeRaw": "IPLC专线",
+    "protocols": [],
+    "protocolsRaw": "截图未明确",
+    "trafficMultiplier": 1,
+    "trafficMultiplierLabel": "全节点 1x 倍率（资料描述）",
+    "speedClaim": "官方标注不限速",
+    "ipType": "原生IP（官方资料描述）",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚",
+      "韩国",
+      "泰国",
+      "德国",
+      "法国",
+      "英国",
+      "土耳其"
+    ],
+    "regionRaw": "- 香港×20\n- 台湾×10\n- 日本×10\n- 新加坡×10\n- 马来西亚×10\n- 美国×10\n- 泰国×1\n- 德国×1\n- 法国×1\n- 英国×1\n- 土耳其×1\n- 韩国×1",
+    "nodeScale": null,
+    "deviceLimit": "不限同时使用客户端数量",
+    "clientSupport": "待核实（资料未明确）",
+    "clientMode": "unknown",
+    "supportsThirdPartySub": null,
+    "refundPolicy": "不接受退款",
+    "paymentMethods": "待核实（常见支持支付宝/微信，以结账页为准）",
+    "minMonthlyPrice": 18,
+    "minAnnualPrice": 96,
+    "maxMonthlyTraffic": 1000,
+    "bestMonthlyCnyPerGb": 0.122,
+    "hasOneTimePlan": true,
+    "planCount": 8,
+    "planIds": [
+      "jilianyun-plan-01",
+      "jilianyun-plan-02",
+      "jilianyun-plan-03",
+      "jilianyun-plan-04",
+      "jilianyun-plan-05",
+      "jilianyun-plan-06",
+      "jilianyun-plan-07",
+      "jilianyun-plan-08"
+    ],
+    "scenarios": [
+      "专线稳定",
+      "学生低预算",
+      "高性价比月付",
+      "备用不限时",
+      "AI工具场景",
+      "多设备家庭",
+      "大流量重度"
+    ],
+    "advantages": [
+      "全IPLC专线。",
+      "官方标注单节点最高2.5Gbps。",
+      "全部节点1倍倍率。",
+      "原生IP（官方资料描述）。",
+      "多地区节点覆盖。"
+    ],
+    "limitations": [
+      "第三方客户端（Clash / Shadowrocket）通用订阅支持情况尚待官网实测核验",
+      "原始资料未明确公开具体传输协议，建议购买前向客服核实",
+      "资料明确标注：不接受退款，首次购买请先用最低档试水",
+      "本站尚未在独立三网环境下完成晚高峰测速，所有速率与解锁能力均为品牌资料声明"
+    ],
+    "suitableUsers": [
+      "预算敏感、月流量在 45–60GB 左右的轻度或学生用户",
+      "看重 IEPL/IPLC 专线架构、追求低延迟与晚高峰稳定潜力的办公/跨境用户",
+      "作为主机场之外的备用不限时流量池用户"
+    ],
+    "unsuitableUsers": [
+      "依赖“100% 永久流媒体解锁”或“零门槛全额退款保证”的绝对化需求用户"
+    ],
+    "objectiveEvaluation": {
+      "score": 77,
+      "maxVerifiableScore": 90,
+      "grade": "S级",
+      "dimensions": {
+        "valueScore": 15,
+        "routeTransparency": 14,
+        "trafficConfig": 12,
+        "billingFlexibility": 12,
+        "clientCompatibility": 4,
+        "regionTransparency": 10,
+        "operationInfo": 4,
+        "scenarioSupport": 6,
+        "liveTestEvidence": 0
+      },
+      "commissionWeight": 0,
+      "liveTestStatus": "NOT_RUN",
+      "rubricVersion": "AK-RUBRIC-2.0"
+    },
+    "sourceIds": [
+      "SRC-02"
+    ],
+    "checkedAt": "2026-12-25",
+    "evidenceStatus": "vendor_reported_only",
+    "testStatus": "not_tested",
+    "lastUpdated": "2026-12-25"
+  }
+]

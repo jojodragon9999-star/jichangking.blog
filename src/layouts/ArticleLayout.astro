@@ -1,0 +1,222 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import BrandLogo from '../components/BrandLogo.astro';
+import { SITE_CONFIG, getLeadBrand, getPlansByBrandId, evidence as allEvidence } from '../lib/data';
+
+export interface HeadingItem {
+  depth: number;
+  slug: string;
+  text: string;
+}
+
+export interface RelatedLink {
+  label: string;
+  href: string;
+  desc?: string;
+}
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface Props {
+  title: string;
+  h1: string;
+  description: string;
+  canonicalPath: string;
+  sectionLabel: string;
+  sectionHref: string;
+  contentGrade: string;
+  primaryKeyword: string;
+  answerFirst: string;
+  updatedAt: string;
+  headings?: HeadingItem[];
+  evidenceIds?: string[];
+  relatedLinks?: RelatedLink[];
+  faqs?: FaqItem[];
+  showLeadSpotlight?: boolean;
+}
+
+const {
+  title,
+  h1,
+  description,
+  canonicalPath,
+  sectionLabel,
+  sectionHref,
+  contentGrade,
+  primaryKeyword,
+  answerFirst,
+  updatedAt,
+  headings = [],
+  evidenceIds = [],
+  relatedLinks = [],
+  faqs = [],
+  showLeadSpotlight = false,
+} = Astro.props;
+
+const lead = getLeadBrand();
+const leadPlans = getPlansByBrandId(lead.brandId);
+const matchedEvidence = allEvidence.filter((e) => evidenceIds.includes(e.evidenceId));
+const tocItems = headings.filter((h) => h.depth === 2 || h.depth === 3);
+
+const jsonLd: Array<Record<string, unknown>> = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: h1,
+    description,
+    image: `${SITE_CONFIG.siteUrl}/og-cover.png`,
+    datePublished: updatedAt,
+    dateModified: updatedAt,
+    author: { '@id': `${SITE_CONFIG.siteUrl}/#organization` },
+    publisher: { '@id': `${SITE_CONFIG.siteUrl}/#organization` },
+    mainEntityOfPage: `${SITE_CONFIG.siteUrl}${canonicalPath}`,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: sectionLabel, item: `${SITE_CONFIG.siteUrl}${sectionHref}` },
+      { '@type': 'ListItem', position: 3, name: h1, item: `${SITE_CONFIG.siteUrl}${canonicalPath}` },
+    ],
+  },
+];
+
+if (faqs.length > 0) {
+  jsonLd.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  });
+}
+---
+<BaseLayout title={title} description={description} canonicalPath={canonicalPath} ogType="article" jsonLd={jsonLd}>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:42px 0 48px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a>
+        <span>/</span>
+        <a href={sectionHref} style="color:#bae6fd;">{sectionLabel}</a>
+        <span>/</span>
+        <span style="color:#e2e8f0;">正文</span>
+      </nav>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+        <span class="ak-pill ak-pill-dark">{sectionLabel}</span>
+        <span class="ak-pill ak-pill-dark">专题评级：{contentGrade}</span>
+        <span class="ak-pill ak-pill-dark">核验日期：{updatedAt}</span>
+        <span class="ak-pill ak-pill-dark">核心主题：{primaryKeyword}</span>
+      </div>
+      <h1 style="margin:0 0 14px;font-size:clamp(1.62rem,3.4vw,2.55rem);line-height:1.24;color:#ffffff;max-width:920px;">{h1}</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:820px;font-size:0.98rem;">{description}</p>
+    </div>
+  </section>
+
+  <div class="ak-container" style="padding-top:34px;">
+    <div class="ak-article-grid">
+      <article class="ak-card" style="padding:clamp(20px,3vw,36px);">
+        <div class="ak-answer-first">
+          <div style="font-size:0.78rem;font-weight:800;letter-spacing:0.06em;color:var(--ak-glacier-deep);margin-bottom:6px;">ANSWER-FIRST 核心结论</div>
+          <p style="margin:0;color:var(--ak-navy-900);font-weight:500;font-size:0.98rem;">{answerFirst}</p>
+        </div>
+
+        <div class="ak-prose">
+          <slot />
+        </div>
+
+        {showLeadSpotlight && (
+          <section style="margin-top:36px;padding:24px;border-radius:22px;background:linear-gradient(145deg,#09132b,#14254d);color:#f8fafc;border:1px solid rgba(125,211,252,0.22);">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px;">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <BrandLogo name={lead.brandName} initials={lead.logo.initials} accent={lead.logo.accent} size={46} />
+                <div>
+                  <span class="ak-pill ak-pill-dark" style="margin-bottom:4px;">第一商业主推 · 推广位披露</span>
+                  <h2 style="margin:0;font-size:1.25rem;color:#fff;border:none;padding:0;">{lead.brandName}（全 IEPL 专线 · 全节点 1x 倍率）</h2>
+                </div>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;">
+                <a href={`/brands/${lead.slug}/`} class="ak-btn ak-btn-glass ak-btn-sm">查看深度评测</a>
+                {lead.affiliateUrl && (
+                  <a href={lead.affiliateUrl} target="_blank" rel="nofollow sponsored noopener" class="ak-btn ak-btn-primary ak-btn-sm">前往可信云官网 →</a>
+                )}
+              </div>
+            </div>
+            <p style="margin:0 0 14px;font-size:0.9rem;color:#cbd5e1;">
+              收录 {leadPlans.length} 档套餐（年费小礼包 ¥96/年 60GB/月、基础版 ¥25/月 150GB/月、轻量不限时 ¥50/50GB 等），优惠码 <code style="background:rgba(56,189,248,0.18);padding:2px 7px;border-radius:6px;color:#7dd3fc;">{lead.couponCode}</code>。注：基础版存在 ¥20/¥25 历史版本冲突，请以官网结账页实时核验为准。
+            </p>
+            <div style="font-size:0.78rem;color:#94a3b8;">{SITE_CONFIG.affiliateDisclosure}</div>
+          </section>
+        )}
+
+        {faqs.length > 0 && (
+          <section style="margin-top:38px;" aria-labelledby="article-faq-heading">
+            <h2 id="article-faq-heading" style="margin:0 0 16px;font-size:1.35rem;color:var(--ak-navy-900);">常见问题与直接解答（FAQ）</h2>
+            {faqs.map((item) => (
+              <details class="ak-faq-item">
+                <summary>
+                  <span>{item.question}</span>
+                  <span aria-hidden="true" style="color:var(--ak-glacier-deep);font-size:1.1rem;">+</span>
+                </summary>
+                <div class="ak-faq-body">{item.answer}</div>
+              </details>
+            ))}
+          </section>
+        )}
+
+        {matchedEvidence.length > 0 && (
+          <section style="margin-top:32px;padding:18px;border-radius:16px;background:var(--ak-bg);border:1px solid var(--ak-border);">
+            <h3 style="margin:0 0 10px;font-size:0.98rem;color:var(--ak-navy-900);">本文引用事实来源与证据边界</h3>
+            <ul style="margin:0;padding-left:18px;font-size:0.86rem;color:var(--ak-text-secondary);">
+              {matchedEvidence.map((ev) => (
+                <li style="margin-bottom:6px;">
+                  <strong>{ev.evidenceId}</strong>（{ev.title}）：{ev.scope}。局限：{ev.limitations}。
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {relatedLinks.length > 0 && (
+          <section style="margin-top:34px;">
+            <h3 style="margin:0 0 14px;font-size:1.08rem;color:var(--ak-navy-900);">延伸阅读与语义内链</h3>
+            <div class="ak-grid-2">
+              {relatedLinks.map((rl) => (
+                <a href={rl.href} class="ak-card ak-card-3d" style="padding:16px;border-radius:16px;display:block;">
+                  <strong style="display:block;color:var(--ak-navy-900);margin-bottom:4px;font-size:0.95rem;">{rl.label} →</strong>
+                  {rl.desc && <span style="font-size:0.83rem;color:var(--ak-text-muted);">{rl.desc}</span>}
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+      </article>
+
+      <aside class="ak-toc" aria-label="文章目录与快捷工具" data-pagefind-ignore="all">
+        <div style="font-size:0.82rem;font-weight:800;color:var(--ak-navy-900);letter-spacing:0.04em;text-transform:uppercase;">本文章节导航</div>
+        {tocItems.length > 0 ? (
+          <ul>
+            {tocItems.map((h) => (
+              <li style={h.depth === 3 ? 'padding-left:12px;' : ''}>
+                <a href={`#${h.slug}`}>{h.text}</a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p style="font-size:0.84rem;color:var(--ak-text-muted);margin:10px 0 0;">阅读右侧完整分析与数据表。</p>
+        )}
+
+        <div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--ak-border);display:flex;flex-direction:column;gap:8px;">
+          <a href="/compare/" class="ak-btn ak-btn-primary ak-btn-sm" style="width:100%;">打开套餐比较器</a>
+          <a href="/ranking/overall/" class="ak-btn ak-btn-secondary ak-btn-sm" style="width:100%;">查看双轨排行榜</a>
+          <a href="/coupons/" class="ak-btn ak-btn-secondary ak-btn-sm" style="width:100%;">查询全站优惠码</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</BaseLayout>

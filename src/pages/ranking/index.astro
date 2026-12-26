@@ -1,0 +1,79 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DualRankingBoard from '../../components/DualRankingBoard';
+import { SITE_CONFIG, brands } from '../../lib/data';
+
+const categories = [
+  { slug: 'overall', title: '双轨综合排行榜', desc: '商业推荐榜（主推可信云）与客观资料评价榜严格分离展示。' },
+  { slug: 'value', title: '每 GB 性价比榜', desc: '按月付套餐名义每 GB 成本由低到高透明排序。' },
+  { slug: 'cheap', title: '低价入门排行榜', desc: '聚焦月付 ¥14.9–¥25 起步与百元内年付小包方案。' },
+  { slug: 'premium', title: 'IEPL/IPLC 专线榜', desc: '筛选资料明确标注 IEPL 或 IPLC 专线架构的品牌。' },
+  { slug: 'traffic', title: '大流量重度排行', desc: '按最高月度流量（600GB–2TB）排序，适合团队与 4K 用户。' },
+  { slug: 'annual', title: '年付与不限时榜', desc: '汇总年付小包及提供永久不限时流量包的品牌档案。' },
+];
+---
+<BaseLayout
+  title="2027 机场排行榜｜商业推荐榜与客观资料评价榜双轨系统"
+  description="机场King 双轨排行榜系统：商业推荐顺序与客观资料评价完全分离（佣金权重为 0），支持按价格、流量、IEPL/IPLC 线路、套餐周期与优惠码实时筛选。"
+  canonicalPath="/ranking/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">机场排行榜</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">DUAL-TRACK RANKING ENGINE · AK-RUBRIC-2.0</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.55rem);color:#ffffff;">2027 机场排行榜（双轨透明评级）</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        商业推荐榜按项目授权推广顺位呈现（第一商业主推：可信云）；客观资料评价榜基于 8 项公开资料维度独立计分（满分 90 分，佣金权重 = 0），无实测样本的测速分恒定标注为 <code>NOT_RUN (0)</code>。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-grid-3" style="margin-bottom:32px;">
+        {categories.map((c) => (
+          <a href={`/ranking/${c.slug}/`} class="ak-card ak-card-3d" style="padding:18px;display:block;">
+            <strong style="display:block;color:#09132b;font-size:1.05rem;margin-bottom:6px;">{c.title} →</strong>
+            <span style="font-size:0.85rem;color:#475569;">{c.desc}</span>
+          </a>
+        ))}
+      </div>
+
+      <DualRankingBoard client:load />
+
+      <div class="ak-card" style="margin-top:32px;">
+        <h2 style="margin:0 0 12px;font-size:1.25rem;color:#09132b;">客观资料评价榜（AK-RUBRIC-2.0）透明计分规则</h2>
+        <p style="font-size:0.9rem;color:#475569;margin:0 0 14px;">
+          本站点严禁“暗箱打分”或以商业佣金操控排名。以下为全部 9 个评价维度及权重：
+        </p>
+        <div class="ak-table-wrap">
+          <table class="ak-table">
+            <thead>
+              <tr>
+                <th>评价维度</th>
+                <th>满分权重</th>
+                <th>数据口径与透明度说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1. 套餐性价比</td><td class="ak-num">15 分</td><td>按月付常规档名义每 GB 成本分档（≤¥0.14 得 15 分，数据不全按保守分计）。</td></tr>
+              <tr><td>2. 线路资料完整度</td><td class="ak-num">15 分</td><td>资料明确标注 IEPL/IPLC 专线（14 分）、BGP/中转（9 分）或未明确（4 分）。</td></tr>
+              <tr><td>3. 流量配置覆盖</td><td class="ak-num">12 分</td><td>是否覆盖从轻度到 1TB+ 重度月度流量梯度。</td></tr>
+              <tr><td>4. 付款灵活性</td><td class="ak-num">12 分</td><td>月付（4 分）+ 年付（4 分）+ 一次性不限时流量包（4 分）。</td></tr>
+              <tr><td>5. 客户端兼容性</td><td class="ak-num">12 分</td><td>支持通用第三方订阅（12 分）高于仅限专属客户端（7 分）与未知（4 分）。</td></tr>
+              <tr><td>6. 节点地区透明度</td><td class="ak-num">10 分</td><td>公开节点地区清单与数量分布的清晰程度。</td></tr>
+              <tr><td>7. 运营与条款资料</td><td class="ak-num">8 分</td><td>开业年份、传输协议、支付方式及退款条款披露完整度。</td></tr>
+              <tr><td>8. 使用场景资料</td><td class="ak-num">6 分</td><td>AI、流媒体、多设备等场景说明及边界清晰度。</td></tr>
+              <tr><td>9. 独立实测性能证据</td><td class="ak-num">10 分（当前 0）</td><td>尚未部署授权三网监测节点，当前全站统一标注 <code>NOT_RUN (0)</code>，不虚构任何实测分。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:0.84rem;color:#64748b;margin:12px 0 0;">
+          评级阈值：收录有效套餐不足 2 档的品牌（如大佬云）强制归类为「待核实」；可核验分 ≥ 72 为 S级，58–71 为 A级，&lt; 58 为 B级。{SITE_CONFIG.affiliateDisclosure}
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

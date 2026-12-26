@@ -1,0 +1,80 @@
+[
+  {
+    "id": "faq-coupon-where",
+    "category": "coupon",
+    "question": "机场优惠码在哪里填写？输入后价格没变化怎么办？",
+    "answer": "绝大多数机场使用 V2Board、XBoard 或 SSPanel 面板：选定套餐和付款周期进入“订单确认 / 结账页”后，在页面中下部可见“有优惠券？”输入框，粘贴优惠码后必须点击右侧“验证”按钮。如果点击后总价未变，常见原因包括：① 优惠码区分大小写或夹带前后空格（如 U1S1、1FLYYUN）；② 当前选中的是一次性不限时包或特价年付包，不在适用范围内；③ 优惠码仅限新用户首单或已达使用上限；④ 活动已过期。未看到实付金额减少前请勿直接支付。",
+    "relatedUrls": [
+      { "label": "优惠码使用教程", "href": "/coupons/how-to-use/" },
+      { "label": "机场优惠码大全", "href": "/coupons/" }
+    ]
+  },
+  {
+    "id": "faq-coupon-vs-plan-discount",
+    "category": "coupon",
+    "question": "机场优惠码和套餐自带年付折扣有什么区别？能叠加吗？",
+    "answer": "套餐自带折扣（如年付比月付 12 倍总价更低）是商家写在定价表里的长期周期价差；而优惠码是在订单结账页额外输入的促销凭证。部分机场允许在年付价基础上再叠用优惠码，但也有机场限制优惠码仅适用于月付或禁止与特价包叠加。机场指南严格区分两者，绝不把套餐长期折扣误标为优惠码折扣。",
+    "relatedUrls": [
+      { "label": "年付套餐比较", "href": "/plans/annual/" },
+      { "label": "优惠比较器", "href": "/tools/#coupon-compare" }
+    ]
+  },
+  {
+    "id": "faq-coupon-repeat",
+    "category": "coupon",
+    "question": "机场优惠码可以重复使用吗？有使用期限吗？",
+    "answer": "取决于后台配置：常规促销码通常分为“每账户限用一次（首单有效）”和“活动期内可循环用于续费”两类；同时后台可设置绝对到期时间或总领取次数上限。本站数据库中每条优惠码均标注最后核验日期与状态（ACTIVE/PENDING/EXPIRED/UNKNOWN），并支持失效反馈。",
+    "relatedUrls": [
+      { "label": "最新优惠码查询", "href": "/coupons/latest/" }
+    ]
+  },
+  {
+    "id": "faq-multiplier",
+    "category": "tech",
+    "question": "机场流量倍率是什么意思？实际流量怎么算？",
+    "answer": "流量倍率决定实际数据传输量折算为账户计费流量的比例，核心公式为：计费流量 = 实际传输流量 × 节点倍率。例如某节点标注 2x 倍率，下载 10GB 文件会扣除 20GB 套餐流量；若是全节点 x1 倍率（如可信云品牌资料所述），则传输 10GB 即计费 10GB。注意：面板已扣除的数值本身就是计费流量，计算剩余配额时切勿再次乘以倍率。",
+    "relatedUrls": [
+      { "label": "流量倍率完整解释", "href": "/knowledge/traffic-multiplier/" },
+      { "label": "机场流量计算器", "href": "/tools/#traffic-calc" }
+    ]
+  },
+  {
+    "id": "faq-iepl-iplc",
+    "category": "tech",
+    "question": "IEPL 专线和 IPLC 专线机场有什么区别？普通用户怎么选？",
+    "answer": "IPLC（国际私用出租线路）偏重物理层点对点独占电路，IEPL（国际以太网专线）是基于以太网二层架构的国际点对点专线。对普通代理用户而言，两者最大的共同优势是跨境段走企业专线而非拥堵的公网国际出口，晚高峰丢包与抖动显著优于普通直连或廉价公网中转。选购时不应只看宣传字样，更应结合单价、倍率、晚高峰实测稳定性以及是否提供小额月付试错来综合判断。",
+    "relatedUrls": [
+      { "label": "IEPL 与 IPLC 深度对比", "href": "/knowledge/iepl-vs-iplc/" },
+      { "label": "IEPL 机场推荐", "href": "/recommend/iepl/" }
+    ]
+  },
+  {
+    "id": "faq-onetime-vs-monthly",
+    "category": "plan",
+    "question": "一次性不限时流量包和月付/年付套餐哪个更划算？",
+    "answer": "二者服务于完全不同的使用频率，不能简单用总价除以月份直接混比。以可信云公开资料为例：轻量不限时为 50 元 / 50GB 一次性（名义 1.00 元/GB），适合每月仅用 3–10GB 的低频或备用场景；而基础版 25 元/月（150GB/月，名义 0.17 元/GB）或年费小礼包 96 元/年（60GB/月，月均 8 元、名义 0.13 元/GB）在持续日常使用下每 GB 成本远低于不限时包。",
+    "relatedUrls": [
+      { "label": "机场套餐比较器", "href": "/tools/#plan-compare" },
+      { "label": "可信云完整评测", "href": "/brands/xinyun/" }
+    ]
+  },
+  {
+    "id": "faq-xinyun-plan-pick",
+    "category": "brand",
+    "question": "可信云 6 档套餐里，新手第一次买选哪一档最合适？",
+    "answer": "建议按月流量与试错成本选择：新手首月试用优先选基础版（25元/月，150GB/月，x1倍率），确认本地宽带晚高峰体验稳定后，月耗在 60GB 以内的轻度用户可考虑年费小礼包（96元/年，折合 8元/月），月耗不足 10GB 的备用用户可选轻量不限时（50元/50GB 一次性），重度观影用户则按实际消耗选择标准版（300GB）或更高档位。",
+    "relatedUrls": [
+      { "label": "可信云品牌专题", "href": "/brands/xinyun/" }
+    ]
+  },
+  {
+    "id": "faq-client-choice",
+    "category": "client",
+    "question": "新手使用机场应该选 Clash、Shadowrocket 还是 v2rayN？",
+    "answer": "按操作系统选择最省心：Windows 和 macOS 优先推荐开源活跃的 Clash Verge Rev（Mihomo 内核），Windows 轻量用户也可选 v2rayN；Android 推荐 Clash Meta for Android 或 v2rayNG；iOS / iPadOS 用户首选 Shadowrocket（需非国区 Apple ID 在 App Store 购买）。下载软件务必认准 GitHub 官方仓库或官方商店，切勿运行来历不明的破解版。",
+    "relatedUrls": [
+      { "label": "客户端选择指南", "href": "/clients/selection-guide/" },
+      { "label": "Clash 使用指南", "href": "/clients/clash/" }
+    ]
+  }
+]

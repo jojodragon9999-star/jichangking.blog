@@ -1,0 +1,374 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DualRankingBoard from '../../components/DualRankingBoard';
+import { SITE_CONFIG, brands, plans, getObjectiveRankedBrands } from '../../lib/data';
+
+type CategoryKey = 'overall' | 'value' | 'cheap' | 'premium' | 'traffic' | 'annual';
+
+export function getStaticPaths() {
+  return [
+    {
+      params: { category: 'overall' },
+      props: {
+        key: 'overall' as CategoryKey,
+        title: '2027 机场综合排行榜与品牌合集',
+        h1: '2027 机场综合排行榜与品牌合集（商业推荐与客观评价双轨）',
+        desc: '汇总全站 34 家机场品牌双轨排行，完整公开 9 维客观评价规则、商业推广位次与各梯队代表品牌深度分析。',
+        initialSort: 'score' as const,
+        initialRoute: 'all',
+        initialBilling: 'all',
+      },
+    },
+    {
+      params: { category: 'value' },
+      props: {
+        key: 'value' as CategoryKey,
+        title: '2027 高性价比机场排行榜（按每 GB 成本排序）',
+        h1: '高性价比机场排行榜：34 家品牌月付每 GB 名义成本横评',
+        desc: '严格区分月付、年付与一次性包，基于统一套餐库复算每 GB 名义成本，帮助预算敏感用户识别真正高性价比方案。',
+        initialSort: 'unit_cost' as const,
+        initialRoute: 'all',
+        initialBilling: 'all',
+      },
+    },
+    {
+      params: { category: 'cheap' },
+      props: {
+        key: 'cheap' as CategoryKey,
+        title: '2027 便宜机场排行榜（月付 ¥15–¥25 起步真实档位）',
+        h1: '便宜与低价机场排行榜：月付 ¥25 以内真实档位实录',
+        desc: '筛选月付起步价 ≤ ¥25 的真实入库品牌，核对低价档流量、倍率与专属客户端限制，远离“一元机场”隐性坑。',
+        initialSort: 'price_asc' as const,
+        initialRoute: 'all',
+        initialBilling: 'monthly_under_25',
+      },
+    },
+    {
+      params: { category: 'premium' },
+      props: {
+        key: 'premium' as CategoryKey,
+        title: '2027 IEPL / IPLC 高端专线机场排行榜',
+        h1: 'IEPL / IPLC 高端专线机场排行榜',
+        desc: '聚焦资料明确标注 IEPL 或 IPLC 国际专线架构的品牌，对比全节点 1x 倍率、单节点标称带宽与地区覆盖。',
+        initialSort: 'score' as const,
+        initialRoute: 'DEDICATED',
+        initialBilling: 'all',
+      },
+    },
+    {
+      params: { category: 'traffic' },
+      props: {
+        key: 'traffic' as CategoryKey,
+        title: '2027 大流量机场排行榜（500GB–2TB 重度方案）',
+        h1: '大流量机场排行榜：面向 4K 流媒体与团队办公的高配档位',
+        desc: '筛选提供 500GB/月以上重度月付档的品牌，按最高标称流量排序，核算 600GB 至 2TB 套餐单 GB 边际成本。',
+        initialSort: 'traffic_desc' as const,
+        initialRoute: 'all',
+        initialBilling: 'high_traffic',
+      },
+    },
+    {
+      params: { category: 'annual' },
+      props: {
+        key: 'annual' as CategoryKey,
+        title: '2027 年付机场与不限时流量包排行榜',
+        h1: '年付小包与一次性不限时机场排行榜',
+        desc: '筛选提供年付套餐或永久不限时流量包的品牌，按年付门槛排序，清晰区分预付沉没成本与永久备用池价值。',
+        initialSort: 'annual_asc' as const,
+        initialRoute: 'all',
+        initialBilling: 'annual_or_onetime',
+      },
+    },
+  ];
+}
+
+const { category } = Astro.params;
+const { key, title, h1, desc, initialSort, initialRoute, initialBilling } = Astro.props;
+
+const ranked = getObjectiveRankedBrands();
+const sTier = ranked.filter((b) => b.objectiveEvaluation.grade === 'S级');
+const aTier = ranked.filter((b) => b.objectiveEvaluation.grade === 'A级');
+const bTier = ranked.filter((b) => b.objectiveEvaluation.grade === 'B级' || b.objectiveEvaluation.grade === '待核实');
+
+const byUnitCost = [...brands]
+  .filter((b) => b.bestMonthlyCnyPerGb !== null)
+  .sort((a, b) => (a.bestMonthlyCnyPerGb ?? 99) - (b.bestMonthlyCnyPerGb ?? 99));
+
+const cheapBrands = [...brands]
+  .filter((b) => b.minMonthlyPrice !== null && b.minMonthlyPrice <= 25)
+  .sort((a, b) => (a.minMonthlyPrice ?? 999) - (b.minMonthlyPrice ?? 999));
+
+const dedicatedBrands = ranked.filter((b) => /IEPL|IPLC/.test(b.routeType));
+const ieplCount = dedicatedBrands.filter((b) => b.routeType.includes('IEPL')).length;
+const iplcCount = dedicatedBrands.filter((b) => b.routeType.includes('IPLC')).length;
+
+const trafficBrands = [...brands]
+  .filter((b) => (b.maxMonthlyTraffic ?? 0) >= 500)
+  .sort((a, b) => (b.maxMonthlyTraffic ?? 0) - (a.maxMonthlyTraffic ?? 0));
+
+const annualBrands = [...brands]
+  .filter((b) => b.minAnnualPrice !== null)
+  .sort((a, b) => (a.minAnnualPrice ?? 999) - (b.minAnnualPrice ?? 999));
+const oneTimeCount = brands.filter((b) => b.hasOneTimePlan).length;
+const oneTimePlansSample = plans
+  .filter((p) => p.billingCycle === 'one_time' && p.price !== null && p.nominalCnyPerGb !== null)
+  .sort((a, b) => (a.nominalCnyPerGb ?? 99) - (b.nominalCnyPerGb ?? 99))
+  .slice(0, 6);
+
+const categoryContent: Record<
+  CategoryKey,
+  {
+    answerFirst: string;
+    sectionTitle: string;
+    blocks: Array<{ heading: string; body: string }>;
+    faqs: Array<{ q: string; a: string }>;
+    related: Array<{ label: string; href: string }>;
+  }
+> = {
+  overall: {
+    answerFirst: `全站 ${brands.length} 家独立建档品牌中，按 AK-RUBRIC-2.0（满分 90 分可核验资料分，商业权重 = 0）共评出 S 级 ${sTier.length} 家（领衔：${sTier.slice(0, 5).map((b) => b.brandName).join('、')}）、A 级 ${aTier.length} 家及 B 级/待核实 ${bTier.length} 家。商业推广位次以可信云为第一主推，与客观分严格分离。`,
+    sectionTitle: '双轨综合评级结构与跨梯队选购策略',
+    blocks: [
+      {
+        heading: `S 级高透明度梯队（${sTier.length} 家）的共同底座`,
+        body: `入选 S 级的品牌（${sTier.map((b) => b.brandName).join('、')}）均同时满足三项硬特征：公开注明 IEPL 或 IPLC 专线定位、套餐覆盖轻度至重度周期梯度、地区清单与倍率声明相对完整。需明确：S 级体现资料完整度与产品架构成熟度，而非三网晚高峰独立测速背书（实测维度当前恒标 NOT_RUN）。`,
+      },
+      {
+        heading: `A 级均衡梯队（${aTier.length} 家）的差异化切入点`,
+        body: `A 级品牌往往在单一维度具备突出亮点，例如更低月付起步门槛、明确标注 78 折/8 折周期优惠码或公开 Hysteria 2 / VLESS-Reality 协议栈，但在地区节点规模披露或第三方通用订阅开放度方面仍有核查空间。`,
+      },
+      {
+        heading: `B 级与待核实梯队（${bTier.length} 家）的保守风控原则`,
+        body: `资料中若缺失完整价目表（如大佬云仅录得起步档）或截图未标明专线属性，系统不会靠猜想补全，而是如实划入低透明梯队。接触此类品牌时请务必以最低单月档验证实际体验。`,
+      },
+    ],
+    faqs: [
+      { q: '为什么综合榜要拆分商业推荐榜和客观资料评价榜？', a: '商业合作关系决定了推广顺位，但不能污染技术资料核验。双轨分离后，读者既能看清第一商业主推可信云与合作披露，也能独立按 8 项客观字段横向比价。' },
+      { q: '客观资料评价榜的 10 分实测分什么时候会启用？', a: '仅当机场King 在多运营商环境完成可复核的晚高峰连续采样并公开方法学日志后才会启用，在此之前全站统一置 0 并标注 NOT_RUN。' },
+    ],
+    related: [
+      { label: '2027 机场推荐万字指南', href: '/find/best/' },
+      { label: '按每 GB 性价比排行', href: '/ranking/value/' },
+      { label: '多品牌套餐比较器', href: '/compare/' },
+    ],
+  },
+  value: {
+    answerFirst: `以月付周期最优单 GB 名义成本排序，全库最低区间已下探至 ¥${byUnitCost[0]?.bestMonthlyCnyPerGb?.toFixed(4)}/GB（${byUnitCost.slice(0, 4).map((b) => `${b.brandName} ¥${b.bestMonthlyCnyPerGb?.toFixed(3)}`).join('、')}）。但高性价比≠盲买最大流量档，实际单价还取决于真实月耗量与节点倍率。`,
+    sectionTitle: '每 GB 成本核算逻辑与避坑洞察',
+    blocks: [
+      {
+        heading: '区分“标称每 GB”与“有效消费每 GB”',
+        body: `高流量旗舰档（600GB–1.5TB）往往能拉出 ¥0.09–¥0.13/GB 的极低账面单价，但如果个人每月只用 90GB，买 ¥100/1TB 档的实际每 GB 成本高达 ¥1.11/GB，反而比 ¥25/150GB 基础档贵四倍。因此看性价比榜时务必先用流量计算器反推真实月用量。`,
+      },
+      {
+        heading: '倍率如何瞬间放大隐藏单价',
+        body: `如果一家机场月付账面单价 ¥0.12/GB，但晚高峰主力专线节点执行 2x 倍率，则真实等效每 GB 成本直接翻倍至 ¥0.24/GB。这也是全节点 1x 倍率（如可信云等明确标注 1x 的品牌）在中高强度使用下成本更可控的根本原因。`,
+      },
+      {
+        heading: '叠加明确折扣码后的边际单价评估',
+        body: `全站已收录 ${brands.filter((b) => b.couponCode && b.couponStatus !== 'CONFLICT').length} 个可核验优惠码，其中 78 折至 9 折周期码可直接压低月付/季付单价，但多数品牌会排除年付特惠小包或一次性包，结账前需以实付页验证结果为准。`,
+      },
+    ],
+    faqs: [
+      { q: '为什么一次性不限时包的单价不直接参与月付性价比排名？', a: '月付流量按月清零属于“限时租赁”，一次性流量包永久有效属于“买断型备用池”，两者资金占用周期完全不同，混排会严重误导预算决策。' },
+      { q: '如何快速算清折后+倍率后的真实每 GB 成本？', a: '直接使用机场King 性价比计算器（/tools/），同时输入套餐价、流量、节点倍率、预计月耗和折扣率即可输出真实口径。' },
+    ],
+    related: [
+      { label: '性价比与每 GB 计算器', href: '/tools/' },
+      { label: '月付机场套餐专题', href: '/plans/monthly/' },
+      { label: '流量倍率完整解释', href: '/guides/multiplier/' },
+    ],
+  },
+  cheap: {
+    answerFirst: `全站共有 ${cheapBrands.length} 家品牌的月付起步档 ≤ ¥25（最低档涵盖 ${cheapBrands.slice(0, 5).map((b) => `${b.brandName} ¥${b.minMonthlyPrice}`).join('、')}）。相比来路不明的“一元公益节点”，¥15–¥25 月付区间兼顾基础稳定性与较低试错成本。`,
+    sectionTitle: '月付 ¥25 以内低价机场筛选要点与风险红线',
+    blocks: [
+      {
+        heading: '为什么不收录“1 元/3 元机场”',
+        body: `低于带宽底价的极低价机场通常伴随严苛超售、晚高峰大面积丢包、频繁失联或高倍率扣量。机场King 仅收录拥有完整价格梯度、可追溯线路与客户端说明的商业品牌，低价榜聚焦 ¥14.9–¥25 真实可验证入门档。`,
+      },
+      {
+        heading: '低价档最容易被忽略的两项限制：专属客户端与小流量',
+        body: `在月付 ¥15–¥25 梯队中，部分品牌仅允许通过自研专属 App 登录，不支持导入 Clash Verge Rev 或 Shadowrocket；另一些低价档仅给 50GB–100GB 月流量。下单前先核对客户端开放度与是否够用，避免买完无法接入软路由或平板。`,
+      },
+      {
+        heading: '预算在 ¥20–¥25 之间怎么选更稳妥',
+        body: `若只需月均 100–150GB 且看重通用订阅与 1x 倍率，可重点对比 ¥20–¥25 档位的 IEPL/IPLC 入门套餐；若仅用于查资料、收发邮件，建议同时对比百元内年付小包榜（/ranking/annual/）控制全年支出。`,
+      },
+    ],
+    faqs: [
+      { q: '便宜月付机场适合看 4K Netflix 或重度下载吗？', a: '多数 ¥15–¥25 入门档流量在 80GB–160GB/月之间，4K 流媒体每小时约消耗 5–7GB，每天看 2 小时就会超额。重度观影请转向大流量排行榜（/ranking/traffic/）。' },
+      { q: '低价入门档能使用站内 8 折/9 折优惠码吗？', a: '多数品牌的常规月付入门档支持优惠码，但特价促销档或百元年付小包常在排除列表内，建议在优惠码专区核对排除条款。' },
+    ],
+    related: [
+      { label: '便宜与高性价比推荐指南', href: '/find/cheap/' },
+      { label: '学生党预算配置方案', href: '/find/student/' },
+      { label: '全部 22 条优惠码查询', href: '/coupons/' },
+    ],
+  },
+  premium: {
+    answerFirst: `全库共收录 ${dedicatedBrands.length} 家在原始资料中明确标注国际专线架构的品牌（其中 IEPL 标注 ${ieplCount} 家、IPLC 标注 ${iplcCount} 家），客观评分居前包括 ${dedicatedBrands.slice(0, 5).map((b) => `${b.brandName}（${b.routeType}）`).join('、')}。所有专线标识均注明 vendor_reported。`,
+    sectionTitle: 'IEPL / IPLC 专线架构核查方法与选型指南',
+    blocks: [
+      {
+        heading: 'IEPL 与 IPLC 在实际使用中的差异边界',
+        body: `IEPL（以太网专线）与 IPLC（国际私有租用电路）均以规避公网国际出口拥塞为目标，理论上晚高峰抖动显著低于普通公网直连。但对普通消费者而言，入口城市是否就近接入（如广港、沪日、京韩）、带宽是否过度超售，往往比单纯纠结 IEPL 还是 IPLC 字面名词更决定实际体感。`,
+      },
+      {
+        heading: '警惕“混线宣传”与倍率分层',
+        body: `部分机场虽宣传专线，但可能仅高价套餐或高倍率节点（1.5x–3x）走专线，低价档仍走普通公网中转。筛选高端专线榜时，应优先核对“全节点 1x 倍率”声明、是否标明单节点带宽上限（如 2Gbps–2.5Gbps）以及多地区容灾节点数。`,
+      },
+      {
+        heading: '高端场景的客户端与双机场冗余建议',
+        body: `远程办公、高频 AI 工具与跨境会议用户，优先选择支持 Clash Verge Rev / Shadowrocket 通用订阅的专线品牌以实现按域名精细分流；并在主力月付专线之外，搭配一个 ¥50–¥100 一次性不限时流量包作为故障切换备份。`,
+      },
+    ],
+    faqs: [
+      { q: '资料标注 IEPL 专线就一定代表 0 丢包和全解锁 AI 吗？', a: '不是。物理传输链路、落地出口 IP 声誉以及目标平台风控是三个独立变量；专线主要解决跨境传输稳定性，原生 IP 与解锁状态需以官网实时公告和本人月付试测为准。' },
+      { q: 'IEPL 专线机场月付大概多少钱起步？', a: '根据本站 34 家品牌数据库，标注 IEPL/IPLC 专线的常规月付入门档主要集中在 ¥18–¥27/月（100GB–150GB/月），百元内年付小包集中在 ¥84–¥98/年。' },
+    ],
+    related: [
+      { label: 'IEPL 与 IPLC 深度技术解析', href: '/network/iepl/' },
+      { label: 'IEPL 专线推荐专题', href: '/find/iepl/' },
+      { label: '稳定办公机场推荐', href: '/find/stable/' },
+    ],
+  },
+  traffic: {
+    answerFirst: `全站共有 ${trafficBrands.length} 家品牌提供单月 ≥ 500GB 的高流量档位，最高月度标称额度覆盖 1TB 至 2TB（领衔品牌：${trafficBrands.slice(0, 5).map((b) => `${b.brandName} ${b.maxMonthlyTraffic}GB`).join('、')}），适合 4K 影音、云端备份与多设备家庭共享。`,
+    sectionTitle: '500GB–2TB 重度大流量档位选购与并发边界',
+    blocks: [
+      {
+        heading: '重度流量预算拆解：600GB vs 1.2TB 怎么选',
+        body: `若每天观看 2 小时 4K 流媒体（约 12GB/天）并叠加日常办公与 AI 编程，月耗约 400–500GB，选择 600GB/月专业档最均衡；若家庭多人共享、电视盒子追剧或高频拉取 Docker/模型权重，建议直接评估 1TB–1.2TB 旗舰档以压低每 GB 成本。`,
+      },
+      {
+        heading: '核对“不限设备”背后的并发与限速条款',
+        body: `大流量用户常同时挂接手机、笔记本、平板与软路由。即使资料标注“不限设备”，服务商仍通常限制异常高并发 IP 或严禁跨家庭倒卖共享；同时须留意大流量档是否对单连接峰值速率设置上限。`,
+      },
+      {
+        heading: '大流量场景务必开启精细分流避免浪费',
+        body: `在 Clash Verge Rev、Mihomo 或 OpenClash 中务必启用国内直连（GeoSite CN / Direct）与 BT/PT 禁走代理规则，否则国内视频与网盘下载会瞬间吞噬数百 GB 代理配额。`,
+      },
+    ],
+    faqs: [
+      { q: '大流量月付套餐用不完的流量会结转到下个月吗？', a: '周期型月付/年付套餐的月度配额通常按账单日或自然月重置清零，不结转。若月耗波动极大（有时 50GB、有时 300GB），建议基础月付叠加一次性不限时流量包削峰填谷。' },
+      { q: '哪些品牌提供 1TB 以上且单 GB 成本较低的月付方案？', a: '可在上方大流量排行中对比可信云旗舰版（1.2TB/月）、微风网络高阶档（1200GB/月）及其他 1TB–2TB 档位品牌，并用对比工具核算折后单价。' },
+    ],
+    related: [
+      { label: '大流量机场套餐专题', href: '/plans/traffic/' },
+      { label: '4K 流媒体机场推荐', href: '/find/streaming/' },
+      { label: 'OpenWrt 软路由配置指南', href: '/clients/openwrt/' },
+    ],
+  },
+  annual: {
+    answerFirst: `全库共收录 ${annualBrands.length} 家提供年付套餐的品牌（百元内年付小包起价 ¥${annualBrands[0]?.minAnnualPrice ?? '待核'}/年，代表：${annualBrands.slice(0, 4).map((b) => `${b.brandName} ¥${b.minAnnualPrice}`).join('、')}）以及 ${oneTimeCount} 家提供永久不限时流量包的品牌。两者账本逻辑截然不同。`,
+    sectionTitle: '年付小包与永久不限时流量包的风险与账本对比',
+    blocks: [
+      {
+        heading: '百元内年付小包（¥79–¥99/年）：折合月均仅 ¥6.6–¥8.3，但须评估预付风险',
+        body: `年付小包通常每月重置 40GB–60GB 流量，对只查文献、偶尔使用 AI 与社交媒体的学生党极其友好。但请牢记两条铁律：① 年付需一次性预付 12 个月费用且多数不支持中途退款；② 优惠码通常排除特惠年付小包。从未用过的品牌建议先买 1 个月基础档验证后再转年付。`,
+      },
+      {
+        heading: `一次性不限时流量包（库内 ${oneTimeCount} 家支持）：最佳故障冗余备用池`,
+        body: `按全站数据统计，单 GB 成本最低的一批不限时包包括 ${oneTimePlansSample.slice(0, 4).map((p) => `${p.brandName}「${p.planName}」¥${p.price}/${p.trafficRaw}`).join('、')}。一次性包不按月清零、不虚构月均价，非常适合作为主力机场故障时的备用线路，或极低频用户的长期随用随扣池。`,
+      },
+      {
+        heading: '年付 vs 不限时怎么搭配最省心',
+        body: `高频刚需用户（月耗 >120GB）选“稳定月付主力 + ¥50 级一次性备用包”；低频刚需用户（月耗 20–50GB）选“试水满意后的百元年付小包”；极低频应急用户（月耗 <15GB）直接买一个 100GB–200GB 不限时包往往能用 1 年以上。`,
+      },
+    ],
+    faqs: [
+      { q: '为什么机场King 绝不把一次性不限时包除以 12 折算“月均价”？', a: '不限时流量包的消耗速度完全取决于个人用量：用得快可能 1 个月用完，用得慢可能用 2 年。人为除以 12 制造虚假低月价会误导消费者，因此本站一律按总价与单 GB 实付核算。' },
+      { q: '买年付小包前必须核查哪三件事？', a: '第一，核查每月重置流量是否够用（超额后购买重置包通常比直接升月付贵）；第二，确认客户端是否兼容自己的主力设备；第三，核实是否支持退款并先用短周期试水。' },
+    ],
+    related: [
+      { label: '年付机场深度算账指南', href: '/plans/annual/' },
+      { label: '不限时流量包专题对比', href: '/plans/lifetime/' },
+      { label: '学生党高性价比选型', href: '/find/student/' },
+    ],
+  },
+};
+
+const current = categoryContent[key];
+
+const jsonLd: Array<Record<string, unknown>> = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: '机场排行榜', item: `${SITE_CONFIG.siteUrl}/ranking/` },
+      { '@type': 'ListItem', position: 3, name: title, item: `${SITE_CONFIG.siteUrl}/ranking/${category}/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: current.faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+---
+<BaseLayout title={title} description={desc} canonicalPath={`/ranking/${category}/`} jsonLd={jsonLd}>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><a href="/ranking/" style="color:#bae6fd;">机场排行榜</a><span>/</span><span style="color:#e2e8f0;">{title}</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">RANKING CATEGORY · 佣金权重 = 0</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.65rem,3.2vw,2.45rem);color:#ffffff;">{h1}</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">{desc}</p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-answer-first">
+        <div style="font-size:0.78rem;font-weight:800;color:var(--ak-glacier-deep);margin-bottom:6px;">榜单核心结论（ANSWER-FIRST）</div>
+        <p style="margin:0;color:#09132b;">{current.answerFirst}</p>
+      </div>
+
+      <DualRankingBoard client:load initialSort={initialSort} initialRoute={initialRoute} initialBilling={initialBilling} />
+
+      <div class="ak-card" style="margin-top:32px;">
+        <h2 style="margin:0 0 14px;font-size:1.3rem;color:#09132b;">{current.sectionTitle}</h2>
+        <div class="ak-prose">
+          {current.blocks.map((blk) => (
+            <>
+              <h3>{blk.heading}</h3>
+              <p>{blk.body}</p>
+            </>
+          ))}
+          <p style="font-size:0.86rem;color:#64748b;">
+            数据来源与核验日期：基于 {SITE_CONFIG.updatedAt} 统一数据库实时计算（商业权重 = 0，实测速度标记 NOT_RUN）。{SITE_CONFIG.affiliateDisclosure}
+          </p>
+        </div>
+      </div>
+
+      <section style="margin-top:28px;">
+        <h2 style="margin:0 0 14px;font-size:1.25rem;color:#09132b;">本榜单常见问题（FAQ）</h2>
+        {current.faqs.map((f) => (
+          <details class="ak-faq-item">
+            <summary>
+              <span>{f.q}</span>
+              <span aria-hidden="true" style="color:var(--ak-glacier-deep);">+</span>
+            </summary>
+            <div class="ak-faq-body">{f.a}</div>
+          </details>
+        ))}
+      </section>
+
+      <div class="ak-card" style="margin-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+        <strong style="color:#09132b;">延伸研究与决策工具：</strong>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          {current.related.map((r) => (
+            <a href={r.href} class="ak-btn ak-btn-secondary ak-btn-sm">{r.label} →</a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

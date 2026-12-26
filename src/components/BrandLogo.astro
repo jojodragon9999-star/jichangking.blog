@@ -1,0 +1,20 @@
+---
+export interface Props {
+  name: string;
+  initials: string;
+  accent?: string;
+  size?: number;
+}
+
+const { name, initials, accent = '#38BDF8', size = 44 } = Astro.props;
+const idSuffix = name.replace(/[^a-zA-Z0-9]/g, '') + String(size);
+---
+<span
+  class="ak-brand-emblem"
+  style={`display:inline-flex;align-items:center;justify-content:center;width:${size}px;height:${size}px;border-radius:${Math.round(size * 0.28)}px;background:linear-gradient(140deg,#09132b 0%,#152852 55%,${accent} 145%);color:#f8fafc;font-weight:800;font-size:${Math.round(size * 0.34)}px;letter-spacing:-0.02em;box-shadow:0 10px 22px -10px ${accent}88,inset 0 1px 0 rgba(255,255,255,0.28);flex-shrink:0;border:1px solid rgba(255,255,255,0.16);`}
+  title={`${name}（本站设计标识）`}
+  aria-label={`${name} 品牌标识`}
+  data-emblem-id={idSuffix}
+>
+  {initials}
+</span>

@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { getSiteStats } from '../../lib/data';
+
+const articles = (await getCollection('articles', (e) => e.data.section === 'find')).sort((a, b) =>
+  a.data.slug === 'best' ? -1 : b.data.slug === 'best' ? 1 : a.data.slug.localeCompare(b.data.slug)
+);
+const stats = getSiteStats();
+---
+<BaseLayout
+  title="2027 机场推荐专题总览｜按预算、专线、流媒体与 AI 场景精准选型"
+  description="机场King 推荐专题中心：涵盖 2027 机场推荐万字指南、便宜学生党、稳定办公、IEPL/IPLC 专线、流媒体与 AI 工具 8 大核心选型专题。"
+  canonicalPath="/find/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">机场推荐</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">RECOMMENDATION HUB · {articles.length} 大细分专题</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.55rem);color:#ffffff;">2027 机场推荐与场景选型专题</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        结合全站 {stats.brandCount} 家品牌与 {stats.planCount} 档真实套餐数据库，按真实预算、线路架构与核心场景逐一拆解，避免笼统推荐。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-grid-2">
+        {articles.map((item) => (
+          <a href={`/find/${item.data.slug}/`} class="ak-card ak-card-3d" style="display:flex;flex-direction:column;justify-content:space-between;gap:12px;">
+            <div>
+              <div style="display:flex;gap:8px;margin-bottom:10px;">
+                <span class="ak-pill ak-pill-indigo">评级 {item.data.contentGrade}</span>
+                <span class="ak-pill ak-pill-glacier">{item.data.primaryKeyword}</span>
+              </div>
+              <h2 style="margin:0 0 8px;font-size:1.2rem;color:#09132b;">{item.data.h1 || item.data.title}</h2>
+              <p style="margin:0;font-size:0.89rem;color:#475569;">{item.data.description}</p>
+            </div>
+            <div style="font-size:0.84rem;font-weight:700;color:#0284c7;">阅读完整专题 →</div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

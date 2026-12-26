@@ -1,0 +1,152 @@
+---
+import { getSiteStats } from '../lib/data';
+
+const stats = getSiteStats();
+---
+<div class="ak-hero-visual" aria-label="机场King 3D 网络节点与数据库实况可视化">
+  <div class="ak-orb-stage">
+    <svg viewBox="0 0 460 400" fill="none" class="ak-orb-svg" role="img" aria-label="机场King 3D 网络节点拓扑与数据库结构示意">
+      <defs>
+        <radialGradient id="ak-core-glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42" />
+          <stop offset="55%" stop-color="#6366F1" stop-opacity="0.16" />
+          <stop offset="100%" stop-color="#050B1A" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="ak-ring-grad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.7" />
+          <stop offset="50%" stop-color="#6366F1" stop-opacity="0.4" />
+          <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.7" />
+        </linearGradient>
+        <linearGradient id="ak-node-fill" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#1E3A8A" />
+          <stop offset="100%" stop-color="#0B1733" />
+        </linearGradient>
+      </defs>
+
+      <!-- Ambient Core Glow -->
+      <circle cx="230" cy="196" r="165" fill="url(#ak-core-glow)" />
+
+      <!-- 3D Perspective Orbital Ellipses -->
+      <ellipse cx="230" cy="196" rx="172" ry="74" transform="rotate(-18 230 196)" stroke="url(#ak-ring-grad)" stroke-width="1.5" />
+      <ellipse cx="230" cy="196" rx="154" ry="62" transform="rotate(26 230 196)" stroke="#7DD3FC" stroke-opacity="0.34" stroke-width="1.2" stroke-dasharray="5 7" />
+      <circle cx="230" cy="196" r="102" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.2" />
+
+      <!-- Soft Curved Routing Links -->
+      <path d="M230 196 Q 155 120 88 128" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="1.6" />
+      <path d="M230 196 Q 305 110 374 126" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.6" />
+      <path d="M230 196 Q 148 258 94 278" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.6" />
+      <path d="M230 196 Q 312 262 370 272" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.6" />
+      <path d="M230 196 L 230 62" stroke="#34D399" stroke-opacity="0.48" stroke-width="1.5" stroke-dasharray="4 4" />
+
+      <!-- Central Airport King Emblem Sphere -->
+      <circle cx="230" cy="196" r="52" fill="url(#ak-node-fill)" stroke="url(#ak-ring-grad)" stroke-width="2.2" />
+      <circle cx="230" cy="196" r="42" fill="#38BDF8" fill-opacity="0.1" />
+      <path d="M210 210L215 186L224 196L230 179L236 196L245 186L250 210H210Z" fill="#7DD3FC" fill-opacity="0.28" stroke="#E0F2FE" stroke-width="2" stroke-linejoin="round" />
+      <rect x="213" y="213" width="34" height="3" rx="1.5" fill="#7DD3FC" />
+
+      <!-- Regional / Architectural Concept Nodes -->
+      <g>
+        <rect x="24" y="102" width="114" height="44" rx="14" fill="#0E1E42" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.45" />
+        <circle cx="42" cy="124" r="5" fill="#38BDF8" />
+        <text x="55" y="121" fill="#F8FAFC" font-size="11.5" font-weight="700">IEPL / IPLC</text>
+        <text x="55" y="136" fill="#94A3B8" font-size="10">{stats.dedicatedCount} 家专线资料</text>
+      </g>
+
+      <g>
+        <rect x="322" y="100" width="116" height="44" rx="14" fill="#0E1E42" fill-opacity="0.92" stroke="#A78BFA" stroke-opacity="0.45" />
+        <circle cx="340" cy="122" r="5" fill="#A78BFA" />
+        <text x="353" y="119" fill="#F8FAFC" font-size="11.5" font-weight="700">品牌数据库</text>
+        <text x="353" y="134" fill="#94A3B8" font-size="10">{stats.brandCount} 家独立建档</text>
+      </g>
+
+      <g>
+        <rect x="28" y="256" width="122" height="44" rx="14" fill="#0E1E42" fill-opacity="0.92" stroke="#34D399" stroke-opacity="0.45" />
+        <circle cx="46" cy="278" r="5" fill="#34D399" />
+        <text x="59" y="275" fill="#F8FAFC" font-size="11.5" font-weight="700">套餐与单价</text>
+        <text x="59" y="290" fill="#94A3B8" font-size="10">{stats.planCount} 档真实套餐</text>
+      </g>
+
+      <g>
+        <rect x="314" y="252" width="122" height="44" rx="14" fill="#0E1E42" fill-opacity="0.92" stroke="#F59E0B" stroke-opacity="0.45" />
+        <circle cx="332" cy="274" r="5" fill="#F59E0B" />
+        <text x="345" y="271" fill="#F8FAFC" font-size="11.5" font-weight="700">优惠码核验</text>
+        <text x="345" y="286" fill="#94A3B8" font-size="10">{stats.couponCount} 条原始记录</text>
+      </g>
+
+      <g>
+        <rect x="164" y="22" width="132" height="36" rx="12" fill="#0E1E42" fill-opacity="0.92" stroke="#7DD3FC" stroke-opacity="0.38" />
+        <text x="230" y="44" text-anchor="middle" fill="#BAE6FD" font-size="11" font-weight="700">{stats.clientCount} 款客户端 · 6 大平台</text>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Dynamic Real Database Stats Strip -->
+  <div class="ak-hero-stats">
+    <div class="ak-stat-tile">
+      <strong class="ak-num">{stats.brandCount}</strong>
+      <span>机场品牌档案</span>
+    </div>
+    <div class="ak-stat-tile">
+      <strong class="ak-num">{stats.planCount}</strong>
+      <span>核验套餐数据</span>
+    </div>
+    <div class="ak-stat-tile">
+      <strong class="ak-num">{stats.couponCount}</strong>
+      <span>优惠码记录</span>
+    </div>
+    <div class="ak-stat-tile">
+      <strong class="ak-num">{stats.clientCount}</strong>
+      <span>客户端教程</span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .ak-hero-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .ak-orb-stage {
+    position: relative;
+    border-radius: 28px;
+    background: rgba(15, 29, 64, 0.56);
+    border: 1px solid rgba(125, 211, 252, 0.2);
+    backdrop-filter: blur(18px);
+    padding: 12px;
+    box-shadow: 0 28px 60px -24px rgba(2, 6, 23, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+  .ak-orb-svg {
+    width: 100%;
+    display: block;
+  }
+  .ak-hero-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  @media (min-width: 520px) {
+    .ak-hero-stats {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  .ak-stat-tile {
+    padding: 12px 14px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    backdrop-filter: blur(12px);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .ak-stat-tile strong {
+    font-size: 1.32rem;
+    line-height: 1.2;
+    color: #ffffff;
+  }
+  .ak-stat-tile span {
+    font-size: 0.74rem;
+    color: #94a3b8;
+  }
+</style>

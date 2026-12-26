@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_CONFIG, getSiteStats } from '../../lib/data';
+
+const stats = getSiteStats();
+---
+<BaseLayout
+  title="关于机场King (Airport King)｜独立研究立场、评测标准与商业披露"
+  description="了解机场King（jichangking.blog）的品牌使命、数据核验流程、商业推荐与客观排名分离机制以及零虚构事实红线。"
+  canonicalPath="/about/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">关于本站</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">ABOUT AIRPORT KING · JICHANGKING.BLOG</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.55rem);color:#ffffff;">关于机场King（Airport King）</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">让机场选择变得简单、透明、清晰 —— 我们致力于建设长期可核验的中文机场品牌数据库与消费决策研究门户。</p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-card ak-prose" style="max-width:920px;">
+        <h2>一、我们是谁</h2>
+        <p>
+          <strong>机场King（Airport King · jichangking.blog）</strong>是独立定位的中文机场品牌研究与推荐门户。截至 {SITE_CONFIG.updatedAt}，本站已基于结构化数据库完成 <strong>{stats.brandCount}</strong> 家机场品牌独立档案、<strong>{stats.planCount}</strong> 档公开套餐记录、<strong>{stats.couponCount}</strong> 条优惠码信息与 <strong>{stats.clientCount}</strong> 款代理客户端官方入口的系统化整理。
+        </p>
+
+        <h2>二、核心编辑与数据治理原则</h2>
+        <ul>
+          <li><strong>商业推荐与客观评价分离：</strong>可信云为本站第一商业主推，暮光加速、微风网络、飞猫云、大佬云为重点商业品牌；所有商业推荐位均明确标注，且严禁将商业顺位包装为“客观性能第一”。客观资料评价榜采用公开规则（<code>AK-RUBRIC-2.0</code>），商业佣金权重恒定为 <code>0</code>。</li>
+          <li><strong>来源分层与冲突留痕：</strong>严格区分品牌资料声明（<code>vendor_reported</code>）、结构化复算结果（<code>calculated_from_db</code>）与独立网络实测（当前标注 <code>NOT_RUN</code>）。遇到新旧价格或优惠码冲突（如可信云基础版 ¥20/¥25、Sogo云 OCR 冲突）时如实公示，绝不静默覆盖。</li>
+          <li><strong>零虚构承诺：</strong>严禁伪造晚高峰测速曲线、虚假 0% 丢包率、虚构用户评价、实时在线人数弹窗或未经证实的“100% 永久解锁”承诺。</li>
+          <li><strong>周期与一次性口径隔离：</strong>所有价格研究和计算工具均严格区分月付、年付一次性首付与一次性不限时流量包，绝不用一次性包除月数制造虚假月均价。</li>
+        </ul>
+
+        <h2>三、商业合作与推广链接披露</h2>
+        <p>
+          {SITE_CONFIG.affiliateDisclosure} 本站所有推广外链均规范添加 <code>rel="nofollow sponsored noopener"</code> 属性。无论是否关闭商业推广位，客观排行榜、每 GB 成本核算与消费工具输出结果均保持完全一致。
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

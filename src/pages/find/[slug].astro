@@ -1,0 +1,34 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('articles', (e) => e.data.section === 'find');
+  return entries.map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+---
+<ArticleLayout
+  title={entry.data.title}
+  h1={entry.data.h1 || entry.data.title}
+  description={entry.data.description}
+  canonicalPath={`/find/${entry.data.slug}/`}
+  sectionLabel="机场推荐"
+  sectionHref="/find/"
+  contentGrade={entry.data.contentGrade}
+  primaryKeyword={entry.data.primaryKeyword}
+  answerFirst={entry.data.answerFirst}
+  updatedAt={entry.data.updatedAt}
+  headings={headings}
+  evidenceIds={entry.data.evidenceIds}
+  relatedLinks={entry.data.relatedLinks}
+  faqs={entry.data.faqs}
+  showLeadSpotlight={entry.data.showLeadSpotlight}
+>
+  <Content />
+</ArticleLayout>

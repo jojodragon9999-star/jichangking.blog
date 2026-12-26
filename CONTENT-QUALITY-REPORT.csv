@@ -1,0 +1,101 @@
+pageId,route,topicLevel,contentGrade,validHanChars,title,indexable,status
+PG-001,/404.html,L1,B,70,页面未找到 (404)｜机场King,false,VERIFIED_STATIC_HTML
+PG-002,/about/,L1,B,528,关于机场King (Airport King)｜独立研究立场、评测标准与商业披露,true,VERIFIED_STATIC_HTML
+PG-003,/ai/,L1,S,3578,AI 工具大全与网络访问条件研究（45款工具索引）｜机场King,true,VERIFIED_STATIC_HTML
+PG-004,/ai/short-drama/,L2,A,2407,AI 短剧与 AI 漫剧制作工具大全（40款工具与九步工作流）｜机场King,true,VERIFIED_STATIC_HTML
+PG-005,/brands/bianyuan/,L2,A,2848,边缘节点评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-006,/brands/dalaoyun/,L2,S+,3156,大佬云评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-007,/brands/ermaoyun/,L2,A,2488,二猫云评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-008,/brands/feimao/,L2,S+,3247,飞猫云评测与套餐价格（2027）｜待核实、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-009,/brands/feiv/,L2,A,2730,飞V评测与套餐价格（2027）｜待核实、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-010,/brands/firefly/,L2,A,2790,Firefly评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-011,/brands/guangnianti/,L2,A,2735,光年梯评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-012,/brands/huanqiuti/,L2,A,2777,环球梯评测与套餐价格（2027）｜待核实、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-013,/brands/,L1,T,1468,机场品牌大全（34家独立档案）｜线路、套餐、优惠码与评测数据库｜机场King,true,VERIFIED_STATIC_HTML
+PG-014,/brands/jilianyun/,L2,A,2791,极连云评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-015,/brands/kuaili/,L2,A,2636,快狸评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-016,/brands/kuajie/,L2,A,2514,跨界云评测与套餐价格（2027）｜专线网络、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-017,/brands/langwang/,L2,A,2653,浪网评测与套餐价格（2027）｜BGP优化线路、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-018,/brands/lightspeed/,L2,A,2701,光速云评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-019,/brands/lingdongyun/,L2,A,2719,灵动云评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-020,/brands/lingmao/,L2,A,2799,灵猫网络评测与套餐价格（2027）｜中转优化线路、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-021,/brands/liulianyun/,L2,A,2672,榴莲云评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-022,/brands/muwang/,L2,S+,3523,暮光加速评测与套餐价格（2027）｜BGP优化线路、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-023,/brands/quanqiuyun/,L2,A,2990,全球云评测与套餐价格（2027）｜IEPL/IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-024,/brands/shandianshu/,L2,A,2691,闪电鼠评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-025,/brands/shanyue/,L2,A,2818,闪跃评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-026,/brands/shenxing/,L2,A,2687,神行评测与套餐价格（2027）｜BGP优化线路、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-027,/brands/sogoyun/,L2,A,2936,Sogo云评测与套餐价格（2027）｜BGP+IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-028,/brands/sujie/,L2,A,2530,速界评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-029,/brands/tiziyun/,L2,A,2884,梯子云评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-030,/brands/trusted-cloud/,L2,S++,9998,可信云评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-031,/brands/u1s1/,L2,A,2783,U1S1评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-032,/brands/weifeng/,L2,S+,3141,微风网络评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-033,/brands/weitu/,L2,A,2940,唯兔云评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-034,/brands/wuyou/,L2,A,3044,无忧链接评测与套餐价格（2027）｜待核实、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-035,/brands/xingdaomeng/,L2,A,2847,星岛梦评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-036,/brands/yifanyun/,L2,A,2487,一翻云评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-037,/brands/yinxingren/,L2,A,2906,隐形人评测与套餐价格（2027）｜IPLC专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-038,/brands/yunjiexian/,L2,A,2899,云界线评测与套餐价格（2027）｜BGP+IEPL专线、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-039,/brands/yuzhouyun/,L2,A,2774,宇宙云评测与套餐价格（2027）｜待核实、优惠码与优缺点核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-040,/changelog/,L1,B,203,数据与工程更新日志｜机场King,true,VERIFIED_STATIC_HTML
+PG-041,/clients/android/,L2,B,793,Android 安卓机场客户端推荐与下载指南：v2rayNG、CMFA 与 FlClash｜机场King,true,VERIFIED_STATIC_HTML
+PG-042,/clients/clash-verge/,L2,B,995,Clash Verge Rev 下载与使用教程（2027）：Mihomo 内核、分流规则与 TUN 模式｜机场King,true,VERIFIED_STATIC_HTML
+PG-043,/clients/,L1,A,1875,代理客户端大全与教程（28款官方入口 · 6大平台）｜机场King,true,VERIFIED_STATIC_HTML
+PG-044,/clients/ios/,L2,B,900,iOS / iPadOS 苹果机场客户端指南：Shadowrocket、Stash、Quantumult X 与安全边界｜机场King,true,VERIFIED_STATIC_HTML
+PG-045,/clients/linux/,L2,B,602,Linux 机场代理客户端指南（2027）：Clash Verge Rev、v2rayA 与 sing-box Desktop｜机场King,true,VERIFIED_STATIC_HTML
+PG-046,/clients/macos/,L2,B,776,macOS 机场代理客户端指南：Apple Silicon / Intel 选型与 Surge Mac 说明｜机场King,true,VERIFIED_STATIC_HTML
+PG-047,/clients/openwrt/,L2,B,708,OpenWrt 软路由机场客户端指南：OpenClash、PassWall2、Nikki 与 HomeProxy｜机场King,true,VERIFIED_STATIC_HTML
+PG-048,/clients/shadowrocket/,L2,B,947,Shadowrocket（小火箭）使用教程（2027）：官方核对、订阅导入与规则分流｜机场King,true,VERIFIED_STATIC_HTML
+PG-049,/clients/v2rayn/,L2,B,690,v2rayN 下载与使用教程（2027）：Windows/macOS/Linux 多核心配置指南｜机场King,true,VERIFIED_STATIC_HTML
+PG-050,/clients/v2rayng/,L2,B,545,v2rayNG 安卓下载与使用教程（2027）：Xray 核心、订阅更新与防断流设置｜机场King,true,VERIFIED_STATIC_HTML
+PG-051,/clients/windows/,L2,B,820,Windows 机场代理客户端推荐与安装指南：Clash Verge Rev、v2rayN 与 FlClash｜机场King,true,VERIFIED_STATIC_HTML
+PG-052,/compare/,L1,T,775,机场套餐比较器｜34家品牌 246 档套餐横向对比与每 GB 成本核算｜机场King,true,VERIFIED_STATIC_HTML
+PG-053,/compare/trusted-cloud-vs-dalaoyun/,L2,B,1496,可信云 vs 大佬云深度对比（2027）：6 档完整透明档案 vs ¥19.99 8 折 IEPL 起步档｜机场King,true,VERIFIED_STATIC_HTML
+PG-054,/compare/trusted-cloud-vs-feimao/,L2,B,1419,可信云 vs 飞猫云深度对比（2027）：全 IEPL 透明参数 vs ¥84 年付极简专属 App｜机场King,true,VERIFIED_STATIC_HTML
+PG-055,/compare/trusted-cloud-vs-muwang/,L2,B,1430,可信云 vs 暮光加速深度对比（2027）：全 IEPL 开放订阅 vs BGP 多端 8 折月付｜机场King,true,VERIFIED_STATIC_HTML
+PG-056,/compare/trusted-cloud-vs-weifeng/,L2,A,1846,可信云 vs 微风网络深度对比（2027）：IEPL 第三方订阅 vs 1200GB 低单价专属端｜机场King,true,VERIFIED_STATIC_HTML
+PG-057,/coupons/brands/,L2,B,996,34 家机场品牌优惠码与折扣状态完整汇总表｜机场King,true,VERIFIED_STATIC_HTML
+PG-058,/coupons/,L1,T,1764,2027 机场优惠码大全｜全站 22 条优惠记录一键复制与冲突核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-059,/coupons/trusted-cloud/,L2,B,1613,可信云优惠码 kexin888 使用指南、6档适用对照与版本冲突核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-060,/find/ai/,L2,B,1530,2027 AI 工具机场推荐：ChatGPT、Claude、Gemini、Cursor 网络选型指南｜机场King,true,VERIFIED_STATIC_HTML
+PG-061,/find/best/,L2,S++,13623,2027 机场推荐完整指南：34家品牌、246档套餐与理性选型全攻略｜机场King,true,VERIFIED_STATIC_HTML
+PG-062,/find/cheap/,L2,B,1431,2027 便宜与高性价比机场推荐：月付 ¥15–¥25 与百元年付真实档位横评｜机场King,true,VERIFIED_STATIC_HTML
+PG-063,/find/iepl/,L2,B,1176,2027 IEPL 专线机场推荐：全库标注 IEPL 品牌横向对比与核验｜机场King,true,VERIFIED_STATIC_HTML
+PG-064,/find/,L1,B,727,2027 机场推荐专题总览｜按预算、专线、流媒体与 AI 场景精准选型｜机场King,true,VERIFIED_STATIC_HTML
+PG-065,/find/iplc/,L2,B,911,2027 IPLC 专线机场推荐：全库标注 IPLC 品牌参数与套餐横评｜机场King,true,VERIFIED_STATIC_HTML
+PG-066,/find/stable/,L2,B,1473,2027 稳定办公机场推荐：如何评估多线冗余、晚高峰承载与高可用搭配？｜机场King,true,VERIFIED_STATIC_HTML
+PG-067,/find/streaming/,L2,B,1349,2027 流媒体机场推荐：Netflix、Disney+、YouTube 4K 选型与流量核算｜机场King,true,VERIFIED_STATIC_HTML
+PG-068,/find/student/,L2,B,1366,2027 学生党机场选择指南：百元以内年付小包与校园网避坑手册｜机场King,true,VERIFIED_STATIC_HTML
+PG-069,/guides/beginner/,L2,S+,3650,2027 新手机场购买、客户端安装与避坑完整指南｜机场King,true,VERIFIED_STATIC_HTML
+PG-070,/guides/coupons/,L2,B,1101,2027 机场优惠码使用教程与避坑指南：哪里填写、排除条款与失效排查｜机场King,true,VERIFIED_STATIC_HTML
+PG-071,/guides/,L1,B,498,机场使用指南与新手选购教程中心｜机场King,true,VERIFIED_STATIC_HTML
+PG-072,/guides/multiplier/,L2,B,1604,机场流量倍率完整解释：全节点 1x 倍率是什么意思？怎么避免隐性扣量？｜机场King,true,VERIFIED_STATIC_HTML
+PG-073,/guides/selection/,L2,A,1869,机场选购方法论：机场King 9 维透明评估框架与消费决策逻辑,true,VERIFIED_STATIC_HTML
+PG-074,/guides/traffic/,L2,B,760,机场流量需求评估指南：每月需要多少 GB 才不会买大浪费或月底断网？｜机场King,true,VERIFIED_STATIC_HTML
+PG-075,/,L0,S,3804,机场King (Airport King) — 2027 机场推荐、排行榜、34家品牌库与套餐比较门户,true,VERIFIED_STATIC_HTML
+PG-076,/network/bgp/,L2,B,796,BGP 多线智能调度原理：三网优化机场是怎么提升国内接入稳定性的？｜机场King,true,VERIFIED_STATIC_HTML
+PG-077,/network/iepl/,L2,S+,4268,IEPL 与 IPLC 专线机场深度解析：底层架构、区别与选购核查指南｜机场King,true,VERIFIED_STATIC_HTML
+PG-078,/network/,L1,B,662,网络技术与专线知识百科｜IEPL、IPLC、BGP、协议与延迟解析｜机场King,true,VERIFIED_STATIC_HTML
+PG-079,/network/iplc/,L2,B,929,IPLC 国际专线技术解析：原理特点、与 IEPL 区别及消费核验边界｜机场King,true,VERIFIED_STATIC_HTML
+PG-080,/network/latency/,L2,B,915,网络延迟、抖动与丢包率百科：为什么 RTT 低但网页依然转圈？｜机场King,true,VERIFIED_STATIC_HTML
+PG-081,/network/protocols/,L2,B,731,代理协议百科（2027）：VLESS、VLESS-Reality、Trojan、Shadowsocks 与 Hysteria 2｜机场King,true,VERIFIED_STATIC_HTML
+PG-082,/network/traffic-multiplier/,L2,B,782,流量倍率技术原理与服务端计费审计机制详解｜机场King,true,VERIFIED_STATIC_HTML
+PG-083,/plans/annual/,L2,B,1055,2027 年付机场套餐深度研究：百元小包折算月价与预付风险拆解｜机场King,true,VERIFIED_STATIC_HTML
+PG-084,/plans/,L1,B,674,机场套餐价格与流量数据库（246档真实套餐研究）｜机场King,true,VERIFIED_STATIC_HTML
+PG-085,/plans/lifetime/,L2,B,1080,2027 一次性不限时机场流量包指南：永久流量池单价对比与备用策略｜机场King,true,VERIFIED_STATIC_HTML
+PG-086,/plans/monthly/,L2,B,1138,2027 月付机场套餐深度研究：低风险入门、单价梯度与品牌对比｜机场King,true,VERIFIED_STATIC_HTML
+PG-087,/plans/traffic/,L2,B,964,2027 大流量机场套餐推荐：600GB 至 2TB 重度方案每 GB 成本研究｜机场King,true,VERIFIED_STATIC_HTML
+PG-088,/privacy/,L1,B,298,隐私保护、本地计算与推广披露政策｜机场King,true,VERIFIED_STATIC_HTML
+PG-089,/ranking/annual/,L2,B,1650,2027 年付机场与不限时流量包排行榜｜机场King,true,VERIFIED_STATIC_HTML
+PG-090,/ranking/cheap/,L2,B,1496,2027 便宜机场排行榜（月付 ¥15–¥25 起步真实档位）｜机场King,true,VERIFIED_STATIC_HTML
+PG-091,/ranking/,L1,T,1513,2027 机场排行榜｜商业推荐榜与客观资料评价榜双轨系统｜机场King,true,VERIFIED_STATIC_HTML
+PG-092,/ranking/overall/,L2,B,1628,2027 机场综合排行榜与品牌合集｜机场King,true,VERIFIED_STATIC_HTML
+PG-093,/ranking/premium/,L2,B,1373,2027 IEPL / IPLC 高端专线机场排行榜｜机场King,true,VERIFIED_STATIC_HTML
+PG-094,/ranking/traffic/,L2,B,1465,2027 大流量机场排行榜（500GB–2TB 重度方案）｜机场King,true,VERIFIED_STATIC_HTML
+PG-095,/ranking/value/,L2,B,1548,2027 高性价比机场排行榜（按每 GB 成本排序）｜机场King,true,VERIFIED_STATIC_HTML
+PG-096,/research/,L1,B,1618,机场King 原创数据研究体系｜9 项消费与网络研究报告,true,VERIFIED_STATIC_HTML
+PG-097,/resources/,L1,S,3420,免费网络检测、SEO、开源与学习资源大全（48项合法入口）｜机场King,true,VERIFIED_STATIC_HTML
+PG-098,/sitemap-html/,L1,B,1041,HTML 网站地图｜机场King 全站目录索引,true,VERIFIED_STATIC_HTML
+PG-099,/software/,L1,A,2632,实用软件工具与操作任务百科（50项高频问题解答）｜机场King,true,VERIFIED_STATIC_HTML
+PG-100,/tools/,L1,T,582,机场消费决策工具箱（6款原创本地计算工具）｜机场King,true,VERIFIED_STATIC_HTML

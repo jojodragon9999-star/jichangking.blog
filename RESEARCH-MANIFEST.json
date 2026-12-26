@@ -1,0 +1,16 @@
+{
+  "site": "jichangking.blog",
+  "brand": "机场King (Airport King)",
+  "updatedAt": "2026-12-25",
+  "studies": [
+    { "id": "RES-01", "title": "34家机场套餐价格结构研究", "status": "CALCULATED", "route": "/research/" },
+    { "id": "RES-02", "title": "月付/年付/一次性每GB流量成本研究", "status": "CALCULATED", "route": "/research/" },
+    { "id": "RES-03", "title": "机场优惠码与排除条款研究", "status": "CALCULATED", "route": "/research/" },
+    { "id": "RES-04", "title": "机场品牌信息完整度研究", "status": "CALCULATED", "route": "/research/" },
+    { "id": "RES-05", "title": "IEPL/IPLC/BGP线路资料比较研究", "status": "CALCULATED", "route": "/research/" },
+    { "id": "RES-06", "title": "客户端兼容性与专属封闭生态研究", "status": "CALCULATED", "route": "/research/" },
+    { "id": "RES-07", "title": "套餐历史价格变化追踪", "status": "BASELINE_ESTABLISHED", "route": "/research/" },
+    { "id": "RES-08", "title": "不同消费人群套餐匹配模型研究", "status": "CALCULATED", "route": "/research/" },
+    { "id": "RES-09", "title": "三网晚高峰真实网络性能研究（28/90/365天）", "status": "NOT_RUN", "route": "/research/" }
+  ]
+}

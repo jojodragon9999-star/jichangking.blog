@@ -1,0 +1,49 @@
+---
+import { FOOTER_COLUMNS } from '../data/navigation';
+import { SITE_CONFIG, getSiteStats } from '../lib/data';
+
+const stats = getSiteStats();
+---
+<footer class="ak-footer" data-pagefind-ignore="all">
+  <div class="ak-container">
+    <div class="ak-footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+          <svg width="34" height="34" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="16" fill="#112044" />
+            <path d="M15 43L19 23L27 31L32 18L37 31L45 23L49 43H15Z" fill="#38BDF8" fill-opacity="0.2" stroke="#7DD3FC" stroke-width="2.5" stroke-linejoin="round" />
+            <rect x="17" y="45" width="30" height="3.5" rx="1.75" fill="#7DD3FC" />
+          </svg>
+          <div>
+            <div style="color:#fff;font-weight:800;font-size:1.06rem;">机场King · Airport King</div>
+            <div style="color:#7dd3fc;font-size:0.75rem;">jichangking.blog</div>
+          </div>
+        </div>
+        <p style="font-size:0.86rem;line-height:1.7;color:#94a3b8;margin:0 0 14px;">
+          中文机场品牌研究与消费决策门户。目前已结构化收录 <strong style="color:#e2e8f0;">{stats.brandCount}</strong> 家机场品牌档案、<strong style="color:#e2e8f0;">{stats.planCount}</strong> 档公开套餐资料与 <strong style="color:#e2e8f0;">{stats.clientCount}</strong> 款代理客户端官方入口，坚持商业推广位与客观资料评价榜严格分离。
+        </p>
+        <div style="padding:10px 12px;border-radius:12px;background:rgba(56,189,248,0.08);border:1px solid rgba(125,211,252,0.18);font-size:0.78rem;color:#cbd5e1;line-height:1.6;">
+          {SITE_CONFIG.affiliateDisclosure}
+        </div>
+      </div>
+
+      {FOOTER_COLUMNS.map((col) => (
+        <div>
+          <h3>{col.title}</h3>
+          <ul>
+            {col.links.map((link) => (
+              <li>
+                <a href={link.href}>{link.label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:24px;font-size:0.8rem;color:#64748b;">
+      <div>© 2026 机场King (Airport King · jichangking.blog) · 所有统计基于统一数据库动态生成，严禁虚构测速与虚假评分。</div>
+      <div>数据库最近核验：{SITE_CONFIG.updatedAt}</div>
+    </div>
+  </div>
+</footer>

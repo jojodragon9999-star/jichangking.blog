@@ -1,0 +1,550 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroNetworkVisual from '../components/HeroNetworkVisual.astro';
+import BrandLogo from '../components/BrandLogo.astro';
+import NetworkPathDiagram from '../components/NetworkPathDiagram.astro';
+import DualRankingBoard from '../components/DualRankingBoard';
+import CouponVault from '../components/CouponVault';
+import {
+  SITE_CONFIG,
+  brands,
+  plans,
+  coupons,
+  clients,
+  getLeadBrand,
+  getPlansByBrandId,
+  getObjectiveRankedBrands,
+  getSiteStats,
+} from '../lib/data';
+
+const stats = getSiteStats();
+const lead = getLeadBrand();
+const leadPlans = getPlansByBrandId(lead.brandId);
+const topObjective = getObjectiveRankedBrands().slice(0, 8);
+
+const sampleMonthly = plans
+  .filter((p) => p.billingCycle === 'monthly' && p.price !== null && p.price <= 30 && p.traffic !== null && !p.needsVerification)
+  .sort((a, b) => (a.nominalCnyPerGb ?? 99) - (b.nominalCnyPerGb ?? 99))
+  .slice(0, 6);
+
+const homeFaqs = [
+  {
+    q: '机场推荐哪个比较好？如何避免盲目跟风？',
+    a: '没有适合所有人的单一“最好机场”。建议先按预算与客户端习惯筛选：追求低延迟与全节点 1x 倍率且需要第三方订阅兼容的用户，可重点核查可信云、星岛梦、微风网络等 IEPL/IPLC 专线档案；预算在百元以内/年的学生用户可优先对比年付 45–60GB/月小包，首次购买一律建议先用月付验证本地宽带兼容性。',
+  },
+  {
+    q: '2027年机场推荐有哪些核心变化？',
+    a: '当前市场呈现三大特征：第一，IEPL/IPLC 专线普及度提高，但部分中低价品牌转向专属自研客户端且不提供通用订阅链接；第二，年付小包价格集中在 ¥79–¥119/年区间；第三，全节点 1x 倍率成为主流宣传口径，但具体晚高峰实际吞吐仍必须结合当地运营商验证。',
+  },
+  {
+    q: '机场月付和年付哪个好？一次性不限时包划算吗？',
+    a: '月付首付低、试错成本最小，适合首次验证线路与售后；年付总价折算月均更低（如 ¥96/年 折合 ¥8/月），但存在一次性预付风险与商家运营变动风险；一次性不限时流量包单 GB 名义单价通常高于周期套餐，适合作为主力之外的备用流量池。',
+  },
+  {
+    q: '机场优惠码怎么使用？为什么有时无法生效？',
+    a: '通常在机场结账页“优惠券/Promo Code”输入框填入并点击验证，系统会实时显示抵扣金额。无法生效的常见原因包括：该优惠码排除了年付特惠小包或一次性流量包（如可信云轻量不限时包不参与活动）、仅限新用户首单、或活动已过期。',
+  },
+  {
+    q: 'IEPL 和 IPLC 有什么区别？',
+    a: 'IPLC（国际专线）与 IEPL（国际以太网专线）都属于运营商级内网跨境传输通道，核心区别在于底层链路封装与以太网扩展灵活性（IEPL 基于以太网帧，弹性扩容更灵活）。消费者需注意：宣传“专线”不等于全程零抖动，入口带宽和晚高峰负载同样关键。',
+  },
+  {
+    q: '机场全节点 1 倍倍率是什么意思？',
+    a: '倍率决定流量计费系数：1 倍率表示实际传输 10GB 扣除 10GB 套餐流量；2 倍率表示实际传输 10GB 扣除 20GB。若您的客户端统计的是“已计费流量”，计算剩余额度时切勿重复再乘倍率。',
+  },
+  {
+    q: '机场不限设备是什么意思？可以多人共享吗？',
+    a: '“不限设备”通常指不限制单用户个人名下手机、电脑、平板的多端登录数量，并不必然等同于允许公开共享账号或无上限并发 IP。部分服务商会触发反滥用审计，具体条款须以官网服务协议为准。',
+  },
+  {
+    q: '机场如何选择客户端？专属客户端和 Clash 有什么区别？',
+    a: '若机场不提供通用订阅链接，只能下载其专属客户端登录使用（上手快但无法自定义复杂分流规则或部署软路由）；若提供通用订阅，Windows/macOS 优先核查 Clash Verge Rev 或 v2rayN，Android 核查 v2rayNG/FlClash，iOS 核查 Shadowrocket 或 Stash。',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: `${SITE_CONFIG.brandName} — 中文机场品牌研究、排行榜与消费决策门户`,
+    description: SITE_CONFIG.subtitle,
+    url: `${SITE_CONFIG.siteUrl}/`,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: homeFaqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+---
+<BaseLayout
+  title="机场King (Airport King) — 2027 机场推荐、排行榜、34家品牌库与套餐比较门户"
+  description="机场King（jichangking.blog）是独立中文机场品牌研究与推荐门户，结构化收录 34 家机场品牌、246 档套餐、22 条优惠码与 28 款客户端资料，坚持商业推荐与客观排名分离。"
+  canonicalPath="/"
+  jsonLd={jsonLd}
+>
+  <!-- 01. Hero 品牌首屏 -->
+  <section class="ak-hero">
+    <div class="ak-container ak-hero-grid">
+      <div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <span class="ak-pill ak-pill-dark">Airport King · 机场King</span>
+          <span class="ak-pill ak-pill-dark">数据库已核验：{SITE_CONFIG.updatedAt}</span>
+        </div>
+        <h1 class="ak-hero-h1">
+          找到真正适合自己的机场，<span class="ak-grad-text">从机场King开始。</span>
+        </h1>
+        <p class="ak-hero-lead">
+          汇集机场品牌、套餐价格、线路资料、优惠信息与独立评测，让机场选择更加清晰。全站坚持商业推广位与客观资料评价榜严格分离，拒绝虚构测速与虚假评分。
+        </p>
+        <div class="ak-hero-ctas">
+          <a href="/ranking/" class="ak-btn ak-btn-primary">查看机场排行榜</a>
+          <a href="/brands/" class="ak-btn ak-btn-glass">浏览机场品牌（{stats.brandCount}家）</a>
+          <a href="/compare/" class="ak-btn ak-btn-glass">比较机场套餐</a>
+        </div>
+        <div class="ak-hero-trust">
+          <span>✓ {stats.brandCount} 家品牌独立建档</span>
+          <span>✓ {stats.planCount} 档真实套餐入库</span>
+          <span>✓ 客观评价佣金权重 = 0</span>
+          <span>✓ 冲突版本透明公示</span>
+        </div>
+      </div>
+      <HeroNetworkVisual />
+    </div>
+  </section>
+
+  <!-- 02. 核心机场推荐（Asymmetric Bento Grid） -->
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">02 · CORE RECOMMENDATIONS</div>
+          <h2 class="ak-section-title">核心机场推荐专题</h2>
+          <p class="ak-section-desc">按预算、专线架构与高频使用场景拆分独立研究入口，拒绝千篇一律的泛泛清单。</p>
+        </div>
+        <a href="/find/" class="ak-btn ak-btn-secondary ak-btn-sm">全部推荐专题 →</a>
+      </div>
+
+      <div class="ak-bento">
+        <a
+          href="/find/best/"
+          class="ak-card ak-card-3d ak-bento-tall"
+          style="background:linear-gradient(155deg,#09132b 0%,#142856 60%,#252369 100%);color:#f8fafc;border-color:rgba(125,211,252,0.28);"
+        >
+          <div>
+            <span class="ak-pill ak-pill-dark" style="margin-bottom:14px;">S++ 万字旗舰支柱</span>
+            <h3 style="margin:0 0 12px;font-size:1.5rem;color:#ffffff;line-height:1.3;">2027 机场推荐完整指南</h3>
+            <p style="margin:0;color:#cbd5e1;font-size:0.94rem;">
+              基于 {stats.brandCount} 家品牌与 {stats.planCount} 档真实套餐横评，完整拆解月付/年付/不限时账本、IEPL/IPLC 专线核查、客户端订阅边界与避坑清单。
+            </p>
+          </div>
+          <div style="margin-top:22px;display:flex;align-items:center;justify-content:space-between;color:#7dd3fc;font-weight:700;font-size:0.92rem;">
+            <span>阅读完整万字旗舰研究</span>
+            <span>→</span>
+          </div>
+        </a>
+
+        <a href="/find/iepl/" class="ak-card ak-card-3d" style="border-top:3px solid #0284c7;">
+          <span class="ak-pill ak-pill-glacier">专线架构</span>
+          <h3 style="margin:10px 0 6px;font-size:1.1rem;color:#09132b;">IEPL / IPLC 专线机场推荐</h3>
+          <p style="margin:0;font-size:0.87rem;color:#475569;">覆盖库内 {stats.dedicatedCount} 家标注 IEPL/IPLC 专线的品牌资料对比与倍率核验。</p>
+        </a>
+
+        <a href="/find/cheap/" class="ak-card ak-card-3d" style="border-top:3px solid #10b981;">
+          <span class="ak-pill ak-pill-emerald">预算优先</span>
+          <h3 style="margin:10px 0 6px;font-size:1.1rem;color:#09132b;">便宜与高性价比机场</h3>
+          <p style="margin:0;font-size:0.87rem;color:#475569;">月付 ¥14.9–¥25 真实档位与百元内年付小包横评，拒绝虚假低价陷阱。</p>
+        </a>
+
+        <a href="/find/ai/" class="ak-card ak-card-3d" style="border-top:3px solid #6366f1;">
+          <span class="ak-pill ak-pill-indigo">AI 办公</span>
+          <h3 style="margin:10px 0 6px;font-size:1.1rem;color:#09132b;">ChatGPT / Claude / Gemini 场景</h3>
+          <p style="margin:0;font-size:0.87rem;color:#475569;">区分节点地区、IP 声明与 AI 平台账户资格，附 45 款 AI 工具网络核查要点。</p>
+        </a>
+
+        <a href="/find/streaming/" class="ak-card ak-card-3d" style="border-top:3px solid #f59e0b;">
+          <span class="ak-pill ak-pill-amber">流媒体与多设备</span>
+          <h3 style="margin:10px 0 6px;font-size:1.1rem;color:#09132b;">Netflix / Disney+ 与学生党方案</h3>
+          <p style="margin:0;font-size:0.87rem;color:#475569;">核对流媒体品牌声明、4K 流量估算与多设备并发边界条件。</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. 机场排行榜（Dual-Track Interactive Board） -->
+  <section class="ak-section" style="background:rgba(255,255,255,0.62);border-top:1px solid var(--ak-border);border-bottom:1px solid var(--ak-border);">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">03 · DUAL-TRACK RANKINGS</div>
+          <h2 class="ak-section-title">机场排行榜：商业推荐与客观评价严格分离</h2>
+          <p class="ak-section-desc">自由切换「客观资料评价榜」与「商业推荐榜」，支持按价格、流量、线路、客户端与优惠码实时筛选。</p>
+        </div>
+        <a href="/ranking/" class="ak-btn ak-btn-secondary ak-btn-sm">进入全部 6 大榜单 →</a>
+      </div>
+      <DualRankingBoard client:visible compact={true} />
+    </div>
+  </section>
+
+  <!-- 04. 可信云重点推荐（Full-Bleed Dark Glass Showcase） -->
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-card-dark" style="padding:clamp(22px,4vw,42px);">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:24px;">
+          <div style="max-width:680px;">
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+              <span class="ak-pill ak-pill-dark">04 · 本站第一商业主推品牌</span>
+              <span class="ak-pill ak-pill-dark">全 IEPL 专线（资料描述）</span>
+              <span class="ak-pill ak-pill-dark">全节点 1x 倍率</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px;">
+              <BrandLogo name={lead.brandName} initials={lead.logo.initials} accent={lead.logo.accent} size={52} />
+              <div>
+                <h2 style="margin:0;font-size:clamp(1.45rem,2.6vw,2rem);color:#ffffff;">可信云（KexinCloud）重点推荐档案</h2>
+                <div style="font-size:0.86rem;color:#94a3b8;">2024 年起运营资料 · 60+ 节点覆盖 · 自研客户端 + Clash / Shadowrocket 订阅支持</div>
+              </div>
+            </div>
+            <p style="margin:0;color:#cbd5e1;font-size:0.94rem;">
+              覆盖年费小礼包（¥96/年 60GB/月）、月付基础至旗舰四档（150GB–1.2TB/月）与 50GB 一次性不限时流量包，官方资料标注单节点峰值最高 2.5Gbps、原生 IP 与不限设备同时在线。
+            </p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:10px;min-width:220px;">
+            {lead.affiliateUrl && (
+              <a href={lead.affiliateUrl} target="_blank" rel="nofollow sponsored noopener" class="ak-btn ak-btn-primary">
+                前往可信云官网注册 →
+              </a>
+            )}
+            <a href={`/brands/${lead.slug}/`} class="ak-btn ak-btn-glass">阅读 8000+ 字深度评测</a>
+            <div style="padding:10px 12px;border-radius:12px;background:rgba(56,189,248,0.14);border:1px solid rgba(125,211,252,0.28);text-align:center;font-size:0.84rem;">
+              优惠码：<strong style="color:#7dd3fc;font-family:var(--ak-font-mono);">{lead.couponCode}</strong>（轻量不限时包不参与）
+            </div>
+          </div>
+        </div>
+
+        <div class="ak-table-wrap" style="background:rgba(15,23,42,0.55);border-color:rgba(125,211,252,0.2);">
+          <table class="ak-table" style="color:#e2e8f0;">
+            <thead>
+              <tr>
+                <th style="background:rgba(15,23,42,0.85);color:#bae6fd;">可信云套餐</th>
+                <th style="background:rgba(15,23,42,0.85);color:#bae6fd;">标称价格</th>
+                <th style="background:rgba(15,23,42,0.85);color:#bae6fd;">标称流量</th>
+                <th style="background:rgba(15,23,42,0.85);color:#bae6fd;">付费周期</th>
+                <th style="background:rgba(15,23,42,0.85);color:#bae6fd;">名义每 GB</th>
+              </tr>
+            </thead>
+            <tbody>
+              {leadPlans.map((p) => (
+                <tr>
+                  <td style="color:#ffffff;font-weight:700;">{p.planName}</td>
+                  <td class="ak-num" style="color:#7dd3fc;font-weight:800;">¥{p.price}</td>
+                  <td class="ak-num" style="color:#e2e8f0;">{p.trafficRaw}</td>
+                  <td style="color:#cbd5e1;">{p.billingLabel}</td>
+                  <td class="ak-num" style="color:#54c6a0;">
+                    {p.nominalCnyPerGb !== null ? `¥${p.nominalCnyPerGb.toFixed(4)}/GB` : '待核实'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <div style="margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;font-size:0.8rem;color:#cbd5e1;">
+          <div style="padding:10px 14px;border-radius:12px;background:rgba(244,63,94,0.14);border:1px solid rgba(244,63,94,0.3);">
+            <strong style="color:#fda4af;">资料冲突透明提示：</strong>《主推可信云品牌信息》表格中曾记录基础版 ¥20/月 及新人码 <code>xinyun888</code>；《品牌清单 V2.2》与当前核验价目为基础版 ¥25/月 及 <code>kexin888</code>。下单前请以官网结账页为准。
+          </div>
+          <div style="padding:10px 14px;border-radius:12px;background:rgba(255,255,255,0.06);border:1px solid rgba(148,163,184,0.2);">
+            <strong style="color:#e2e8f0;">商业披露与实测边界：</strong>可信云为机场King第一商业主推；其 IEPL、2.5Gbps、原生 IP 与流媒体描述均来源于品牌资料，本站尚未完成独立三网测速。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. 热门机场品牌合集（Editorial Horizontal Strip） -->
+  <section class="ak-section" style="padding-top:18px;">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">05 · BRAND REGISTRY</div>
+          <h2 class="ak-section-title">热门机场品牌合集（库内共 {stats.brandCount} 家独立档案）</h2>
+          <p class="ak-section-desc">按客观资料完整度与重点合作品牌精选展示，每家均配备完整 20 项独立品牌档案页。</p>
+        </div>
+        <a href="/brands/" class="ak-btn ak-btn-secondary ak-btn-sm">浏览全部 {stats.brandCount} 家品牌 →</a>
+      </div>
+
+      <div class="ak-grid-4">
+        {topObjective.map((b) => (
+          <a href={`/brands/${b.slug}/`} class="ak-card ak-card-3d" style="padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <BrandLogo name={b.brandName} initials={b.logo.initials} accent={b.logo.accent} size={40} />
+              <div>
+                <strong style="display:block;color:#09132b;font-size:1rem;">{b.brandName}</strong>
+                <span style="font-size:0.75rem;color:#64748b;">{b.routeType}</span>
+              </div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:0.84rem;color:#334155;">
+              <span>月付 <strong class="ak-num" style="color:#0284c7;">{b.minMonthlyPrice ? `¥${b.minMonthlyPrice}` : '待核'}</strong></span>
+              <span class="ak-pill ak-pill-indigo">{b.objectiveEvaluation.grade}</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. 套餐价格比较（Data Table Snapshot） -->
+  <section class="ak-section" style="background:rgba(255,255,255,0.68);border-top:1px solid var(--ak-border);border-bottom:1px solid var(--ak-border);">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">06 · PLAN COST COMPARISON</div>
+          <h2 class="ak-section-title">主流月付套餐名义每 GB 成本速览</h2>
+          <p class="ak-section-desc">从 {stats.planCount} 档统一套餐库中自动提取月付 ≤ ¥30 且数据完整的档位，按名义每 GB 成本排序。</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="/compare/" class="ak-btn ak-btn-primary ak-btn-sm">打开多品牌套餐比较器</a>
+          <a href="/plans/" class="ak-btn ak-btn-secondary ak-btn-sm">全部套餐研究 →</a>
+        </div>
+      </div>
+
+      <div class="ak-table-wrap">
+        <table class="ak-table">
+          <thead>
+            <tr>
+              <th>品牌</th>
+              <th>套餐名称</th>
+              <th>月付实价</th>
+              <th>标称月流量</th>
+              <th>名义每 GB</th>
+              <th>刷新规则</th>
+              <th>档案</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sampleMonthly.map((p) => (
+              <tr>
+                <td><a href={`/brands/${p.brandId}/`} style="font-weight:700;color:#09132b;">{p.brandName}</a></td>
+                <td>{p.planName}</td>
+                <td class="ak-num" style="font-weight:800;color:#0284c7;">¥{p.price}</td>
+                <td class="ak-num">{p.trafficRaw}</td>
+                <td class="ak-num" style="color:#047857;font-weight:700;">¥{p.nominalCnyPerGb?.toFixed(4)}/GB</td>
+                <td style="font-size:0.83rem;">{p.trafficReset}</td>
+                <td><a href={`/brands/${p.brandId}/`} class="ak-btn ak-btn-secondary ak-btn-sm">查看</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07. 优惠码专区（Ticket Vault） -->
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">07 · VERIFIED COUPON VAULT</div>
+          <h2 class="ak-section-title">机场优惠码专区（一键复制与排除条款核查）</h2>
+          <p class="ak-section-desc">统一收录全库 {stats.couponCount} 条优惠记录，严格标明适用范围、排除套餐及 OCR/版本冲突提示，绝不伪造折扣率。</p>
+        </div>
+        <a href="/coupons/" class="ak-btn ak-btn-secondary ak-btn-sm">查看全部 {stats.couponCount} 条优惠码 →</a>
+      </div>
+      <CouponVault client:visible compact={true} />
+    </div>
+  </section>
+
+  <!-- 08. 按使用场景选择机场（6-Persona Strip） -->
+  <section class="ak-section" style="padding-top:16px;">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">08 · SCENARIO SELECTOR</div>
+          <h2 class="ak-section-title">按真实使用场景选择机场</h2>
+          <p class="ak-section-desc">不同人群对延迟、流量、客户端和预算的权重截然不同，直接进入对应场景研究。</p>
+        </div>
+        <a href="/tools/" class="ak-btn ak-btn-secondary ak-btn-sm">使用新手机场选择器 →</a>
+      </div>
+
+      <div class="ak-grid-3">
+        {[
+          { title: '学生党与百元年付', href: '/find/student/', badge: '¥79–¥99/年', color: '#10b981', desc: '聚焦 40–60GB/月轻量年付小包，计算首付安全边界与日常学习用量。' },
+          { title: 'AI 工具办公场景', href: '/find/ai/', badge: 'ChatGPT / Claude', color: '#6366f1', desc: '梳理 IP 清洁度声明、地区支持清单与 AI 账号合规核查方法。' },
+          { title: '流媒体 4K 观影', href: '/find/streaming/', badge: 'Netflix / Disney+', color: '#f59e0b', desc: '区分网页可达与全区播放解锁，按 4K 码率估算 300GB+ 月流量需求。' },
+          { title: '跨境与稳定办公', href: '/find/stable/', badge: 'IEPL / 多线冗余', color: '#0284c7', desc: '强调多节点地区备份、协议兼容性与主备双机场容灾搭配。' },
+          { title: '一次性不限时备用', href: '/plans/lifetime/', badge: '永久有效流量池', color: '#8b5cf6', desc: '对比库内 20+ 家提供一次性流量包的单 GB 成本与重置费用。' },
+          { title: '多设备家庭共享', href: '/plans/traffic/', badge: '600GB–2TB', color: '#ec4899', desc: '核对不限设备条款、大流量档每 GB 成本与软路由兼容条件。' },
+        ].map((item) => (
+          <a
+            href={item.href}
+            class="ak-card ak-card-3d"
+            style={`border-left:4px solid ${item.color};padding:20px;display:block;`}
+          >
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <strong style="font-size:1.05rem;color:#09132b;">{item.title}</strong>
+              <span class="ak-pill ak-pill-slate">{item.badge}</span>
+            </div>
+            <p style="margin:0;font-size:0.86rem;color:#475569;">{item.desc}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 09. IEPL / IPLC 专线专题 -->
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">09 · DEDICATED LINE OBSERVATORY</div>
+          <h2 class="ak-section-title">IEPL / IPLC 专线技术架构专题</h2>
+          <p class="ak-section-desc">理解内网专线、BGP 入口调度与传统公网中转的底层区别，避免被模糊营销词汇误导。</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="/network/iepl/" class="ak-btn ak-btn-secondary ak-btn-sm">IEPL 深度解析</a>
+          <a href="/network/iplc/" class="ak-btn ak-btn-secondary ak-btn-sm">IPLC 对比研究</a>
+        </div>
+      </div>
+      <NetworkPathDiagram />
+    </div>
+  </section>
+
+  <!-- 10. 机场选购指南（Numbered 5-Step Editorial Roadmap） -->
+  <section class="ak-section" style="background:rgba(255,255,255,0.68);border-top:1px solid var(--ak-border);border-bottom:1px solid var(--ak-border);">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">10 · SELECTION ROADMAP</div>
+          <h2 class="ak-section-title">五步理智选购机场指南</h2>
+          <p class="ak-section-desc">从明确流量需求到核对客户端与优惠条款，建立可复用的理性消费流程。</p>
+        </div>
+        <a href="/guides/" class="ak-btn ak-btn-secondary ak-btn-sm">全部使用指南 →</a>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;">
+        {[
+          { step: '01', title: '估算月度真实流量', href: '/guides/traffic/', desc: '区分网页办公（30–60GB）与 4K 流媒体（200GB+），拒绝盲买过剩档位。' },
+          { step: '02', title: '核查节点倍率规则', href: '/guides/multiplier/', desc: '优先选择全节点 1x 倍率，警惕 2x/5x 专线造成的隐性流量消耗。' },
+          { step: '03', title: '确认客户端兼容性', href: '/clients/', desc: '明确是否需要 Clash/Shadowrocket 通用订阅，还是接受专属客户端。' },
+          { step: '04', title: '核验优惠码与排除项', href: '/guides/coupons/', desc: '确认优惠码是否排除年付小包或不限时包，在结账页实测折后实付。' },
+          { step: '05', title: '先月付试水再升级', href: '/guides/beginner/', desc: '在无独立三网实测数据时，先用最低月付档验证晚高峰体验再考虑年付。' },
+        ].map((s) => (
+          <a href={s.href} class="ak-card ak-card-3d" style="padding:20px;display:block;">
+            <div class="ak-num" style="font-size:1.55rem;font-weight:850;color:#38bdf8;line-height:1;margin-bottom:10px;">{s.step}</div>
+            <h3 style="margin:0 0 6px;font-size:1.02rem;color:#09132b;">{s.title}</h3>
+            <p style="margin:0;font-size:0.84rem;color:#475569;">{s.desc}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. 客户端使用教程 -->
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">11 · CLIENT ECOSYSTEM</div>
+          <h2 class="ak-section-title">全平台代理客户端教程（收录 {clients.length} 款官方入口）</h2>
+          <p class="ak-section-desc">覆盖 Windows、macOS、Android、iOS、Linux 与 OpenWrt 六大平台，严格区分客户端软件与机场订阅服务。</p>
+        </div>
+        <a href="/clients/" class="ak-btn ak-btn-secondary ak-btn-sm">浏览全部 {clients.length} 款客户端 →</a>
+      </div>
+
+      <div class="ak-grid-4">
+        {[
+          { name: 'Windows 指南', href: '/clients/windows/', sub: 'Clash Verge Rev / v2rayN / FlClash' },
+          { name: 'macOS 指南', href: '/clients/macos/', sub: 'Apple Silicon / Intel / Surge Mac' },
+          { name: 'Android 指南', href: '/clients/android/', sub: 'v2rayNG / CMFA / FlClash / SFA' },
+          { name: 'iOS / iPadOS 指南', href: '/clients/ios/', sub: 'Shadowrocket / Stash / Quantumult X' },
+        ].map((p) => (
+          <a href={p.href} class="ak-card ak-card-3d" style="padding:20px;display:block;">
+            <strong style="display:block;font-size:1.06rem;color:#09132b;margin-bottom:6px;">{p.name}</strong>
+            <span style="font-size:0.83rem;color:#475569;">{p.sub}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. 最新品牌评测与原创研究 -->
+  <section class="ak-section" style="padding-top:10px;">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">12 · LATEST EDITORIAL REVIEWS</div>
+          <h2 class="ak-section-title">重点品牌深度评测与原创数据研究</h2>
+          <p class="ak-section-desc">每篇重点评测均涵盖 20 项标准研究模块、真实价目计算与同价位竞品对比。</p>
+        </div>
+        <a href="/research/" class="ak-btn ak-btn-secondary ak-btn-sm">进入原创研究体系 →</a>
+      </div>
+
+      <div class="ak-grid-3">
+        {[
+          { title: '可信云深度评测：6 档套餐账本与冲突核验', href: '/brands/trusted-cloud/', tag: 'S+ 深度评测', meta: '全 IEPL · 1x 倍率 · ¥20/¥25 冲突记录' },
+          { title: '暮光加速深度评测：BGP 智能调度与不限时包分析', href: '/brands/muwang/', tag: 'S+ 深度评测', meta: '9 档套餐 · 优惠码 mm88（8折）' },
+          { title: '微风网络深度评测：IEPL + VLESS 套餐性价比', href: '/brands/weifeng/', tag: 'S+ 深度评测', meta: '6 档套餐 · 优惠码 weifengse（9折）' },
+          { title: '飞猫云深度评测：专属客户端与大流量档核查', href: '/brands/feimao/', tag: 'S+ 深度评测', meta: '7 档套餐 · 优惠码 flycatess（8折）' },
+          { title: '大佬云深度评测：IEPL 1x 起步档与待核实边界', href: '/brands/dalaoyun/', tag: 'S+ 深度评测', meta: '起步 ¥19.99 · 优惠码 dly88（8折）' },
+          { title: '全库 246 档套餐价格与每 GB 成本研究报告', href: '/research/', tag: '原创研究', meta: '月付 / 年付 / 一次性三轨复算' },
+        ].map((rev) => (
+          <a href={rev.href} class="ak-card ak-card-3d" style="padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;">
+            <div>
+              <span class="ak-pill ak-pill-indigo" style="margin-bottom:10px;">{rev.tag}</span>
+              <h3 style="margin:0 0 6px;font-size:1.05rem;color:#09132b;line-height:1.4;">{rev.title}</h3>
+            </div>
+            <div style="font-size:0.8rem;color:#64748b;">{rev.meta}</div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. 常见问题（FAQ） -->
+  <section class="ak-section" style="background:rgba(255,255,255,0.65);border-top:1px solid var(--ak-border);">
+    <div class="ak-container">
+      <div class="ak-section-head">
+        <div>
+          <div class="ak-section-eyebrow">13 · FREQUENTLY ASKED QUESTIONS</div>
+          <h2 class="ak-section-title">机场选购与使用高频问题解答</h2>
+          <p class="ak-section-desc">直接回答关于机场推荐、月付年付、IEPL/IPLC、优惠码与客户端的核心疑问。</p>
+        </div>
+        <a href="/guides/beginner/" class="ak-btn ak-btn-secondary ak-btn-sm">更多新手问答 →</a>
+      </div>
+
+      <div style="max-width:920px;">
+        {homeFaqs.map((f) => (
+          <details class="ak-faq-item">
+            <summary>
+              <span>{f.q}</span>
+              <span aria-hidden="true" style="color:var(--ak-glacier-deep);font-size:1.2rem;">+</span>
+            </summary>
+            <div class="ak-faq-body">{f.a}</div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. 品牌使命与快速工具入口（紧邻页脚） -->
+  <section class="ak-section" style="padding-bottom:12px;">
+    <div class="ak-container">
+      <div class="ak-card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(135deg,rgba(56,189,248,0.1),rgba(99,102,241,0.09));">
+        <div style="max-width:680px;">
+          <div class="ak-section-eyebrow">14 · ABOUT AIRPORT KING</div>
+          <h2 style="margin:0 0 8px;font-size:1.4rem;color:#09132b;">让机场选择变得简单、透明、清晰</h2>
+          <p style="margin:0;font-size:0.92rem;color:#334155;">
+            机场King（jichangking.blog）持续维护 34 家机场品牌数据库、246 档套餐价目、28 款客户端与 6 款消费决策工具。所有推广链接均公开披露，任何未实测项绝不伪装为亲测数据。
+          </p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a href="/tools/" class="ak-btn ak-btn-primary">打开 6 款决策工具箱</a>
+          <a href="/about/" class="ak-btn ak-btn-secondary">了解评测原则</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

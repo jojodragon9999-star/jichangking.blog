@@ -1,0 +1,47 @@
+{
+  "name": "jichangking-blog",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场King (jichangking.blog / Airport King) — 独立中文机场品牌研究、排行榜、套餐比较、优惠码数据库与消费决策门户",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1 --port 4321",
+    "check": "astro check",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1 --port 4388",
+    "astro": "astro",
+    "data:validate": "node scripts/data-validate.mjs",
+    "research:recalculate": "node scripts/research-recalculate.mjs",
+    "keywords:discover": "node scripts/keywords-engine.mjs discover",
+    "keywords:cluster": "node scripts/keywords-engine.mjs cluster",
+    "keywords:audit": "node scripts/keywords-engine.mjs audit",
+    "pages:matrix": "node scripts/pages-matrix.mjs",
+    "pages:upgrade-plan": "node scripts/pages-matrix.mjs --upgrade-plan",
+    "content:count": "node scripts/content-audit.mjs count",
+    "content:audit": "node scripts/content-audit.mjs audit",
+    "links:recommend": "node scripts/links-engine.mjs recommend",
+    "links:graph": "node scripts/links-engine.mjs graph",
+    "links:audit": "node scripts/links-engine.mjs audit",
+    "seo:audit": "node scripts/seo-audit.mjs",
+    "privacy:audit": "node scripts/privacy-audit.mjs",
+    "search:index": "npx pagefind --site dist --output-subdir pagefind",
+    "test:tools": "node scripts/test-tools.mjs",
+    "build:preview": "node scripts/build-runner.mjs preview",
+    "build:production": "node scripts/build-runner.mjs production",
+    "growth:weekly": "node scripts/growth-weekly.mjs",
+    "release:check": "node scripts/release-check.mjs"
+  },
+  "dependencies": {
+    "@astrojs/react": "^4.2.1",
+    "@astrojs/sitemap": "^3.3.0",
+    "astro": "^5.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "pagefind": "^1.3.0",
+    "typescript": "^5.8.2"
+  }
+}

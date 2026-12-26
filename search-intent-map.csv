@@ -1,0 +1,154 @@
+clusterId,canonicalUrl,intent,keywordCount,sampleKeywords
+CL-CORE,/find/best/,commercial_research,4,机场推荐 | 2027机场推荐 | 机场合集 | 机场大全
+CL-RANK,/ranking/overall/,commercial_research,3,机场排行 | 机场排名 | 机场排行榜
+CL-BRANDS,/brands/,commercial_research,3,机场品牌大全 | 机场品牌推荐 | 机场评测
+CL-HOME,/,commercial_research,1,机场导航
+CL-COMPARE,/compare/,commercial_research,1,机场套餐比较
+CL-COUPONS,/coupons/,commercial_research,1,机场优惠码
+CL-PLANS,/plans/,commercial_research,1,机场价格
+CL-GUIDE,/guides/selection/,commercial_research,2,机场选择 | 机场不限设备是什么意思
+CL-CHEAP,/find/cheap/,commercial_research,2,便宜机场 | 低价机场
+CL-VALUE,/ranking/value/,commercial_research,1,性价比机场
+CL-STABLE,/find/stable/,commercial_research,2,稳定机场 | 靠谱机场
+CL-IEPL,/find/iepl/,commercial_research,2,IEPL机场 | 专线机场
+CL-IPLC,/find/iplc/,commercial_research,1,IPLC机场
+CL-MONTHLY,/plans/monthly/,commercial_research,1,月付机场
+CL-ANNUAL,/plans/annual/,commercial_research,1,年付机场
+CL-TRAFFIC,/plans/traffic/,commercial_research,1,大流量机场
+CL-LIFETIME,/plans/lifetime/,commercial_research,1,不限时机场
+CL-STUDENT,/find/student/,commercial_research,2,学生党机场 | 机场适合学生党使用吗
+CL-STREAM,/find/streaming/,commercial_research,1,流媒体机场
+CL-AI,/find/ai/,commercial_research,1,AI工具机场
+CL-COUPON-GUIDE,/guides/coupons/,commercial_research,1,机场优惠码怎么使用
+CL-NET-IEPL,/network/iepl/,commercial_research,1,IEPL和IPLC有什么区别
+CL-MULT,/guides/multiplier/,commercial_research,1,机场全节点1倍倍率是什么意思
+CL-TRAFFIC-GUIDE,/guides/traffic/,commercial_research,1,机场流量多久重置
+CL-BEGINNER,/guides/beginner/,commercial_research,1,机场套餐怎么买
+CL-CLIENTS,/clients/,commercial_research,1,机场如何选择客户端
+CL-BRAND-TRUSTED-CLOUD,/brands/trusted-cloud/,brand_research,137,可信云机场 | 可信云评测 | 可信云深度评测 | 可信云套餐 | 可信云价格 | 可信云套餐价格
+CL-BRAND-MUWANG,/brands/muwang/,brand_research,137,暮光加速机场 | 暮光加速评测 | 暮光加速深度评测 | 暮光加速套餐 | 暮光加速价格 | 暮光加速套餐价格
+CL-BRAND-WEIFENG,/brands/weifeng/,brand_research,137,微风网络机场 | 微风网络评测 | 微风网络深度评测 | 微风网络套餐 | 微风网络价格 | 微风网络套餐价格
+CL-BRAND-FEIMAO,/brands/feimao/,brand_research,137,飞猫云机场 | 飞猫云评测 | 飞猫云深度评测 | 飞猫云套餐 | 飞猫云价格 | 飞猫云套餐价格
+CL-BRAND-DALAOYUN,/brands/dalaoyun/,brand_research,137,大佬云机场 | 大佬云评测 | 大佬云深度评测 | 大佬云套餐 | 大佬云价格 | 大佬云套餐价格
+CL-BRAND-FIREFLY,/brands/firefly/,brand_research,137,Firefly机场 | Firefly评测 | Firefly深度评测 | Firefly套餐 | Firefly价格 | Firefly套餐价格
+CL-BRAND-WUYOU,/brands/wuyou/,brand_research,137,无忧链接机场 | 无忧链接评测 | 无忧链接深度评测 | 无忧链接套餐 | 无忧链接价格 | 无忧链接套餐价格
+CL-BRAND-SHANYUE,/brands/shanyue/,brand_research,137,闪跃机场 | 闪跃评测 | 闪跃深度评测 | 闪跃套餐 | 闪跃价格 | 闪跃套餐价格
+CL-BRAND-LINGMAO,/brands/lingmao/,brand_research,137,灵猫网络机场 | 灵猫网络评测 | 灵猫网络深度评测 | 灵猫网络套餐 | 灵猫网络价格 | 灵猫网络套餐价格
+CL-BRAND-KUAJIE,/brands/kuajie/,brand_research,132,跨界云机场 | 跨界云评测 | 跨界云深度评测 | 跨界云套餐 | 跨界云价格 | 跨界云套餐价格
+CL-BRAND-WEITU,/brands/weitu/,brand_research,137,唯兔云机场 | 唯兔云评测 | 唯兔云深度评测 | 唯兔云套餐 | 唯兔云价格 | 唯兔云套餐价格
+CL-BRAND-U1S1,/brands/u1s1/,brand_research,132,U1S1机场 | U1S1评测 | U1S1深度评测 | U1S1套餐 | U1S1价格 | U1S1套餐价格
+CL-BRAND-LIGHTSPEED,/brands/lightspeed/,brand_research,137,光速云机场 | 光速云评测 | 光速云深度评测 | 光速云套餐 | 光速云价格 | 光速云套餐价格
+CL-BRAND-SOGOYUN,/brands/sogoyun/,brand_research,137,Sogo云机场 | Sogo云评测 | Sogo云深度评测 | Sogo云套餐 | Sogo云价格 | Sogo云套餐价格
+CL-BRAND-XINGDAOMENG,/brands/xingdaomeng/,brand_research,132,星岛梦机场 | 星岛梦评测 | 星岛梦深度评测 | 星岛梦套餐 | 星岛梦价格 | 星岛梦套餐价格
+CL-BRAND-ERMAOYUN,/brands/ermaoyun/,brand_research,132,二猫云机场 | 二猫云评测 | 二猫云深度评测 | 二猫云套餐 | 二猫云价格 | 二猫云套餐价格
+CL-BRAND-YIFANYUN,/brands/yifanyun/,brand_research,132,一翻云机场 | 一翻云评测 | 一翻云深度评测 | 一翻云套餐 | 一翻云价格 | 一翻云套餐价格
+CL-BRAND-QUANQIUYUN,/brands/quanqiuyun/,brand_research,132,全球云机场 | 全球云评测 | 全球云深度评测 | 全球云套餐 | 全球云价格 | 全球云套餐价格
+CL-BRAND-YINXINGREN,/brands/yinxingren/,brand_research,132,隐形人机场 | 隐形人评测 | 隐形人深度评测 | 隐形人套餐 | 隐形人价格 | 隐形人套餐价格
+CL-BRAND-KUAILI,/brands/kuaili/,brand_research,132,快狸机场 | 快狸评测 | 快狸深度评测 | 快狸套餐 | 快狸价格 | 快狸套餐价格
+CL-BRAND-LIULIANYUN,/brands/liulianyun/,brand_research,132,榴莲云机场 | 榴莲云评测 | 榴莲云深度评测 | 榴莲云套餐 | 榴莲云价格 | 榴莲云套餐价格
+CL-BRAND-SHANDIANSHU,/brands/shandianshu/,brand_research,132,闪电鼠机场 | 闪电鼠评测 | 闪电鼠深度评测 | 闪电鼠套餐 | 闪电鼠价格 | 闪电鼠套餐价格
+CL-BRAND-HUANQIUTI,/brands/huanqiuti/,brand_research,132,环球梯机场 | 环球梯评测 | 环球梯深度评测 | 环球梯套餐 | 环球梯价格 | 环球梯套餐价格
+CL-BRAND-SHENXING,/brands/shenxing/,brand_research,132,神行机场 | 神行评测 | 神行深度评测 | 神行套餐 | 神行价格 | 神行套餐价格
+CL-BRAND-YUNJIEXIAN,/brands/yunjiexian/,brand_research,132,云界线机场 | 云界线评测 | 云界线深度评测 | 云界线套餐 | 云界线价格 | 云界线套餐价格
+CL-BRAND-YUZHOUYUN,/brands/yuzhouyun/,brand_research,137,宇宙云机场 | 宇宙云评测 | 宇宙云深度评测 | 宇宙云套餐 | 宇宙云价格 | 宇宙云套餐价格
+CL-BRAND-FEIV,/brands/feiv/,brand_research,132,飞V机场 | 飞V评测 | 飞V深度评测 | 飞V套餐 | 飞V价格 | 飞V套餐价格
+CL-BRAND-TIZIYUN,/brands/tiziyun/,brand_research,132,梯子云机场 | 梯子云评测 | 梯子云深度评测 | 梯子云套餐 | 梯子云价格 | 梯子云套餐价格
+CL-BRAND-LINGDONGYUN,/brands/lingdongyun/,brand_research,132,灵动云机场 | 灵动云评测 | 灵动云深度评测 | 灵动云套餐 | 灵动云价格 | 灵动云套餐价格
+CL-BRAND-SUJIE,/brands/sujie/,brand_research,132,速界机场 | 速界评测 | 速界深度评测 | 速界套餐 | 速界价格 | 速界套餐价格
+CL-BRAND-GUANGNIANTI,/brands/guangnianti/,brand_research,132,光年梯机场 | 光年梯评测 | 光年梯深度评测 | 光年梯套餐 | 光年梯价格 | 光年梯套餐价格
+CL-BRAND-LANGWANG,/brands/langwang/,brand_research,132,浪网机场 | 浪网评测 | 浪网深度评测 | 浪网套餐 | 浪网价格 | 浪网套餐价格
+CL-BRAND-BIANYUAN,/brands/bianyuan/,brand_research,137,边缘节点机场 | 边缘节点评测 | 边缘节点深度评测 | 边缘节点套餐 | 边缘节点价格 | 边缘节点套餐价格
+CL-BRAND-JILIANYUN,/brands/jilianyun/,brand_research,132,极连云机场 | 极连云评测 | 极连云深度评测 | 极连云套餐 | 极连云价格 | 极连云套餐价格
+CL-CLIENT-CLASH-VERGE-REV,/clients/clash-verge/,technical_tutorial,12,Clash Verge Rev 下载 | Clash Verge Rev 官方入口 | Clash Verge Rev 使用教程 | Clash Verge Rev 订阅导入 | Clash Verge Rev 配置格式 | Clash Verge Rev 系统要求
+CL-CLIENT-V2RAYN,/clients/v2rayn/,technical_tutorial,12,v2rayN 下载 | v2rayN 官方入口 | v2rayN 使用教程 | v2rayN 订阅导入 | v2rayN 配置格式 | v2rayN 系统要求
+CL-CLIENT-FLCLASH,/clients/,technical_tutorial,12,FlClash 下载 | FlClash 官方入口 | FlClash 使用教程 | FlClash 订阅导入 | FlClash 配置格式 | FlClash 系统要求
+CL-CLIENT-CLASH-NYANPASU,/clients/,technical_tutorial,12,Clash Nyanpasu 下载 | Clash Nyanpasu 官方入口 | Clash Nyanpasu 使用教程 | Clash Nyanpasu 订阅导入 | Clash Nyanpasu 配置格式 | Clash Nyanpasu 系统要求
+CL-CLIENT-HIDDIFY,/clients/,technical_tutorial,12,Hiddify 下载 | Hiddify 官方入口 | Hiddify 使用教程 | Hiddify 订阅导入 | Hiddify 配置格式 | Hiddify 系统要求
+CL-CLIENT-KARING,/clients/,technical_tutorial,12,Karing 下载 | Karing 官方入口 | Karing 使用教程 | Karing 订阅导入 | Karing 配置格式 | Karing 系统要求
+CL-CLIENT-CLASH-MI,/clients/,technical_tutorial,12,Clash Mi 下载 | Clash Mi 官方入口 | Clash Mi 使用教程 | Clash Mi 订阅导入 | Clash Mi 配置格式 | Clash Mi 系统要求
+CL-CLIENT-CLASH-PARTY,/clients/,technical_tutorial,12,Clash Party 下载 | Clash Party 官方入口 | Clash Party 使用教程 | Clash Party 订阅导入 | Clash Party 配置格式 | Clash Party 系统要求
+CL-CLIENT-V2RAYNG,/clients/v2rayng/,technical_tutorial,12,v2rayNG 下载 | v2rayNG 官方入口 | v2rayNG 使用教程 | v2rayNG 订阅导入 | v2rayNG 配置格式 | v2rayNG 系统要求
+CL-CLIENT-CLASH-META-FOR-ANDROID,/clients/,technical_tutorial,12,Clash Meta for Android 下载 | Clash Meta for Android 官方入口 | Clash Meta for Android 使用教程 | Clash Meta for Android 订阅导入 | Clash Meta for Android 配置格式 | Clash Meta for Android 系统要求
+CL-CLIENT-NEKOBOX-ANDROID,/clients/,technical_tutorial,12,NekoBox for Android 下载 | NekoBox for Android 官方入口 | NekoBox for Android 使用教程 | NekoBox for Android 订阅导入 | NekoBox for Android 配置格式 | NekoBox for Android 系统要求
+CL-CLIENT-SING-BOX-ANDROID,/clients/,technical_tutorial,12,sing-box for Android 下载 | sing-box for Android 官方入口 | sing-box for Android 使用教程 | sing-box for Android 订阅导入 | sing-box for Android 配置格式 | sing-box for Android 系统要求
+CL-CLIENT-SHADOWROCKET,/clients/shadowrocket/,technical_tutorial,12,Shadowrocket 下载 | Shadowrocket 官方入口 | Shadowrocket 使用教程 | Shadowrocket 订阅导入 | Shadowrocket 配置格式 | Shadowrocket 系统要求
+CL-CLIENT-STASH,/clients/,technical_tutorial,12,Stash 下载 | Stash 官方入口 | Stash 使用教程 | Stash 订阅导入 | Stash 配置格式 | Stash 系统要求
+CL-CLIENT-QUANTUMULT-X,/clients/,technical_tutorial,12,Quantumult X 下载 | Quantumult X 官方入口 | Quantumult X 使用教程 | Quantumult X 订阅导入 | Quantumult X 配置格式 | Quantumult X 系统要求
+CL-CLIENT-SURGE-IOS,/clients/,technical_tutorial,12,Surge 5 下载 | Surge 5 官方入口 | Surge 5 使用教程 | Surge 5 订阅导入 | Surge 5 配置格式 | Surge 5 系统要求
+CL-CLIENT-SING-BOX-IOS,/clients/,technical_tutorial,12,sing-box for iOS 下载 | sing-box for iOS 官方入口 | sing-box for iOS 使用教程 | sing-box for iOS 订阅导入 | sing-box for iOS 配置格式 | sing-box for iOS 系统要求
+CL-CLIENT-STREISAND,/clients/,technical_tutorial,12,Streisand 下载 | Streisand 官方入口 | Streisand 使用教程 | Streisand 订阅导入 | Streisand 配置格式 | Streisand 系统要求
+CL-CLIENT-POTATSO,/clients/,technical_tutorial,12,Potatso 下载 | Potatso 官方入口 | Potatso 使用教程 | Potatso 订阅导入 | Potatso 配置格式 | Potatso 系统要求
+CL-CLIENT-ONECLICK,/clients/,technical_tutorial,12,OneClick 下载 | OneClick 官方入口 | OneClick 使用教程 | OneClick 订阅导入 | OneClick 配置格式 | OneClick 系统要求
+CL-CLIENT-SURGE-MAC,/clients/,technical_tutorial,12,Surge Mac 下载 | Surge Mac 官方入口 | Surge Mac 使用教程 | Surge Mac 订阅导入 | Surge Mac 配置格式 | Surge Mac 系统要求
+CL-CLIENT-SING-BOX-MACOS,/clients/,technical_tutorial,12,sing-box for macOS 下载 | sing-box for macOS 官方入口 | sing-box for macOS 使用教程 | sing-box for macOS 订阅导入 | sing-box for macOS 配置格式 | sing-box for macOS 系统要求
+CL-CLIENT-V2RAYA,/clients/,technical_tutorial,12,v2rayA 下载 | v2rayA 官方入口 | v2rayA 使用教程 | v2rayA 订阅导入 | v2rayA 配置格式 | v2rayA 系统要求
+CL-CLIENT-SING-BOX-DESKTOP,/clients/,technical_tutorial,12,sing-box for Desktop 下载 | sing-box for Desktop 官方入口 | sing-box for Desktop 使用教程 | sing-box for Desktop 订阅导入 | sing-box for Desktop 配置格式 | sing-box for Desktop 系统要求
+CL-CLIENT-OPENCLASH,/clients/,technical_tutorial,12,OpenClash 下载 | OpenClash 官方入口 | OpenClash 使用教程 | OpenClash 订阅导入 | OpenClash 配置格式 | OpenClash 系统要求
+CL-CLIENT-PASSWALL2,/clients/,technical_tutorial,12,PassWall2 下载 | PassWall2 官方入口 | PassWall2 使用教程 | PassWall2 订阅导入 | PassWall2 配置格式 | PassWall2 系统要求
+CL-CLIENT-NIKKI,/clients/,technical_tutorial,12,Nikki 下载 | Nikki 官方入口 | Nikki 使用教程 | Nikki 订阅导入 | Nikki 配置格式 | Nikki 系统要求
+CL-CLIENT-HOMEPROXY,/clients/,technical_tutorial,12,HomeProxy 下载 | HomeProxy 官方入口 | HomeProxy 使用教程 | HomeProxy 订阅导入 | HomeProxy 配置格式 | HomeProxy 系统要求
+CL-VS-TRUSTED-CLOUD-WEIFENG,/compare/trusted-cloud-vs-weifeng/,brand_vs_brand,7,可信云 vs 微风网络 | 可信云和微风网络哪个好 | 可信云对比微风网络 | 微风网络和可信云怎么选 | 可信云和微风网络套餐价格对比 | 可信云和微风网络优惠码对比
+CL-VS-TRUSTED-CLOUD-MUWANG,/compare/trusted-cloud-vs-muwang/,brand_vs_brand,7,可信云 vs 暮光加速 | 可信云和暮光加速哪个好 | 可信云对比暮光加速 | 暮光加速和可信云怎么选 | 可信云和暮光加速套餐价格对比 | 可信云和暮光加速优惠码对比
+CL-VS-TRUSTED-CLOUD-FEIMAO,/compare/trusted-cloud-vs-feimao/,brand_vs_brand,7,可信云 vs 飞猫云 | 可信云和飞猫云哪个好 | 可信云对比飞猫云 | 飞猫云和可信云怎么选 | 可信云和飞猫云套餐价格对比 | 可信云和飞猫云优惠码对比
+CL-VS-TRUSTED-CLOUD-DALAOYUN,/compare/trusted-cloud-vs-dalaoyun/,brand_vs_brand,7,可信云 vs 大佬云 | 可信云和大佬云哪个好 | 可信云对比大佬云 | 大佬云和可信云怎么选 | 可信云和大佬云套餐价格对比 | 可信云和大佬云优惠码对比
+CL-SCENARIO-月付-学生党,/find/student/,scenario_budget,10,15元月付学生党机场推荐 | 20元月付学生党机场推荐 | 25元月付学生党机场推荐 | 30元月付学生党机场推荐 | 50元月付学生党机场推荐 | 80元月付学生党机场推荐
+CL-SCENARIO-月付-ChatGPT,/find/ai/,scenario_budget,10,15元月付ChatGPT机场推荐 | 20元月付ChatGPT机场推荐 | 25元月付ChatGPT机场推荐 | 30元月付ChatGPT机场推荐 | 50元月付ChatGPT机场推荐 | 80元月付ChatGPT机场推荐
+CL-SCENARIO-月付-Claude,/find/ai/,scenario_budget,10,15元月付Claude机场推荐 | 20元月付Claude机场推荐 | 25元月付Claude机场推荐 | 30元月付Claude机场推荐 | 50元月付Claude机场推荐 | 80元月付Claude机场推荐
+CL-SCENARIO-月付-Gemini,/find/ai/,scenario_budget,10,15元月付Gemini机场推荐 | 20元月付Gemini机场推荐 | 25元月付Gemini机场推荐 | 30元月付Gemini机场推荐 | 50元月付Gemini机场推荐 | 80元月付Gemini机场推荐
+CL-SCENARIO-月付-Netflix,/find/streaming/,scenario_budget,10,15元月付Netflix机场推荐 | 20元月付Netflix机场推荐 | 25元月付Netflix机场推荐 | 30元月付Netflix机场推荐 | 50元月付Netflix机场推荐 | 80元月付Netflix机场推荐
+CL-SCENARIO-月付-Disney+,/find/streaming/,scenario_budget,10,15元月付Disney+机场推荐 | 20元月付Disney+机场推荐 | 25元月付Disney+机场推荐 | 30元月付Disney+机场推荐 | 50元月付Disney+机场推荐 | 80元月付Disney+机场推荐
+CL-SCENARIO-月付-YouTube 4K,/find/streaming/,scenario_budget,10,15元月付YouTube 4K机场推荐 | 20元月付YouTube 4K机场推荐 | 25元月付YouTube 4K机场推荐 | 30元月付YouTube 4K机场推荐 | 50元月付YouTube 4K机场推荐 | 80元月付YouTube 4K机场推荐
+CL-SCENARIO-月付-跨境办公,/compare/,scenario_budget,10,15元月付跨境办公机场推荐 | 20元月付跨境办公机场推荐 | 25元月付跨境办公机场推荐 | 30元月付跨境办公机场推荐 | 50元月付跨境办公机场推荐 | 80元月付跨境办公机场推荐
+CL-SCENARIO-月付-多设备,/compare/,scenario_budget,10,15元月付多设备机场推荐 | 20元月付多设备机场推荐 | 25元月付多设备机场推荐 | 30元月付多设备机场推荐 | 50元月付多设备机场推荐 | 80元月付多设备机场推荐
+CL-SCENARIO-月付-软路由,/compare/,scenario_budget,10,15元月付软路由机场推荐 | 20元月付软路由机场推荐 | 25元月付软路由机场推荐 | 30元月付软路由机场推荐 | 50元月付软路由机场推荐 | 80元月付软路由机场推荐
+CL-SCENARIO-月付-Windows,/compare/,scenario_budget,10,15元月付Windows机场推荐 | 20元月付Windows机场推荐 | 25元月付Windows机场推荐 | 30元月付Windows机场推荐 | 50元月付Windows机场推荐 | 80元月付Windows机场推荐
+CL-SCENARIO-月付-Mac,/compare/,scenario_budget,10,15元月付Mac机场推荐 | 20元月付Mac机场推荐 | 25元月付Mac机场推荐 | 30元月付Mac机场推荐 | 50元月付Mac机场推荐 | 80元月付Mac机场推荐
+CL-SCENARIO-月付-iOS,/compare/,scenario_budget,10,15元月付iOS机场推荐 | 20元月付iOS机场推荐 | 25元月付iOS机场推荐 | 30元月付iOS机场推荐 | 50元月付iOS机场推荐 | 80元月付iOS机场推荐
+CL-SCENARIO-月付-Android,/compare/,scenario_budget,10,15元月付Android机场推荐 | 20元月付Android机场推荐 | 25元月付Android机场推荐 | 30元月付Android机场推荐 | 50元月付Android机场推荐 | 80元月付Android机场推荐
+CL-SCENARIO-年付-学生党,/plans/annual/,scenario_budget,10,15元年付学生党机场推荐 | 20元年付学生党机场推荐 | 25元年付学生党机场推荐 | 30元年付学生党机场推荐 | 50元年付学生党机场推荐 | 80元年付学生党机场推荐
+CL-SCENARIO-年付-ChatGPT,/plans/annual/,scenario_budget,10,15元年付ChatGPT机场推荐 | 20元年付ChatGPT机场推荐 | 25元年付ChatGPT机场推荐 | 30元年付ChatGPT机场推荐 | 50元年付ChatGPT机场推荐 | 80元年付ChatGPT机场推荐
+CL-SCENARIO-年付-Claude,/plans/annual/,scenario_budget,10,15元年付Claude机场推荐 | 20元年付Claude机场推荐 | 25元年付Claude机场推荐 | 30元年付Claude机场推荐 | 50元年付Claude机场推荐 | 80元年付Claude机场推荐
+CL-SCENARIO-年付-Gemini,/plans/annual/,scenario_budget,10,15元年付Gemini机场推荐 | 20元年付Gemini机场推荐 | 25元年付Gemini机场推荐 | 30元年付Gemini机场推荐 | 50元年付Gemini机场推荐 | 80元年付Gemini机场推荐
+CL-SCENARIO-年付-Netflix,/plans/annual/,scenario_budget,10,15元年付Netflix机场推荐 | 20元年付Netflix机场推荐 | 25元年付Netflix机场推荐 | 30元年付Netflix机场推荐 | 50元年付Netflix机场推荐 | 80元年付Netflix机场推荐
+CL-SCENARIO-年付-Disney+,/plans/annual/,scenario_budget,10,15元年付Disney+机场推荐 | 20元年付Disney+机场推荐 | 25元年付Disney+机场推荐 | 30元年付Disney+机场推荐 | 50元年付Disney+机场推荐 | 80元年付Disney+机场推荐
+CL-SCENARIO-年付-YouTube 4K,/plans/annual/,scenario_budget,10,15元年付YouTube 4K机场推荐 | 20元年付YouTube 4K机场推荐 | 25元年付YouTube 4K机场推荐 | 30元年付YouTube 4K机场推荐 | 50元年付YouTube 4K机场推荐 | 80元年付YouTube 4K机场推荐
+CL-SCENARIO-年付-跨境办公,/plans/annual/,scenario_budget,10,15元年付跨境办公机场推荐 | 20元年付跨境办公机场推荐 | 25元年付跨境办公机场推荐 | 30元年付跨境办公机场推荐 | 50元年付跨境办公机场推荐 | 80元年付跨境办公机场推荐
+CL-SCENARIO-年付-多设备,/plans/annual/,scenario_budget,10,15元年付多设备机场推荐 | 20元年付多设备机场推荐 | 25元年付多设备机场推荐 | 30元年付多设备机场推荐 | 50元年付多设备机场推荐 | 80元年付多设备机场推荐
+CL-SCENARIO-年付-软路由,/plans/annual/,scenario_budget,10,15元年付软路由机场推荐 | 20元年付软路由机场推荐 | 25元年付软路由机场推荐 | 30元年付软路由机场推荐 | 50元年付软路由机场推荐 | 80元年付软路由机场推荐
+CL-SCENARIO-年付-Windows,/plans/annual/,scenario_budget,10,15元年付Windows机场推荐 | 20元年付Windows机场推荐 | 25元年付Windows机场推荐 | 30元年付Windows机场推荐 | 50元年付Windows机场推荐 | 80元年付Windows机场推荐
+CL-SCENARIO-年付-Mac,/plans/annual/,scenario_budget,10,15元年付Mac机场推荐 | 20元年付Mac机场推荐 | 25元年付Mac机场推荐 | 30元年付Mac机场推荐 | 50元年付Mac机场推荐 | 80元年付Mac机场推荐
+CL-SCENARIO-年付-iOS,/plans/annual/,scenario_budget,10,15元年付iOS机场推荐 | 20元年付iOS机场推荐 | 25元年付iOS机场推荐 | 30元年付iOS机场推荐 | 50元年付iOS机场推荐 | 80元年付iOS机场推荐
+CL-SCENARIO-年付-Android,/plans/annual/,scenario_budget,10,15元年付Android机场推荐 | 20元年付Android机场推荐 | 25元年付Android机场推荐 | 30元年付Android机场推荐 | 50元年付Android机场推荐 | 80元年付Android机场推荐
+CL-SCENARIO-不限时-学生党,/plans/lifetime/,scenario_budget,10,15元不限时学生党机场推荐 | 20元不限时学生党机场推荐 | 25元不限时学生党机场推荐 | 30元不限时学生党机场推荐 | 50元不限时学生党机场推荐 | 80元不限时学生党机场推荐
+CL-SCENARIO-不限时-ChatGPT,/plans/lifetime/,scenario_budget,10,15元不限时ChatGPT机场推荐 | 20元不限时ChatGPT机场推荐 | 25元不限时ChatGPT机场推荐 | 30元不限时ChatGPT机场推荐 | 50元不限时ChatGPT机场推荐 | 80元不限时ChatGPT机场推荐
+CL-SCENARIO-不限时-Claude,/plans/lifetime/,scenario_budget,10,15元不限时Claude机场推荐 | 20元不限时Claude机场推荐 | 25元不限时Claude机场推荐 | 30元不限时Claude机场推荐 | 50元不限时Claude机场推荐 | 80元不限时Claude机场推荐
+CL-SCENARIO-不限时-Gemini,/plans/lifetime/,scenario_budget,10,15元不限时Gemini机场推荐 | 20元不限时Gemini机场推荐 | 25元不限时Gemini机场推荐 | 30元不限时Gemini机场推荐 | 50元不限时Gemini机场推荐 | 80元不限时Gemini机场推荐
+CL-SCENARIO-不限时-Netflix,/plans/lifetime/,scenario_budget,10,15元不限时Netflix机场推荐 | 20元不限时Netflix机场推荐 | 25元不限时Netflix机场推荐 | 30元不限时Netflix机场推荐 | 50元不限时Netflix机场推荐 | 80元不限时Netflix机场推荐
+CL-SCENARIO-不限时-Disney+,/plans/lifetime/,scenario_budget,10,15元不限时Disney+机场推荐 | 20元不限时Disney+机场推荐 | 25元不限时Disney+机场推荐 | 30元不限时Disney+机场推荐 | 50元不限时Disney+机场推荐 | 80元不限时Disney+机场推荐
+CL-SCENARIO-不限时-YouTube 4K,/plans/lifetime/,scenario_budget,10,15元不限时YouTube 4K机场推荐 | 20元不限时YouTube 4K机场推荐 | 25元不限时YouTube 4K机场推荐 | 30元不限时YouTube 4K机场推荐 | 50元不限时YouTube 4K机场推荐 | 80元不限时YouTube 4K机场推荐
+CL-SCENARIO-不限时-跨境办公,/plans/lifetime/,scenario_budget,10,15元不限时跨境办公机场推荐 | 20元不限时跨境办公机场推荐 | 25元不限时跨境办公机场推荐 | 30元不限时跨境办公机场推荐 | 50元不限时跨境办公机场推荐 | 80元不限时跨境办公机场推荐
+CL-SCENARIO-不限时-多设备,/plans/lifetime/,scenario_budget,10,15元不限时多设备机场推荐 | 20元不限时多设备机场推荐 | 25元不限时多设备机场推荐 | 30元不限时多设备机场推荐 | 50元不限时多设备机场推荐 | 80元不限时多设备机场推荐
+CL-SCENARIO-不限时-软路由,/plans/lifetime/,scenario_budget,10,15元不限时软路由机场推荐 | 20元不限时软路由机场推荐 | 25元不限时软路由机场推荐 | 30元不限时软路由机场推荐 | 50元不限时软路由机场推荐 | 80元不限时软路由机场推荐
+CL-SCENARIO-不限时-Windows,/plans/lifetime/,scenario_budget,10,15元不限时Windows机场推荐 | 20元不限时Windows机场推荐 | 25元不限时Windows机场推荐 | 30元不限时Windows机场推荐 | 50元不限时Windows机场推荐 | 80元不限时Windows机场推荐
+CL-SCENARIO-不限时-Mac,/plans/lifetime/,scenario_budget,10,15元不限时Mac机场推荐 | 20元不限时Mac机场推荐 | 25元不限时Mac机场推荐 | 30元不限时Mac机场推荐 | 50元不限时Mac机场推荐 | 80元不限时Mac机场推荐
+CL-SCENARIO-不限时-iOS,/plans/lifetime/,scenario_budget,10,15元不限时iOS机场推荐 | 20元不限时iOS机场推荐 | 25元不限时iOS机场推荐 | 30元不限时iOS机场推荐 | 50元不限时iOS机场推荐 | 80元不限时iOS机场推荐
+CL-SCENARIO-不限时-Android,/plans/lifetime/,scenario_budget,10,15元不限时Android机场推荐 | 20元不限时Android机场推荐 | 25元不限时Android机场推荐 | 30元不限时Android机场推荐 | 50元不限时Android机场推荐 | 80元不限时Android机场推荐
+CL-SCENARIO-一次性-学生党,/plans/lifetime/,scenario_budget,10,15元一次性学生党机场推荐 | 20元一次性学生党机场推荐 | 25元一次性学生党机场推荐 | 30元一次性学生党机场推荐 | 50元一次性学生党机场推荐 | 80元一次性学生党机场推荐
+CL-SCENARIO-一次性-ChatGPT,/plans/lifetime/,scenario_budget,10,15元一次性ChatGPT机场推荐 | 20元一次性ChatGPT机场推荐 | 25元一次性ChatGPT机场推荐 | 30元一次性ChatGPT机场推荐 | 50元一次性ChatGPT机场推荐 | 80元一次性ChatGPT机场推荐
+CL-SCENARIO-一次性-Claude,/plans/lifetime/,scenario_budget,10,15元一次性Claude机场推荐 | 20元一次性Claude机场推荐 | 25元一次性Claude机场推荐 | 30元一次性Claude机场推荐 | 50元一次性Claude机场推荐 | 80元一次性Claude机场推荐
+CL-SCENARIO-一次性-Gemini,/plans/lifetime/,scenario_budget,10,15元一次性Gemini机场推荐 | 20元一次性Gemini机场推荐 | 25元一次性Gemini机场推荐 | 30元一次性Gemini机场推荐 | 50元一次性Gemini机场推荐 | 80元一次性Gemini机场推荐
+CL-SCENARIO-一次性-Netflix,/plans/lifetime/,scenario_budget,10,15元一次性Netflix机场推荐 | 20元一次性Netflix机场推荐 | 25元一次性Netflix机场推荐 | 30元一次性Netflix机场推荐 | 50元一次性Netflix机场推荐 | 80元一次性Netflix机场推荐
+CL-SCENARIO-一次性-Disney+,/plans/lifetime/,scenario_budget,10,15元一次性Disney+机场推荐 | 20元一次性Disney+机场推荐 | 25元一次性Disney+机场推荐 | 30元一次性Disney+机场推荐 | 50元一次性Disney+机场推荐 | 80元一次性Disney+机场推荐
+CL-SCENARIO-一次性-YouTube 4K,/plans/lifetime/,scenario_budget,10,15元一次性YouTube 4K机场推荐 | 20元一次性YouTube 4K机场推荐 | 25元一次性YouTube 4K机场推荐 | 30元一次性YouTube 4K机场推荐 | 50元一次性YouTube 4K机场推荐 | 80元一次性YouTube 4K机场推荐
+CL-SCENARIO-一次性-跨境办公,/plans/lifetime/,scenario_budget,10,15元一次性跨境办公机场推荐 | 20元一次性跨境办公机场推荐 | 25元一次性跨境办公机场推荐 | 30元一次性跨境办公机场推荐 | 50元一次性跨境办公机场推荐 | 80元一次性跨境办公机场推荐
+CL-SCENARIO-一次性-多设备,/plans/lifetime/,scenario_budget,10,15元一次性多设备机场推荐 | 20元一次性多设备机场推荐 | 25元一次性多设备机场推荐 | 30元一次性多设备机场推荐 | 50元一次性多设备机场推荐 | 80元一次性多设备机场推荐
+CL-SCENARIO-一次性-软路由,/plans/lifetime/,scenario_budget,10,15元一次性软路由机场推荐 | 20元一次性软路由机场推荐 | 25元一次性软路由机场推荐 | 30元一次性软路由机场推荐 | 50元一次性软路由机场推荐 | 80元一次性软路由机场推荐
+CL-SCENARIO-一次性-Windows,/plans/lifetime/,scenario_budget,10,15元一次性Windows机场推荐 | 20元一次性Windows机场推荐 | 25元一次性Windows机场推荐 | 30元一次性Windows机场推荐 | 50元一次性Windows机场推荐 | 80元一次性Windows机场推荐
+CL-SCENARIO-一次性-Mac,/plans/lifetime/,scenario_budget,10,15元一次性Mac机场推荐 | 20元一次性Mac机场推荐 | 25元一次性Mac机场推荐 | 30元一次性Mac机场推荐 | 50元一次性Mac机场推荐 | 80元一次性Mac机场推荐
+CL-SCENARIO-一次性-iOS,/plans/lifetime/,scenario_budget,10,15元一次性iOS机场推荐 | 20元一次性iOS机场推荐 | 25元一次性iOS机场推荐 | 30元一次性iOS机场推荐 | 50元一次性iOS机场推荐 | 80元一次性iOS机场推荐
+CL-SCENARIO-一次性-Android,/plans/lifetime/,scenario_budget,10,15元一次性Android机场推荐 | 20元一次性Android机场推荐 | 25元一次性Android机场推荐 | 30元一次性Android机场推荐 | 50元一次性Android机场推荐 | 80元一次性Android机场推荐
+CL-ROUTE-IEPL专线,/find/iepl/,route_scenario,56,IEPL专线月付学生党机场 | IEPL专线年付学生党机场 | IEPL专线不限时学生党机场 | IEPL专线一次性学生党机场 | IEPL专线月付ChatGPT机场 | IEPL专线年付ChatGPT机场
+CL-ROUTE-IPLC专线,/find/iplc/,route_scenario,56,IPLC专线月付学生党机场 | IPLC专线年付学生党机场 | IPLC专线不限时学生党机场 | IPLC专线一次性学生党机场 | IPLC专线月付ChatGPT机场 | IPLC专线年付ChatGPT机场
+CL-ROUTE-BGP三网优化,/network/bgp/,route_scenario,56,BGP三网优化月付学生党机场 | BGP三网优化年付学生党机场 | BGP三网优化不限时学生党机场 | BGP三网优化一次性学生党机场 | BGP三网优化月付ChatGPT机场 | BGP三网优化年付ChatGPT机场
+CL-ROUTE-1倍倍率,/find/best/,route_scenario,56,1倍倍率月付学生党机场 | 1倍倍率年付学生党机场 | 1倍倍率不限时学生党机场 | 1倍倍率一次性学生党机场 | 1倍倍率月付ChatGPT机场 | 1倍倍率年付ChatGPT机场
+CL-ROUTE-原生IP,/find/best/,route_scenario,56,原生IP月付学生党机场 | 原生IP年付学生党机场 | 原生IP不限时学生党机场 | 原生IP一次性学生党机场 | 原生IP月付ChatGPT机场 | 原生IP年付ChatGPT机场

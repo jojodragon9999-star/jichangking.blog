@@ -1,0 +1,2031 @@
+{
+  "site": "jichangking.blog",
+  "totalKeywords": 5800,
+  "totalClusters": 153,
+  "clusters": [
+    {
+      "clusterId": "CL-CORE",
+      "canonicalUrl": "/find/best/",
+      "intent": "commercial_research",
+      "keywordCount": 4,
+      "sampleKeywords": [
+        "机场推荐",
+        "2027机场推荐",
+        "机场合集",
+        "机场大全"
+      ]
+    },
+    {
+      "clusterId": "CL-RANK",
+      "canonicalUrl": "/ranking/overall/",
+      "intent": "commercial_research",
+      "keywordCount": 3,
+      "sampleKeywords": [
+        "机场排行",
+        "机场排名",
+        "机场排行榜"
+      ]
+    },
+    {
+      "clusterId": "CL-BRANDS",
+      "canonicalUrl": "/brands/",
+      "intent": "commercial_research",
+      "keywordCount": 3,
+      "sampleKeywords": [
+        "机场品牌大全",
+        "机场品牌推荐",
+        "机场评测"
+      ]
+    },
+    {
+      "clusterId": "CL-HOME",
+      "canonicalUrl": "/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "机场导航"
+      ]
+    },
+    {
+      "clusterId": "CL-COMPARE",
+      "canonicalUrl": "/compare/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "机场套餐比较"
+      ]
+    },
+    {
+      "clusterId": "CL-COUPONS",
+      "canonicalUrl": "/coupons/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "机场优惠码"
+      ]
+    },
+    {
+      "clusterId": "CL-PLANS",
+      "canonicalUrl": "/plans/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "机场价格"
+      ]
+    },
+    {
+      "clusterId": "CL-GUIDE",
+      "canonicalUrl": "/guides/selection/",
+      "intent": "commercial_research",
+      "keywordCount": 2,
+      "sampleKeywords": [
+        "机场选择",
+        "机场不限设备是什么意思"
+      ]
+    },
+    {
+      "clusterId": "CL-CHEAP",
+      "canonicalUrl": "/find/cheap/",
+      "intent": "commercial_research",
+      "keywordCount": 2,
+      "sampleKeywords": [
+        "便宜机场",
+        "低价机场"
+      ]
+    },
+    {
+      "clusterId": "CL-VALUE",
+      "canonicalUrl": "/ranking/value/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "性价比机场"
+      ]
+    },
+    {
+      "clusterId": "CL-STABLE",
+      "canonicalUrl": "/find/stable/",
+      "intent": "commercial_research",
+      "keywordCount": 2,
+      "sampleKeywords": [
+        "稳定机场",
+        "靠谱机场"
+      ]
+    },
+    {
+      "clusterId": "CL-IEPL",
+      "canonicalUrl": "/find/iepl/",
+      "intent": "commercial_research",
+      "keywordCount": 2,
+      "sampleKeywords": [
+        "IEPL机场",
+        "专线机场"
+      ]
+    },
+    {
+      "clusterId": "CL-IPLC",
+      "canonicalUrl": "/find/iplc/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "IPLC机场"
+      ]
+    },
+    {
+      "clusterId": "CL-MONTHLY",
+      "canonicalUrl": "/plans/monthly/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "月付机场"
+      ]
+    },
+    {
+      "clusterId": "CL-ANNUAL",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "年付机场"
+      ]
+    },
+    {
+      "clusterId": "CL-TRAFFIC",
+      "canonicalUrl": "/plans/traffic/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "大流量机场"
+      ]
+    },
+    {
+      "clusterId": "CL-LIFETIME",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "不限时机场"
+      ]
+    },
+    {
+      "clusterId": "CL-STUDENT",
+      "canonicalUrl": "/find/student/",
+      "intent": "commercial_research",
+      "keywordCount": 2,
+      "sampleKeywords": [
+        "学生党机场",
+        "机场适合学生党使用吗"
+      ]
+    },
+    {
+      "clusterId": "CL-STREAM",
+      "canonicalUrl": "/find/streaming/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "流媒体机场"
+      ]
+    },
+    {
+      "clusterId": "CL-AI",
+      "canonicalUrl": "/find/ai/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "AI工具机场"
+      ]
+    },
+    {
+      "clusterId": "CL-COUPON-GUIDE",
+      "canonicalUrl": "/guides/coupons/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "机场优惠码怎么使用"
+      ]
+    },
+    {
+      "clusterId": "CL-NET-IEPL",
+      "canonicalUrl": "/network/iepl/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "IEPL和IPLC有什么区别"
+      ]
+    },
+    {
+      "clusterId": "CL-MULT",
+      "canonicalUrl": "/guides/multiplier/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "机场全节点1倍倍率是什么意思"
+      ]
+    },
+    {
+      "clusterId": "CL-TRAFFIC-GUIDE",
+      "canonicalUrl": "/guides/traffic/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "机场流量多久重置"
+      ]
+    },
+    {
+      "clusterId": "CL-BEGINNER",
+      "canonicalUrl": "/guides/beginner/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "机场套餐怎么买"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENTS",
+      "canonicalUrl": "/clients/",
+      "intent": "commercial_research",
+      "keywordCount": 1,
+      "sampleKeywords": [
+        "机场如何选择客户端"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-TRUSTED-CLOUD",
+      "canonicalUrl": "/brands/trusted-cloud/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "可信云机场",
+        "可信云评测",
+        "可信云深度评测",
+        "可信云套餐",
+        "可信云价格",
+        "可信云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-MUWANG",
+      "canonicalUrl": "/brands/muwang/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "暮光加速机场",
+        "暮光加速评测",
+        "暮光加速深度评测",
+        "暮光加速套餐",
+        "暮光加速价格",
+        "暮光加速套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-WEIFENG",
+      "canonicalUrl": "/brands/weifeng/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "微风网络机场",
+        "微风网络评测",
+        "微风网络深度评测",
+        "微风网络套餐",
+        "微风网络价格",
+        "微风网络套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-FEIMAO",
+      "canonicalUrl": "/brands/feimao/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "飞猫云机场",
+        "飞猫云评测",
+        "飞猫云深度评测",
+        "飞猫云套餐",
+        "飞猫云价格",
+        "飞猫云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-DALAOYUN",
+      "canonicalUrl": "/brands/dalaoyun/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "大佬云机场",
+        "大佬云评测",
+        "大佬云深度评测",
+        "大佬云套餐",
+        "大佬云价格",
+        "大佬云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-FIREFLY",
+      "canonicalUrl": "/brands/firefly/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "Firefly机场",
+        "Firefly评测",
+        "Firefly深度评测",
+        "Firefly套餐",
+        "Firefly价格",
+        "Firefly套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-WUYOU",
+      "canonicalUrl": "/brands/wuyou/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "无忧链接机场",
+        "无忧链接评测",
+        "无忧链接深度评测",
+        "无忧链接套餐",
+        "无忧链接价格",
+        "无忧链接套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-SHANYUE",
+      "canonicalUrl": "/brands/shanyue/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "闪跃机场",
+        "闪跃评测",
+        "闪跃深度评测",
+        "闪跃套餐",
+        "闪跃价格",
+        "闪跃套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-LINGMAO",
+      "canonicalUrl": "/brands/lingmao/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "灵猫网络机场",
+        "灵猫网络评测",
+        "灵猫网络深度评测",
+        "灵猫网络套餐",
+        "灵猫网络价格",
+        "灵猫网络套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-KUAJIE",
+      "canonicalUrl": "/brands/kuajie/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "跨界云机场",
+        "跨界云评测",
+        "跨界云深度评测",
+        "跨界云套餐",
+        "跨界云价格",
+        "跨界云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-WEITU",
+      "canonicalUrl": "/brands/weitu/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "唯兔云机场",
+        "唯兔云评测",
+        "唯兔云深度评测",
+        "唯兔云套餐",
+        "唯兔云价格",
+        "唯兔云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-U1S1",
+      "canonicalUrl": "/brands/u1s1/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "U1S1机场",
+        "U1S1评测",
+        "U1S1深度评测",
+        "U1S1套餐",
+        "U1S1价格",
+        "U1S1套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-LIGHTSPEED",
+      "canonicalUrl": "/brands/lightspeed/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "光速云机场",
+        "光速云评测",
+        "光速云深度评测",
+        "光速云套餐",
+        "光速云价格",
+        "光速云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-SOGOYUN",
+      "canonicalUrl": "/brands/sogoyun/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "Sogo云机场",
+        "Sogo云评测",
+        "Sogo云深度评测",
+        "Sogo云套餐",
+        "Sogo云价格",
+        "Sogo云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-XINGDAOMENG",
+      "canonicalUrl": "/brands/xingdaomeng/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "星岛梦机场",
+        "星岛梦评测",
+        "星岛梦深度评测",
+        "星岛梦套餐",
+        "星岛梦价格",
+        "星岛梦套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-ERMAOYUN",
+      "canonicalUrl": "/brands/ermaoyun/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "二猫云机场",
+        "二猫云评测",
+        "二猫云深度评测",
+        "二猫云套餐",
+        "二猫云价格",
+        "二猫云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-YIFANYUN",
+      "canonicalUrl": "/brands/yifanyun/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "一翻云机场",
+        "一翻云评测",
+        "一翻云深度评测",
+        "一翻云套餐",
+        "一翻云价格",
+        "一翻云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-QUANQIUYUN",
+      "canonicalUrl": "/brands/quanqiuyun/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "全球云机场",
+        "全球云评测",
+        "全球云深度评测",
+        "全球云套餐",
+        "全球云价格",
+        "全球云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-YINXINGREN",
+      "canonicalUrl": "/brands/yinxingren/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "隐形人机场",
+        "隐形人评测",
+        "隐形人深度评测",
+        "隐形人套餐",
+        "隐形人价格",
+        "隐形人套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-KUAILI",
+      "canonicalUrl": "/brands/kuaili/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "快狸机场",
+        "快狸评测",
+        "快狸深度评测",
+        "快狸套餐",
+        "快狸价格",
+        "快狸套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-LIULIANYUN",
+      "canonicalUrl": "/brands/liulianyun/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "榴莲云机场",
+        "榴莲云评测",
+        "榴莲云深度评测",
+        "榴莲云套餐",
+        "榴莲云价格",
+        "榴莲云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-SHANDIANSHU",
+      "canonicalUrl": "/brands/shandianshu/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "闪电鼠机场",
+        "闪电鼠评测",
+        "闪电鼠深度评测",
+        "闪电鼠套餐",
+        "闪电鼠价格",
+        "闪电鼠套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-HUANQIUTI",
+      "canonicalUrl": "/brands/huanqiuti/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "环球梯机场",
+        "环球梯评测",
+        "环球梯深度评测",
+        "环球梯套餐",
+        "环球梯价格",
+        "环球梯套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-SHENXING",
+      "canonicalUrl": "/brands/shenxing/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "神行机场",
+        "神行评测",
+        "神行深度评测",
+        "神行套餐",
+        "神行价格",
+        "神行套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-YUNJIEXIAN",
+      "canonicalUrl": "/brands/yunjiexian/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "云界线机场",
+        "云界线评测",
+        "云界线深度评测",
+        "云界线套餐",
+        "云界线价格",
+        "云界线套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-YUZHOUYUN",
+      "canonicalUrl": "/brands/yuzhouyun/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "宇宙云机场",
+        "宇宙云评测",
+        "宇宙云深度评测",
+        "宇宙云套餐",
+        "宇宙云价格",
+        "宇宙云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-FEIV",
+      "canonicalUrl": "/brands/feiv/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "飞V机场",
+        "飞V评测",
+        "飞V深度评测",
+        "飞V套餐",
+        "飞V价格",
+        "飞V套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-TIZIYUN",
+      "canonicalUrl": "/brands/tiziyun/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "梯子云机场",
+        "梯子云评测",
+        "梯子云深度评测",
+        "梯子云套餐",
+        "梯子云价格",
+        "梯子云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-LINGDONGYUN",
+      "canonicalUrl": "/brands/lingdongyun/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "灵动云机场",
+        "灵动云评测",
+        "灵动云深度评测",
+        "灵动云套餐",
+        "灵动云价格",
+        "灵动云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-SUJIE",
+      "canonicalUrl": "/brands/sujie/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "速界机场",
+        "速界评测",
+        "速界深度评测",
+        "速界套餐",
+        "速界价格",
+        "速界套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-GUANGNIANTI",
+      "canonicalUrl": "/brands/guangnianti/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "光年梯机场",
+        "光年梯评测",
+        "光年梯深度评测",
+        "光年梯套餐",
+        "光年梯价格",
+        "光年梯套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-LANGWANG",
+      "canonicalUrl": "/brands/langwang/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "浪网机场",
+        "浪网评测",
+        "浪网深度评测",
+        "浪网套餐",
+        "浪网价格",
+        "浪网套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-BIANYUAN",
+      "canonicalUrl": "/brands/bianyuan/",
+      "intent": "brand_research",
+      "keywordCount": 137,
+      "sampleKeywords": [
+        "边缘节点机场",
+        "边缘节点评测",
+        "边缘节点深度评测",
+        "边缘节点套餐",
+        "边缘节点价格",
+        "边缘节点套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-BRAND-JILIANYUN",
+      "canonicalUrl": "/brands/jilianyun/",
+      "intent": "brand_research",
+      "keywordCount": 132,
+      "sampleKeywords": [
+        "极连云机场",
+        "极连云评测",
+        "极连云深度评测",
+        "极连云套餐",
+        "极连云价格",
+        "极连云套餐价格"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-CLASH-VERGE-REV",
+      "canonicalUrl": "/clients/clash-verge/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Clash Verge Rev 下载",
+        "Clash Verge Rev 官方入口",
+        "Clash Verge Rev 使用教程",
+        "Clash Verge Rev 订阅导入",
+        "Clash Verge Rev 配置格式",
+        "Clash Verge Rev 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-V2RAYN",
+      "canonicalUrl": "/clients/v2rayn/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "v2rayN 下载",
+        "v2rayN 官方入口",
+        "v2rayN 使用教程",
+        "v2rayN 订阅导入",
+        "v2rayN 配置格式",
+        "v2rayN 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-FLCLASH",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "FlClash 下载",
+        "FlClash 官方入口",
+        "FlClash 使用教程",
+        "FlClash 订阅导入",
+        "FlClash 配置格式",
+        "FlClash 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-CLASH-NYANPASU",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Clash Nyanpasu 下载",
+        "Clash Nyanpasu 官方入口",
+        "Clash Nyanpasu 使用教程",
+        "Clash Nyanpasu 订阅导入",
+        "Clash Nyanpasu 配置格式",
+        "Clash Nyanpasu 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-HIDDIFY",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Hiddify 下载",
+        "Hiddify 官方入口",
+        "Hiddify 使用教程",
+        "Hiddify 订阅导入",
+        "Hiddify 配置格式",
+        "Hiddify 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-KARING",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Karing 下载",
+        "Karing 官方入口",
+        "Karing 使用教程",
+        "Karing 订阅导入",
+        "Karing 配置格式",
+        "Karing 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-CLASH-MI",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Clash Mi 下载",
+        "Clash Mi 官方入口",
+        "Clash Mi 使用教程",
+        "Clash Mi 订阅导入",
+        "Clash Mi 配置格式",
+        "Clash Mi 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-CLASH-PARTY",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Clash Party 下载",
+        "Clash Party 官方入口",
+        "Clash Party 使用教程",
+        "Clash Party 订阅导入",
+        "Clash Party 配置格式",
+        "Clash Party 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-V2RAYNG",
+      "canonicalUrl": "/clients/v2rayng/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "v2rayNG 下载",
+        "v2rayNG 官方入口",
+        "v2rayNG 使用教程",
+        "v2rayNG 订阅导入",
+        "v2rayNG 配置格式",
+        "v2rayNG 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-CLASH-META-FOR-ANDROID",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Clash Meta for Android 下载",
+        "Clash Meta for Android 官方入口",
+        "Clash Meta for Android 使用教程",
+        "Clash Meta for Android 订阅导入",
+        "Clash Meta for Android 配置格式",
+        "Clash Meta for Android 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-NEKOBOX-ANDROID",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "NekoBox for Android 下载",
+        "NekoBox for Android 官方入口",
+        "NekoBox for Android 使用教程",
+        "NekoBox for Android 订阅导入",
+        "NekoBox for Android 配置格式",
+        "NekoBox for Android 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-SING-BOX-ANDROID",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "sing-box for Android 下载",
+        "sing-box for Android 官方入口",
+        "sing-box for Android 使用教程",
+        "sing-box for Android 订阅导入",
+        "sing-box for Android 配置格式",
+        "sing-box for Android 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-SHADOWROCKET",
+      "canonicalUrl": "/clients/shadowrocket/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Shadowrocket 下载",
+        "Shadowrocket 官方入口",
+        "Shadowrocket 使用教程",
+        "Shadowrocket 订阅导入",
+        "Shadowrocket 配置格式",
+        "Shadowrocket 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-STASH",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Stash 下载",
+        "Stash 官方入口",
+        "Stash 使用教程",
+        "Stash 订阅导入",
+        "Stash 配置格式",
+        "Stash 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-QUANTUMULT-X",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Quantumult X 下载",
+        "Quantumult X 官方入口",
+        "Quantumult X 使用教程",
+        "Quantumult X 订阅导入",
+        "Quantumult X 配置格式",
+        "Quantumult X 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-SURGE-IOS",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Surge 5 下载",
+        "Surge 5 官方入口",
+        "Surge 5 使用教程",
+        "Surge 5 订阅导入",
+        "Surge 5 配置格式",
+        "Surge 5 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-SING-BOX-IOS",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "sing-box for iOS 下载",
+        "sing-box for iOS 官方入口",
+        "sing-box for iOS 使用教程",
+        "sing-box for iOS 订阅导入",
+        "sing-box for iOS 配置格式",
+        "sing-box for iOS 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-STREISAND",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Streisand 下载",
+        "Streisand 官方入口",
+        "Streisand 使用教程",
+        "Streisand 订阅导入",
+        "Streisand 配置格式",
+        "Streisand 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-POTATSO",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Potatso 下载",
+        "Potatso 官方入口",
+        "Potatso 使用教程",
+        "Potatso 订阅导入",
+        "Potatso 配置格式",
+        "Potatso 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-ONECLICK",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "OneClick 下载",
+        "OneClick 官方入口",
+        "OneClick 使用教程",
+        "OneClick 订阅导入",
+        "OneClick 配置格式",
+        "OneClick 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-SURGE-MAC",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Surge Mac 下载",
+        "Surge Mac 官方入口",
+        "Surge Mac 使用教程",
+        "Surge Mac 订阅导入",
+        "Surge Mac 配置格式",
+        "Surge Mac 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-SING-BOX-MACOS",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "sing-box for macOS 下载",
+        "sing-box for macOS 官方入口",
+        "sing-box for macOS 使用教程",
+        "sing-box for macOS 订阅导入",
+        "sing-box for macOS 配置格式",
+        "sing-box for macOS 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-V2RAYA",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "v2rayA 下载",
+        "v2rayA 官方入口",
+        "v2rayA 使用教程",
+        "v2rayA 订阅导入",
+        "v2rayA 配置格式",
+        "v2rayA 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-SING-BOX-DESKTOP",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "sing-box for Desktop 下载",
+        "sing-box for Desktop 官方入口",
+        "sing-box for Desktop 使用教程",
+        "sing-box for Desktop 订阅导入",
+        "sing-box for Desktop 配置格式",
+        "sing-box for Desktop 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-OPENCLASH",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "OpenClash 下载",
+        "OpenClash 官方入口",
+        "OpenClash 使用教程",
+        "OpenClash 订阅导入",
+        "OpenClash 配置格式",
+        "OpenClash 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-PASSWALL2",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "PassWall2 下载",
+        "PassWall2 官方入口",
+        "PassWall2 使用教程",
+        "PassWall2 订阅导入",
+        "PassWall2 配置格式",
+        "PassWall2 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-NIKKI",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "Nikki 下载",
+        "Nikki 官方入口",
+        "Nikki 使用教程",
+        "Nikki 订阅导入",
+        "Nikki 配置格式",
+        "Nikki 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-CLIENT-HOMEPROXY",
+      "canonicalUrl": "/clients/",
+      "intent": "technical_tutorial",
+      "keywordCount": 12,
+      "sampleKeywords": [
+        "HomeProxy 下载",
+        "HomeProxy 官方入口",
+        "HomeProxy 使用教程",
+        "HomeProxy 订阅导入",
+        "HomeProxy 配置格式",
+        "HomeProxy 系统要求"
+      ]
+    },
+    {
+      "clusterId": "CL-VS-TRUSTED-CLOUD-WEIFENG",
+      "canonicalUrl": "/compare/trusted-cloud-vs-weifeng/",
+      "intent": "brand_vs_brand",
+      "keywordCount": 7,
+      "sampleKeywords": [
+        "可信云 vs 微风网络",
+        "可信云和微风网络哪个好",
+        "可信云对比微风网络",
+        "微风网络和可信云怎么选",
+        "可信云和微风网络套餐价格对比",
+        "可信云和微风网络优惠码对比"
+      ]
+    },
+    {
+      "clusterId": "CL-VS-TRUSTED-CLOUD-MUWANG",
+      "canonicalUrl": "/compare/trusted-cloud-vs-muwang/",
+      "intent": "brand_vs_brand",
+      "keywordCount": 7,
+      "sampleKeywords": [
+        "可信云 vs 暮光加速",
+        "可信云和暮光加速哪个好",
+        "可信云对比暮光加速",
+        "暮光加速和可信云怎么选",
+        "可信云和暮光加速套餐价格对比",
+        "可信云和暮光加速优惠码对比"
+      ]
+    },
+    {
+      "clusterId": "CL-VS-TRUSTED-CLOUD-FEIMAO",
+      "canonicalUrl": "/compare/trusted-cloud-vs-feimao/",
+      "intent": "brand_vs_brand",
+      "keywordCount": 7,
+      "sampleKeywords": [
+        "可信云 vs 飞猫云",
+        "可信云和飞猫云哪个好",
+        "可信云对比飞猫云",
+        "飞猫云和可信云怎么选",
+        "可信云和飞猫云套餐价格对比",
+        "可信云和飞猫云优惠码对比"
+      ]
+    },
+    {
+      "clusterId": "CL-VS-TRUSTED-CLOUD-DALAOYUN",
+      "canonicalUrl": "/compare/trusted-cloud-vs-dalaoyun/",
+      "intent": "brand_vs_brand",
+      "keywordCount": 7,
+      "sampleKeywords": [
+        "可信云 vs 大佬云",
+        "可信云和大佬云哪个好",
+        "可信云对比大佬云",
+        "大佬云和可信云怎么选",
+        "可信云和大佬云套餐价格对比",
+        "可信云和大佬云优惠码对比"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-学生党",
+      "canonicalUrl": "/find/student/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付学生党机场推荐",
+        "20元月付学生党机场推荐",
+        "25元月付学生党机场推荐",
+        "30元月付学生党机场推荐",
+        "50元月付学生党机场推荐",
+        "80元月付学生党机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-ChatGPT",
+      "canonicalUrl": "/find/ai/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付ChatGPT机场推荐",
+        "20元月付ChatGPT机场推荐",
+        "25元月付ChatGPT机场推荐",
+        "30元月付ChatGPT机场推荐",
+        "50元月付ChatGPT机场推荐",
+        "80元月付ChatGPT机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-Claude",
+      "canonicalUrl": "/find/ai/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付Claude机场推荐",
+        "20元月付Claude机场推荐",
+        "25元月付Claude机场推荐",
+        "30元月付Claude机场推荐",
+        "50元月付Claude机场推荐",
+        "80元月付Claude机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-Gemini",
+      "canonicalUrl": "/find/ai/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付Gemini机场推荐",
+        "20元月付Gemini机场推荐",
+        "25元月付Gemini机场推荐",
+        "30元月付Gemini机场推荐",
+        "50元月付Gemini机场推荐",
+        "80元月付Gemini机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-Netflix",
+      "canonicalUrl": "/find/streaming/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付Netflix机场推荐",
+        "20元月付Netflix机场推荐",
+        "25元月付Netflix机场推荐",
+        "30元月付Netflix机场推荐",
+        "50元月付Netflix机场推荐",
+        "80元月付Netflix机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-Disney+",
+      "canonicalUrl": "/find/streaming/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付Disney+机场推荐",
+        "20元月付Disney+机场推荐",
+        "25元月付Disney+机场推荐",
+        "30元月付Disney+机场推荐",
+        "50元月付Disney+机场推荐",
+        "80元月付Disney+机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-YouTube 4K",
+      "canonicalUrl": "/find/streaming/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付YouTube 4K机场推荐",
+        "20元月付YouTube 4K机场推荐",
+        "25元月付YouTube 4K机场推荐",
+        "30元月付YouTube 4K机场推荐",
+        "50元月付YouTube 4K机场推荐",
+        "80元月付YouTube 4K机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-跨境办公",
+      "canonicalUrl": "/compare/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付跨境办公机场推荐",
+        "20元月付跨境办公机场推荐",
+        "25元月付跨境办公机场推荐",
+        "30元月付跨境办公机场推荐",
+        "50元月付跨境办公机场推荐",
+        "80元月付跨境办公机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-多设备",
+      "canonicalUrl": "/compare/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付多设备机场推荐",
+        "20元月付多设备机场推荐",
+        "25元月付多设备机场推荐",
+        "30元月付多设备机场推荐",
+        "50元月付多设备机场推荐",
+        "80元月付多设备机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-软路由",
+      "canonicalUrl": "/compare/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付软路由机场推荐",
+        "20元月付软路由机场推荐",
+        "25元月付软路由机场推荐",
+        "30元月付软路由机场推荐",
+        "50元月付软路由机场推荐",
+        "80元月付软路由机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-Windows",
+      "canonicalUrl": "/compare/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付Windows机场推荐",
+        "20元月付Windows机场推荐",
+        "25元月付Windows机场推荐",
+        "30元月付Windows机场推荐",
+        "50元月付Windows机场推荐",
+        "80元月付Windows机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-Mac",
+      "canonicalUrl": "/compare/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付Mac机场推荐",
+        "20元月付Mac机场推荐",
+        "25元月付Mac机场推荐",
+        "30元月付Mac机场推荐",
+        "50元月付Mac机场推荐",
+        "80元月付Mac机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-iOS",
+      "canonicalUrl": "/compare/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付iOS机场推荐",
+        "20元月付iOS机场推荐",
+        "25元月付iOS机场推荐",
+        "30元月付iOS机场推荐",
+        "50元月付iOS机场推荐",
+        "80元月付iOS机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-月付-Android",
+      "canonicalUrl": "/compare/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元月付Android机场推荐",
+        "20元月付Android机场推荐",
+        "25元月付Android机场推荐",
+        "30元月付Android机场推荐",
+        "50元月付Android机场推荐",
+        "80元月付Android机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-学生党",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付学生党机场推荐",
+        "20元年付学生党机场推荐",
+        "25元年付学生党机场推荐",
+        "30元年付学生党机场推荐",
+        "50元年付学生党机场推荐",
+        "80元年付学生党机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-ChatGPT",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付ChatGPT机场推荐",
+        "20元年付ChatGPT机场推荐",
+        "25元年付ChatGPT机场推荐",
+        "30元年付ChatGPT机场推荐",
+        "50元年付ChatGPT机场推荐",
+        "80元年付ChatGPT机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-Claude",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付Claude机场推荐",
+        "20元年付Claude机场推荐",
+        "25元年付Claude机场推荐",
+        "30元年付Claude机场推荐",
+        "50元年付Claude机场推荐",
+        "80元年付Claude机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-Gemini",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付Gemini机场推荐",
+        "20元年付Gemini机场推荐",
+        "25元年付Gemini机场推荐",
+        "30元年付Gemini机场推荐",
+        "50元年付Gemini机场推荐",
+        "80元年付Gemini机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-Netflix",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付Netflix机场推荐",
+        "20元年付Netflix机场推荐",
+        "25元年付Netflix机场推荐",
+        "30元年付Netflix机场推荐",
+        "50元年付Netflix机场推荐",
+        "80元年付Netflix机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-Disney+",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付Disney+机场推荐",
+        "20元年付Disney+机场推荐",
+        "25元年付Disney+机场推荐",
+        "30元年付Disney+机场推荐",
+        "50元年付Disney+机场推荐",
+        "80元年付Disney+机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-YouTube 4K",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付YouTube 4K机场推荐",
+        "20元年付YouTube 4K机场推荐",
+        "25元年付YouTube 4K机场推荐",
+        "30元年付YouTube 4K机场推荐",
+        "50元年付YouTube 4K机场推荐",
+        "80元年付YouTube 4K机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-跨境办公",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付跨境办公机场推荐",
+        "20元年付跨境办公机场推荐",
+        "25元年付跨境办公机场推荐",
+        "30元年付跨境办公机场推荐",
+        "50元年付跨境办公机场推荐",
+        "80元年付跨境办公机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-多设备",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付多设备机场推荐",
+        "20元年付多设备机场推荐",
+        "25元年付多设备机场推荐",
+        "30元年付多设备机场推荐",
+        "50元年付多设备机场推荐",
+        "80元年付多设备机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-软路由",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付软路由机场推荐",
+        "20元年付软路由机场推荐",
+        "25元年付软路由机场推荐",
+        "30元年付软路由机场推荐",
+        "50元年付软路由机场推荐",
+        "80元年付软路由机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-Windows",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付Windows机场推荐",
+        "20元年付Windows机场推荐",
+        "25元年付Windows机场推荐",
+        "30元年付Windows机场推荐",
+        "50元年付Windows机场推荐",
+        "80元年付Windows机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-Mac",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付Mac机场推荐",
+        "20元年付Mac机场推荐",
+        "25元年付Mac机场推荐",
+        "30元年付Mac机场推荐",
+        "50元年付Mac机场推荐",
+        "80元年付Mac机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-iOS",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付iOS机场推荐",
+        "20元年付iOS机场推荐",
+        "25元年付iOS机场推荐",
+        "30元年付iOS机场推荐",
+        "50元年付iOS机场推荐",
+        "80元年付iOS机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-年付-Android",
+      "canonicalUrl": "/plans/annual/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元年付Android机场推荐",
+        "20元年付Android机场推荐",
+        "25元年付Android机场推荐",
+        "30元年付Android机场推荐",
+        "50元年付Android机场推荐",
+        "80元年付Android机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-学生党",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时学生党机场推荐",
+        "20元不限时学生党机场推荐",
+        "25元不限时学生党机场推荐",
+        "30元不限时学生党机场推荐",
+        "50元不限时学生党机场推荐",
+        "80元不限时学生党机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-ChatGPT",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时ChatGPT机场推荐",
+        "20元不限时ChatGPT机场推荐",
+        "25元不限时ChatGPT机场推荐",
+        "30元不限时ChatGPT机场推荐",
+        "50元不限时ChatGPT机场推荐",
+        "80元不限时ChatGPT机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-Claude",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时Claude机场推荐",
+        "20元不限时Claude机场推荐",
+        "25元不限时Claude机场推荐",
+        "30元不限时Claude机场推荐",
+        "50元不限时Claude机场推荐",
+        "80元不限时Claude机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-Gemini",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时Gemini机场推荐",
+        "20元不限时Gemini机场推荐",
+        "25元不限时Gemini机场推荐",
+        "30元不限时Gemini机场推荐",
+        "50元不限时Gemini机场推荐",
+        "80元不限时Gemini机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-Netflix",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时Netflix机场推荐",
+        "20元不限时Netflix机场推荐",
+        "25元不限时Netflix机场推荐",
+        "30元不限时Netflix机场推荐",
+        "50元不限时Netflix机场推荐",
+        "80元不限时Netflix机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-Disney+",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时Disney+机场推荐",
+        "20元不限时Disney+机场推荐",
+        "25元不限时Disney+机场推荐",
+        "30元不限时Disney+机场推荐",
+        "50元不限时Disney+机场推荐",
+        "80元不限时Disney+机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-YouTube 4K",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时YouTube 4K机场推荐",
+        "20元不限时YouTube 4K机场推荐",
+        "25元不限时YouTube 4K机场推荐",
+        "30元不限时YouTube 4K机场推荐",
+        "50元不限时YouTube 4K机场推荐",
+        "80元不限时YouTube 4K机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-跨境办公",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时跨境办公机场推荐",
+        "20元不限时跨境办公机场推荐",
+        "25元不限时跨境办公机场推荐",
+        "30元不限时跨境办公机场推荐",
+        "50元不限时跨境办公机场推荐",
+        "80元不限时跨境办公机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-多设备",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时多设备机场推荐",
+        "20元不限时多设备机场推荐",
+        "25元不限时多设备机场推荐",
+        "30元不限时多设备机场推荐",
+        "50元不限时多设备机场推荐",
+        "80元不限时多设备机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-软路由",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时软路由机场推荐",
+        "20元不限时软路由机场推荐",
+        "25元不限时软路由机场推荐",
+        "30元不限时软路由机场推荐",
+        "50元不限时软路由机场推荐",
+        "80元不限时软路由机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-Windows",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时Windows机场推荐",
+        "20元不限时Windows机场推荐",
+        "25元不限时Windows机场推荐",
+        "30元不限时Windows机场推荐",
+        "50元不限时Windows机场推荐",
+        "80元不限时Windows机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-Mac",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时Mac机场推荐",
+        "20元不限时Mac机场推荐",
+        "25元不限时Mac机场推荐",
+        "30元不限时Mac机场推荐",
+        "50元不限时Mac机场推荐",
+        "80元不限时Mac机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-iOS",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时iOS机场推荐",
+        "20元不限时iOS机场推荐",
+        "25元不限时iOS机场推荐",
+        "30元不限时iOS机场推荐",
+        "50元不限时iOS机场推荐",
+        "80元不限时iOS机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-不限时-Android",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元不限时Android机场推荐",
+        "20元不限时Android机场推荐",
+        "25元不限时Android机场推荐",
+        "30元不限时Android机场推荐",
+        "50元不限时Android机场推荐",
+        "80元不限时Android机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-学生党",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性学生党机场推荐",
+        "20元一次性学生党机场推荐",
+        "25元一次性学生党机场推荐",
+        "30元一次性学生党机场推荐",
+        "50元一次性学生党机场推荐",
+        "80元一次性学生党机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-ChatGPT",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性ChatGPT机场推荐",
+        "20元一次性ChatGPT机场推荐",
+        "25元一次性ChatGPT机场推荐",
+        "30元一次性ChatGPT机场推荐",
+        "50元一次性ChatGPT机场推荐",
+        "80元一次性ChatGPT机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-Claude",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性Claude机场推荐",
+        "20元一次性Claude机场推荐",
+        "25元一次性Claude机场推荐",
+        "30元一次性Claude机场推荐",
+        "50元一次性Claude机场推荐",
+        "80元一次性Claude机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-Gemini",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性Gemini机场推荐",
+        "20元一次性Gemini机场推荐",
+        "25元一次性Gemini机场推荐",
+        "30元一次性Gemini机场推荐",
+        "50元一次性Gemini机场推荐",
+        "80元一次性Gemini机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-Netflix",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性Netflix机场推荐",
+        "20元一次性Netflix机场推荐",
+        "25元一次性Netflix机场推荐",
+        "30元一次性Netflix机场推荐",
+        "50元一次性Netflix机场推荐",
+        "80元一次性Netflix机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-Disney+",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性Disney+机场推荐",
+        "20元一次性Disney+机场推荐",
+        "25元一次性Disney+机场推荐",
+        "30元一次性Disney+机场推荐",
+        "50元一次性Disney+机场推荐",
+        "80元一次性Disney+机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-YouTube 4K",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性YouTube 4K机场推荐",
+        "20元一次性YouTube 4K机场推荐",
+        "25元一次性YouTube 4K机场推荐",
+        "30元一次性YouTube 4K机场推荐",
+        "50元一次性YouTube 4K机场推荐",
+        "80元一次性YouTube 4K机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-跨境办公",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性跨境办公机场推荐",
+        "20元一次性跨境办公机场推荐",
+        "25元一次性跨境办公机场推荐",
+        "30元一次性跨境办公机场推荐",
+        "50元一次性跨境办公机场推荐",
+        "80元一次性跨境办公机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-多设备",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性多设备机场推荐",
+        "20元一次性多设备机场推荐",
+        "25元一次性多设备机场推荐",
+        "30元一次性多设备机场推荐",
+        "50元一次性多设备机场推荐",
+        "80元一次性多设备机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-软路由",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性软路由机场推荐",
+        "20元一次性软路由机场推荐",
+        "25元一次性软路由机场推荐",
+        "30元一次性软路由机场推荐",
+        "50元一次性软路由机场推荐",
+        "80元一次性软路由机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-Windows",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性Windows机场推荐",
+        "20元一次性Windows机场推荐",
+        "25元一次性Windows机场推荐",
+        "30元一次性Windows机场推荐",
+        "50元一次性Windows机场推荐",
+        "80元一次性Windows机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-Mac",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性Mac机场推荐",
+        "20元一次性Mac机场推荐",
+        "25元一次性Mac机场推荐",
+        "30元一次性Mac机场推荐",
+        "50元一次性Mac机场推荐",
+        "80元一次性Mac机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-iOS",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性iOS机场推荐",
+        "20元一次性iOS机场推荐",
+        "25元一次性iOS机场推荐",
+        "30元一次性iOS机场推荐",
+        "50元一次性iOS机场推荐",
+        "80元一次性iOS机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-SCENARIO-一次性-Android",
+      "canonicalUrl": "/plans/lifetime/",
+      "intent": "scenario_budget",
+      "keywordCount": 10,
+      "sampleKeywords": [
+        "15元一次性Android机场推荐",
+        "20元一次性Android机场推荐",
+        "25元一次性Android机场推荐",
+        "30元一次性Android机场推荐",
+        "50元一次性Android机场推荐",
+        "80元一次性Android机场推荐"
+      ]
+    },
+    {
+      "clusterId": "CL-ROUTE-IEPL专线",
+      "canonicalUrl": "/find/iepl/",
+      "intent": "route_scenario",
+      "keywordCount": 56,
+      "sampleKeywords": [
+        "IEPL专线月付学生党机场",
+        "IEPL专线年付学生党机场",
+        "IEPL专线不限时学生党机场",
+        "IEPL专线一次性学生党机场",
+        "IEPL专线月付ChatGPT机场",
+        "IEPL专线年付ChatGPT机场"
+      ]
+    },
+    {
+      "clusterId": "CL-ROUTE-IPLC专线",
+      "canonicalUrl": "/find/iplc/",
+      "intent": "route_scenario",
+      "keywordCount": 56,
+      "sampleKeywords": [
+        "IPLC专线月付学生党机场",
+        "IPLC专线年付学生党机场",
+        "IPLC专线不限时学生党机场",
+        "IPLC专线一次性学生党机场",
+        "IPLC专线月付ChatGPT机场",
+        "IPLC专线年付ChatGPT机场"
+      ]
+    },
+    {
+      "clusterId": "CL-ROUTE-BGP三网优化",
+      "canonicalUrl": "/network/bgp/",
+      "intent": "route_scenario",
+      "keywordCount": 56,
+      "sampleKeywords": [
+        "BGP三网优化月付学生党机场",
+        "BGP三网优化年付学生党机场",
+        "BGP三网优化不限时学生党机场",
+        "BGP三网优化一次性学生党机场",
+        "BGP三网优化月付ChatGPT机场",
+        "BGP三网优化年付ChatGPT机场"
+      ]
+    },
+    {
+      "clusterId": "CL-ROUTE-1倍倍率",
+      "canonicalUrl": "/find/best/",
+      "intent": "route_scenario",
+      "keywordCount": 56,
+      "sampleKeywords": [
+        "1倍倍率月付学生党机场",
+        "1倍倍率年付学生党机场",
+        "1倍倍率不限时学生党机场",
+        "1倍倍率一次性学生党机场",
+        "1倍倍率月付ChatGPT机场",
+        "1倍倍率年付ChatGPT机场"
+      ]
+    },
+    {
+      "clusterId": "CL-ROUTE-原生IP",
+      "canonicalUrl": "/find/best/",
+      "intent": "route_scenario",
+      "keywordCount": 56,
+      "sampleKeywords": [
+        "原生IP月付学生党机场",
+        "原生IP年付学生党机场",
+        "原生IP不限时学生党机场",
+        "原生IP一次性学生党机场",
+        "原生IP月付ChatGPT机场",
+        "原生IP年付ChatGPT机场"
+      ]
+    }
+  ]
+}

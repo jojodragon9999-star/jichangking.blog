@@ -1,0 +1,4 @@
+gapId,scope,description,status
+GAP-01,live_speedtest,三网晚高峰28天实测尚未执行,NOT_RUN
+GAP-02,dalaoyun_plans,大佬云完整价目表待官方补充,PENDING
+GAP-03,sogoyun_coupon,Sogo云优惠码OCR冲突待人工核实,CONFLICT

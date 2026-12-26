@@ -1,0 +1,102 @@
+{
+  "site": "jichangking.blog",
+  "updatedAt": "2026-12-25",
+  "pillars": [
+    {
+      "pageId": "PG-006",
+      "route": "/brands/dalaoyun/",
+      "canonicalUrl": "https://jichangking.blog/brands/dalaoyun/",
+      "topicLevel": "L2",
+      "contentGrade": "S+",
+      "title": "大佬云评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King",
+      "h1": "大佬云深度评测：套餐价格、线路资料、优惠码与选购分析",
+      "validHanChars": 3156,
+      "indexable": true,
+      "status": "VERIFIED_STATIC_HTML"
+    },
+    {
+      "pageId": "PG-008",
+      "route": "/brands/feimao/",
+      "canonicalUrl": "https://jichangking.blog/brands/feimao/",
+      "topicLevel": "L2",
+      "contentGrade": "S+",
+      "title": "飞猫云评测与套餐价格（2027）｜待核实、优惠码与优缺点核验｜机场King",
+      "h1": "飞猫云深度评测：套餐价格、线路资料、优惠码与选购分析",
+      "validHanChars": 3247,
+      "indexable": true,
+      "status": "VERIFIED_STATIC_HTML"
+    },
+    {
+      "pageId": "PG-022",
+      "route": "/brands/muwang/",
+      "canonicalUrl": "https://jichangking.blog/brands/muwang/",
+      "topicLevel": "L2",
+      "contentGrade": "S+",
+      "title": "暮光加速评测与套餐价格（2027）｜BGP优化线路、优惠码与优缺点核验｜机场King",
+      "h1": "暮光加速深度评测：套餐价格、线路资料、优惠码与选购分析",
+      "validHanChars": 3523,
+      "indexable": true,
+      "status": "VERIFIED_STATIC_HTML"
+    },
+    {
+      "pageId": "PG-030",
+      "route": "/brands/trusted-cloud/",
+      "canonicalUrl": "https://jichangking.blog/brands/trusted-cloud/",
+      "topicLevel": "L2",
+      "contentGrade": "S++",
+      "title": "可信云评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King",
+      "h1": "可信云深度评测：套餐价格、线路资料、优惠码与选购分析",
+      "validHanChars": 9998,
+      "indexable": true,
+      "status": "VERIFIED_STATIC_HTML"
+    },
+    {
+      "pageId": "PG-032",
+      "route": "/brands/weifeng/",
+      "canonicalUrl": "https://jichangking.blog/brands/weifeng/",
+      "topicLevel": "L2",
+      "contentGrade": "S+",
+      "title": "微风网络评测与套餐价格（2027）｜IEPL专线、优惠码与优缺点核验｜机场King",
+      "h1": "微风网络深度评测：套餐价格、线路资料、优惠码与选购分析",
+      "validHanChars": 3141,
+      "indexable": true,
+      "status": "VERIFIED_STATIC_HTML"
+    },
+    {
+      "pageId": "PG-061",
+      "route": "/find/best/",
+      "canonicalUrl": "https://jichangking.blog/find/best/",
+      "topicLevel": "L2",
+      "contentGrade": "S++",
+      "title": "2027 机场推荐完整指南：34家品牌、246档套餐与理性选型全攻略｜机场King",
+      "h1": "2027 机场推荐完整指南：如何基于真实数据选出真正适合自己的稳定机场？",
+      "validHanChars": 13623,
+      "indexable": true,
+      "status": "VERIFIED_STATIC_HTML"
+    },
+    {
+      "pageId": "PG-069",
+      "route": "/guides/beginner/",
+      "canonicalUrl": "https://jichangking.blog/guides/beginner/",
+      "topicLevel": "L2",
+      "contentGrade": "S+",
+      "title": "2027 新手机场购买、客户端安装与避坑完整指南｜机场King",
+      "h1": "新手机场购买指南（2027）：从零懂术语、挑套餐、用优惠码到成功连网全流程",
+      "validHanChars": 3650,
+      "indexable": true,
+      "status": "VERIFIED_STATIC_HTML"
+    },
+    {
+      "pageId": "PG-077",
+      "route": "/network/iepl/",
+      "canonicalUrl": "https://jichangking.blog/network/iepl/",
+      "topicLevel": "L2",
+      "contentGrade": "S+",
+      "title": "IEPL 与 IPLC 专线机场深度解析：底层架构、区别与选购核查指南｜机场King",
+      "h1": "IEPL 与 IPLC 专线机场完全指南：原理差异、成本逻辑与防忽悠核查清单",
+      "validHanChars": 4268,
+      "indexable": true,
+      "status": "VERIFIED_STATIC_HTML"
+    }
+  ]
+}

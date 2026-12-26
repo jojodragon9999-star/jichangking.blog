@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { brands } from '../../lib/data';
+
+const allArticles = await getCollection('articles');
+const bySection = (sec: string) => allArticles.filter((a) => a.data.section === sec);
+---
+<BaseLayout
+  title="HTML 网站地图｜机场King 全站目录索引"
+  description="机场King（jichangking.blog）完整 HTML 网站地图，收录首页、核心栏目、全部 34 家品牌详情、排行榜、套餐研究、客户端与网络技术百科。"
+  canonicalPath="/sitemap-html/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <h1 style="margin:0 0 10px;font-size:clamp(1.7rem,3.4vw,2.4rem);color:#ffffff;">机场King 全站 HTML 网站地图</h1>
+      <p style="margin:0;color:#cbd5e1;">便于用户与搜索引擎一次浏览全站所有规范可索引入口。</p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container ak-grid-2">
+      <div class="ak-card">
+        <h2 style="margin:0 0 12px;font-size:1.15rem;">一级核心栏目</h2>
+        <ul style="padding-left:18px;">
+          <li><a href="/">首页 — 机场King</a></li>
+          <li><a href="/find/">机场推荐总览</a></li>
+          <li><a href="/ranking/">双轨机场排行榜</a></li>
+          <li><a href="/brands/">34 家机场品牌库</a></li>
+          <li><a href="/compare/">交互式套餐比较器</a></li>
+          <li><a href="/compare/trusted-cloud-vs-weifeng/">可信云 vs 微风网络深度对比</a></li>
+          <li><a href="/compare/trusted-cloud-vs-muwang/">可信云 vs 暮光加速深度对比</a></li>
+          <li><a href="/compare/trusted-cloud-vs-feimao/">可信云 vs 飞猫云深度对比</a></li>
+          <li><a href="/compare/trusted-cloud-vs-dalaoyun/">可信云 vs 大佬云深度对比</a></li>
+          <li><a href="/plans/">套餐价格与流量研究</a></li>
+          <li><a href="/coupons/">机场优惠码专区</a></li>
+          <li><a href="/coupons/trusted-cloud/">可信云优惠码专题</a></li>
+          <li><a href="/coupons/brands/">34 品牌折扣状态表</a></li>
+          <li><a href="/guides/">机场使用指南</a></li>
+          <li><a href="/clients/">28 款客户端大全</a></li>
+          <li><a href="/network/">网络技术知识百科</a></li>
+          <li><a href="/tools/">6 款消费决策工具箱</a></li>
+          <li><a href="/research/">原创数据研究体系</a></li>
+          <li><a href="/ai/">AI 工具与网络指南</a></li>
+          <li><a href="/ai/short-drama/">AI 短剧与漫剧制作图谱</a></li>
+          <li><a href="/resources/">免费网络与开源资源库</a></li>
+          <li><a href="/software/">实用软件工具任务库</a></li>
+          <li><a href="/about/">关于机场King</a></li>
+          <li><a href="/privacy/">隐私与商业披露政策</a></li>
+          <li><a href="/changelog/">更新日志</a></li>
+        </ul>
+      </div>
+
+      <div class="ak-card">
+        <h2 style="margin:0 0 12px;font-size:1.15rem;">全部 34 家机场品牌深度评测</h2>
+        <ul style="padding-left:18px;columns:2;">
+          {brands.map((b) => (
+            <li><a href={`/brands/${b.slug}/`}>{b.brandName}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="ak-card">
+        <h2 style="margin:0 0 12px;font-size:1.15rem;">排行榜与推荐专题</h2>
+        <ul style="padding-left:18px;">
+          <li><a href="/ranking/overall/">双轨综合排行榜</a></li>
+          <li><a href="/ranking/value/">性价比排行榜</a></li>
+          <li><a href="/ranking/cheap/">便宜入门排行榜</a></li>
+          <li><a href="/ranking/premium/">IEPL/IPLC 专线榜</a></li>
+          <li><a href="/ranking/traffic/">大流量排行榜</a></li>
+          <li><a href="/ranking/annual/">年付与不限时榜</a></li>
+          {bySection('find').map((a) => (
+            <li><a href={`/find/${a.data.slug}/`}>{a.data.title}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="ak-card">
+        <h2 style="margin:0 0 12px;font-size:1.15rem;">套餐、指南、客户端与网络百科</h2>
+        <ul style="padding-left:18px;">
+          {[...bySection('plans'), ...bySection('guides'), ...bySection('clients'), ...bySection('network')].map((a) => (
+            <li><a href={`/${a.data.section}/${a.data.slug}/`}>{a.data.title}</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

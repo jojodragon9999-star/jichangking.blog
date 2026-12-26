@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { knowledgeExtensions } from '../../lib/data';
+
+const tools = knowledgeExtensions.aiTools;
+const categories = Array.from(new Set(tools.map((t) => t.category)));
+---
+<BaseLayout
+  title="AI 工具大全与网络访问条件研究（45款工具索引）"
+  description="基于《通用AI工具大全 V1.0》整理 8 大分类 45 款 AI 工具官方入口、产品定位与使用条件，区分机场网络连接与 AI 平台官方地区资格。"
+  canonicalPath="/ai/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">AI 工具研究</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">EXTENDED KNOWLEDGE HUB · {tools.length} 款 AI 工具</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.5rem);color:#ffffff;">AI 工具大全与网络连接条件指南</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        作为机场King AI 场景选型的延伸资料库，本页完整索引 8 大分类共 {tools.length} 款 AI 工具官方入口。特别提示：机场节点地区可用不等于自动满足 AI 平台账户与地区服务条款，本站不提供任何绕过平台验证的操作。
+      </p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
+        <a href="/find/ai/" class="ak-btn ak-btn-primary ak-btn-sm">查看 AI 工具机场推荐专题</a>
+        <a href="/ai/short-drama/" class="ak-btn ak-btn-glass ak-btn-sm">AI 短剧与漫剧制作图谱（40款）→</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      {categories.map((cat) => (
+        <div class="ak-card" style="margin-bottom:24px;">
+          <h2 style="margin:0 0 14px;font-size:1.22rem;color:#09132b;">{cat}</h2>
+          <div class="ak-table-wrap">
+            <table class="ak-table">
+              <thead>
+                <tr><th>工具名称</th><th>提供方</th><th>定位与使用说明</th><th>核验状态</th><th>官方入口</th></tr>
+              </thead>
+              <tbody>
+                {tools
+                  .filter((t) => t.category === cat)
+                  .map((t) => (
+                    <tr>
+                      <td><strong style="color:#09132b;">{t.name}</strong></td>
+                      <td>{t.provider}</td>
+                      <td style="font-size:0.84rem;">{t.summary}</td>
+                      <td style="font-size:0.8rem;">{t.status}</td>
+                      <td>
+                        {t.officialUrl ? (
+                          <a href={t.officialUrl} target="_blank" rel="nofollow noopener noreferrer" class="ak-btn ak-btn-secondary ak-btn-sm">
+                            官方页 ↗
+                          </a>
+                        ) : (
+                          '待核实'
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

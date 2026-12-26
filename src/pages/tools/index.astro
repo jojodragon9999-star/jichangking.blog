@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DecisionToolsSuite from '../../components/DecisionToolsSuite';
+import { SITE_CONFIG, brands, plans, coupons } from '../../lib/data';
+---
+<BaseLayout
+  title="机场消费决策工具箱（6款原创本地计算工具）"
+  description="机场King 6 款真实数据驱动的交互式消费工具：多品牌套餐比较器、预算选择器、流量倍率计算器、每 GB 性价比计算器、优惠码助手与新手机场选择器。"
+  canonicalPath="/tools/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">决策工具箱</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">6 CONSUMER DECISION TOOLS · 100% 本地实时计算</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.55rem);color:#ffffff;">机场消费决策工具箱</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        全部工具直连 34 家品牌与 246 档套餐统一数据库，公开计算公式、严格防重复乘倍率、严格区分周期套餐与一次性包，且不收集任何私人订阅或账户信息。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <DecisionToolsSuite client:load initialTab="budget" />
+      <div class="ak-disclosure" style="margin-top:24px;">{SITE_CONFIG.affiliateDisclosure}</div>
+    </div>
+  </section>
+</BaseLayout>

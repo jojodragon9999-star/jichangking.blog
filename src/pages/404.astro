@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="页面未找到 (404)"
+  description="您访问的页面不存在或已迁移，请返回机场King 首页或浏览品牌数据库与排行榜。"
+  canonicalPath="/404.html"
+  noindex={true}
+  pagefindIgnore={true}
+>
+  <section class="ak-section">
+    <div class="ak-container" style="text-align:center;max-width:640px;padding:48px 0;">
+      <div class="ak-num" style="font-size:4.5rem;font-weight:900;background:var(--ak-grad-primary);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1;">404</div>
+      <h1 style="margin:12px 0 10px;font-size:1.65rem;color:#09132b;">未找到您请求的页面</h1>
+      <p style="color:#475569;margin:0 0 24px;">该链接可能已失效或拼写有误。您可以直接返回首页、检索全部 34 家机场品牌，或打开交互式套餐比较器。</p>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
+        <a href="/" class="ak-btn ak-btn-primary">返回机场King 首页</a>
+        <a href="/brands/" class="ak-btn ak-btn-secondary">浏览 34 家品牌库</a>
+        <a href="/ranking/" class="ak-btn ak-btn-secondary">查看机场排行榜</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

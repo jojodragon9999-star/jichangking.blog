@@ -1,0 +1,23 @@
+{
+  "domain": "jichangking.blog",
+  "siteUrl": "https://jichangking.blog",
+  "brandName": "机场King",
+  "englishBrandName": "Airport King",
+  "tagline": "找到真正适合自己的机场，从机场King开始。",
+  "framework": "Astro 5 + React 19 + TypeScript + Content Collections + Pagefind",
+  "deploymentTarget": "Apache Static Hosting",
+  "updatedAt": "2026-12-25",
+  "commercialLeadBrand": "trusted-cloud",
+  "commercialFeaturedBrands": ["trusted-cloud", "muwang", "weifeng", "feimao", "dalaoyun"],
+  "databases": {
+    "brands": "src/data/brands/index.json",
+    "plans": "src/data/plans/index.json",
+    "coupons": "src/data/coupons/index.json",
+    "regions": "src/data/regions/index.json",
+    "clients": "src/data/clients/index.json",
+    "sources": "src/data/sources/index.json",
+    "evidence": "src/data/evidence.json",
+    "entities": "src/data/entities.json",
+    "rankings": "src/data/rankings.json"
+  }
+}

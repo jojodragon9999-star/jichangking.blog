@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { clients } from '../../lib/data';
+
+const articles = await getCollection('articles', (e) => e.data.section === 'clients');
+---
+<BaseLayout
+  title="代理客户端大全与教程（28款官方入口 · 6大平台）"
+  description="基于《通用机场代理客户端大全 V2.0》收录 Windows、macOS、Android、iOS、Linux 与 OpenWrt 共 28 款代理客户端官方项目入口与使用教程。"
+  canonicalPath="/clients/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">客户端教程</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">CLIENT KNOWLEDGE BASE · {clients.length} 款软件官方入口</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.55rem);color:#ffffff;">机场代理客户端大全与配置教程</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        严格区分第三方通用客户端、机场专属客户端、网络内核（Mihomo/Xray/sing-box）与机场节点服务。所有链接仅指向已查阅的官方项目页或官方应用商店，不提供来历不明的安装包或共享账号。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <h2 style="margin:0 0 16px;font-size:1.35rem;color:#09132b;">平台与热门客户端深度教程</h2>
+      <div class="ak-grid-3" style="margin-bottom:38px;">
+        {articles.map((item) => (
+          <a href={`/clients/${item.data.slug}/`} class="ak-card ak-card-3d" style="padding:20px;display:block;">
+            <span class="ak-pill ak-pill-glacier" style="margin-bottom:8px;">{item.data.primaryKeyword}</span>
+            <h3 style="margin:0 0 6px;font-size:1.06rem;color:#09132b;">{item.data.h1 || item.data.title}</h3>
+            <p style="margin:0;font-size:0.84rem;color:#475569;">{item.data.description}</p>
+          </a>
+        ))}
+      </div>
+
+      <div class="ak-card">
+        <h2 style="margin:0 0 10px;font-size:1.3rem;color:#09132b;">全库 28 款代理客户端官方入口总表（核验日期：2026-12-09）</h2>
+        <p style="margin:0 0 16px;font-size:0.86rem;color:#475569;">
+          提示：支持某种协议不自动代表兼容某机场订阅，请同时核查目标机场是否提供第三方通用订阅链接。历史归档项目（如 NekoBox for Android）已标注状态。
+        </p>
+        <div class="ak-table-wrap">
+          <table class="ak-table">
+            <thead>
+              <tr>
+                <th>客户端名称</th>
+                <th>支持平台</th>
+                <th>技术研究方向</th>
+                <th>资料事实与状态</th>
+                <th>官方入口</th>
+              </tr>
+            </thead>
+            <tbody>
+              {clients.map((c) => (
+                <tr>
+                  <td>
+                    <strong style="color:#09132b;">{c.name}</strong>
+                    {c.aliases.length > 1 && <div style="font-size:0.74rem;color:#64748b;">别名：{c.aliases.join(' / ')}</div>}
+                  </td>
+                  <td>{c.platforms.join('、') || c.platformRaw}</td>
+                  <td style="font-size:0.84rem;">{c.focus || '—'}</td>
+                  <td style="font-size:0.82rem;">{c.facts || '入口已核对，具体版本下载前复核'}</td>
+                  <td>
+                    {c.officialUrl ? (
+                      <a href={c.officialUrl} target="_blank" rel="nofollow noopener noreferrer" class="ak-btn ak-btn-secondary ak-btn-sm">
+                        官方页 ↗
+                      </a>
+                    ) : (
+                      '待核实'
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

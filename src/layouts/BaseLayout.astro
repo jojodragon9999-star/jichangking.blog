@@ -1,0 +1,153 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SearchModal from '../components/SearchModal';
+import { SITE_CONFIG } from '../lib/data';
+
+export interface Props {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+  pagefindIgnore?: boolean;
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  noindex = false,
+  ogType = 'website',
+  jsonLd,
+  pagefindIgnore = false,
+} = Astro.props;
+
+const isPreviewMode = process.env.SITE_MODE === 'preview';
+const shouldNoIndex = noindex || isPreviewMode;
+const normalizedPath = canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`;
+const canonicalUrl = `${SITE_CONFIG.siteUrl}${normalizedPath}`;
+const fullTitle = title.includes(SITE_CONFIG.brandName) ? title : `${title}｜${SITE_CONFIG.brandName}`;
+
+const orgId = `${SITE_CONFIG.siteUrl}/#organization`;
+const websiteId = `${SITE_CONFIG.siteUrl}/#website`;
+const ogImageUrl = `${SITE_CONFIG.siteUrl}/og-cover.png`;
+
+const baseSchemas: Array<Record<string, unknown>> = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': orgId,
+    name: `${SITE_CONFIG.brandName} (${SITE_CONFIG.englishBrandName})`,
+    url: SITE_CONFIG.siteUrl,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${SITE_CONFIG.siteUrl}/logo-512.png`,
+      width: 512,
+      height: 512,
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': websiteId,
+    name: SITE_CONFIG.brandName,
+    alternateName: SITE_CONFIG.englishBrandName,
+    url: SITE_CONFIG.siteUrl,
+    publisher: { '@id': orgId },
+  },
+];
+
+const extraSchemas = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+const hasBreadcrumb = extraSchemas.some((s) => s['@type'] === 'BreadcrumbList');
+
+const sectionNames: Record<string, string> = {
+  find: '机场推荐',
+  ranking: '机场排行榜',
+  brands: '机场品牌库',
+  compare: '套餐比较',
+  plans: '套餐研究',
+  coupons: '优惠活动',
+  guides: '机场指南',
+  clients: '客户端教程',
+  network: '网络知识',
+  tools: '决策工具箱',
+  research: '原创研究',
+  ai: 'AI 工具大全',
+  resources: '免费资源',
+  software: '软件与教程',
+  about: '关于本站',
+  privacy: '隐私声明',
+  changelog: '更新日志',
+  'sitemap-html': 'HTML 网站地图',
+};
+
+const autoBreadcrumb: Array<Record<string, unknown>> = [];
+if (!hasBreadcrumb && normalizedPath !== '/' && !normalizedPath.includes('404')) {
+  const segments = normalizedPath.replace(/^\/|\/$/g, '').split('/').filter(Boolean);
+  const items: Array<Record<string, unknown>> = [
+    { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.siteUrl}/` },
+  ];
+  let acc = '';
+  segments.forEach((seg, idx) => {
+    acc += `/${seg}`;
+    const isLast = idx === segments.length - 1;
+    const label = isLast ? title.split('｜')[0] : (sectionNames[seg] || seg);
+    items.push({
+      '@type': 'ListItem',
+      position: idx + 2,
+      name: label,
+      item: `${SITE_CONFIG.siteUrl}${acc}/`,
+    });
+  });
+  autoBreadcrumb.push({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items,
+  });
+}
+
+const allSchemas = [...baseSchemas, ...autoBreadcrumb, ...extraSchemas];
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta name="robots" content={shouldNoIndex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:site_name" content={`${SITE_CONFIG.brandName} · ${SITE_CONFIG.englishBrandName}`} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    {allSchemas.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+  </head>
+  <body>
+    <a class="ak-skip-link" href="#main-content">跳至正文</a>
+    <Header currentPath={normalizedPath} />
+    <main id="main-content" data-pagefind-body={pagefindIgnore ? undefined : ''} data-pagefind-ignore={pagefindIgnore ? 'all' : undefined}>
+      <slot />
+    </main>
+    <Footer />
+    <SearchModal client:idle />
+  </body>
+</html>

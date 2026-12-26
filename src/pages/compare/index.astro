@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DecisionToolsSuite from '../../components/DecisionToolsSuite';
+import { SITE_CONFIG, brands, plans, coupons, getSiteStats } from '../../lib/data';
+
+const stats = getSiteStats();
+---
+<BaseLayout
+  title="机场套餐比较器｜34家品牌 246 档套餐横向对比与每 GB 成本核算"
+  description="机场King 原创交互式套餐比较器，支持同时对比 2–4 家机场的价格、流量、周期、线路、倍率、设备限制与优惠条件，并集成预算选择器与流量倍率计算器。"
+  canonicalPath="/compare/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">套餐比较</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">INTERACTIVE COMPARATOR · {stats.planCount} 档真实套餐</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.55rem);color:#ffffff;">机场套餐横向比较器与决策工具</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        全量读取 {stats.brandCount} 家品牌与 {stats.planCount} 档真实套餐数据库，所有计算完全在本地完成，不收集任何订阅链接或账户凭据，严格分离周期套餐与一次性流量包口径。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-card" style="margin-bottom:26px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;">
+          <div>
+            <span class="ak-pill ak-pill-glacier">1v1 重点商业品牌深度横评</span>
+            <h2 style="margin:6px 0 0;font-size:1.25rem;color:#09132b;">可信云 vs 四大重点品牌专场对比</h2>
+          </div>
+          <a href="/brands/trusted-cloud/" class="ak-btn ak-btn-secondary ak-btn-sm">可信云万字评测 →</a>
+        </div>
+        <div class="ak-grid-4">
+          <a href="/compare/trusted-cloud-vs-weifeng/" class="ak-card ak-card-3d" style="padding:16px;display:block;">
+            <strong style="display:block;color:#09132b;margin-bottom:4px;">可信云 vs 微风网络 →</strong>
+            <span style="font-size:0.82rem;color:#475569;">IEPL 通用订阅 1x vs 1200GB 低单价 9 折</span>
+          </a>
+          <a href="/compare/trusted-cloud-vs-muwang/" class="ak-card ak-card-3d" style="padding:16px;display:block;">
+            <strong style="display:block;color:#09132b;margin-bottom:4px;">可信云 vs 暮光加速 →</strong>
+            <span style="font-size:0.82rem;color:#475569;">全 IEPL 双轨开放 vs BGP 多端 8 折月付</span>
+          </a>
+          <a href="/compare/trusted-cloud-vs-feimao/" class="ak-card ak-card-3d" style="padding:16px;display:block;">
+            <strong style="display:block;color:#09132b;margin-bottom:4px;">可信云 vs 飞猫云 →</strong>
+            <span style="font-size:0.82rem;color:#475569;">专线参数透明 vs ¥84 年付专属 App</span>
+          </a>
+          <a href="/compare/trusted-cloud-vs-dalaoyun/" class="ak-card ak-card-3d" style="padding:16px;display:block;">
+            <strong style="display:block;color:#09132b;margin-bottom:4px;">可信云 vs 大佬云 →</strong>
+            <span style="font-size:0.82rem;color:#475569;">6 档完整价目 vs 约 ¥19.99 起步 8 折</span>
+          </a>
+        </div>
+      </div>
+
+      <DecisionToolsSuite client:load initialTab="compare" />
+      <div class="ak-disclosure" style="margin-top:24px;">
+        {SITE_CONFIG.affiliateDisclosure} 比较器默认对比组合可自由增删，不强制锁定任何商业品牌。
+      </div>
+    </div>
+  </section>
+</BaseLayout>

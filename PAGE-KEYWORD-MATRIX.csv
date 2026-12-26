@@ -1,0 +1,100 @@
+pageId,canonicalUrl,topicLevel,contentGrade,primaryKeyword,validHanChars,coverageStatus,indexable
+PG-002,https://jichangking.blog/about/,L1,B,关于机场King（Airport King）,528,COVERED_IN_HTML,true
+PG-003,https://jichangking.blog/ai/,L1,S,AI 工具大全与网络连接条件指南,3578,COVERED_IN_HTML,true
+PG-004,https://jichangking.blog/ai/short-drama/,L2,A,AI 短剧与 AI 漫剧制作工具图谱与成本治理,2407,COVERED_IN_HTML,true
+PG-005,https://jichangking.blog/brands/bianyuan/,L2,A,边缘节点深度评测：套餐价格、线路资料、优惠码与选购分析,2848,COVERED_IN_HTML,true
+PG-006,https://jichangking.blog/brands/dalaoyun/,L2,S+,大佬云深度评测：套餐价格、线路资料、优惠码与选购分析,3156,COVERED_IN_HTML,true
+PG-007,https://jichangking.blog/brands/ermaoyun/,L2,A,二猫云深度评测：套餐价格、线路资料、优惠码与选购分析,2488,COVERED_IN_HTML,true
+PG-008,https://jichangking.blog/brands/feimao/,L2,S+,飞猫云深度评测：套餐价格、线路资料、优惠码与选购分析,3247,COVERED_IN_HTML,true
+PG-009,https://jichangking.blog/brands/feiv/,L2,A,飞V深度评测：套餐价格、线路资料、优惠码与选购分析,2730,COVERED_IN_HTML,true
+PG-010,https://jichangking.blog/brands/firefly/,L2,A,Firefly深度评测：套餐价格、线路资料、优惠码与选购,2790,COVERED_IN_HTML,true
+PG-011,https://jichangking.blog/brands/guangnianti/,L2,A,光年梯深度评测：套餐价格、线路资料、优惠码与选购分析,2735,COVERED_IN_HTML,true
+PG-012,https://jichangking.blog/brands/huanqiuti/,L2,A,环球梯深度评测：套餐价格、线路资料、优惠码与选购分析,2777,COVERED_IN_HTML,true
+PG-013,https://jichangking.blog/brands/,L1,T,机场品牌数据库与完整合集,1468,COVERED_IN_HTML,true
+PG-014,https://jichangking.blog/brands/jilianyun/,L2,A,极连云深度评测：套餐价格、线路资料、优惠码与选购分析,2791,COVERED_IN_HTML,true
+PG-015,https://jichangking.blog/brands/kuaili/,L2,A,快狸深度评测：套餐价格、线路资料、优惠码与选购分析,2636,COVERED_IN_HTML,true
+PG-016,https://jichangking.blog/brands/kuajie/,L2,A,跨界云深度评测：套餐价格、线路资料、优惠码与选购分析,2514,COVERED_IN_HTML,true
+PG-017,https://jichangking.blog/brands/langwang/,L2,A,浪网深度评测：套餐价格、线路资料、优惠码与选购分析,2653,COVERED_IN_HTML,true
+PG-018,https://jichangking.blog/brands/lightspeed/,L2,A,光速云深度评测：套餐价格、线路资料、优惠码与选购分析,2701,COVERED_IN_HTML,true
+PG-019,https://jichangking.blog/brands/lingdongyun/,L2,A,灵动云深度评测：套餐价格、线路资料、优惠码与选购分析,2719,COVERED_IN_HTML,true
+PG-020,https://jichangking.blog/brands/lingmao/,L2,A,灵猫网络深度评测：套餐价格、线路资料、优惠码与选购分析,2799,COVERED_IN_HTML,true
+PG-021,https://jichangking.blog/brands/liulianyun/,L2,A,榴莲云深度评测：套餐价格、线路资料、优惠码与选购分析,2672,COVERED_IN_HTML,true
+PG-022,https://jichangking.blog/brands/muwang/,L2,S+,暮光加速深度评测：套餐价格、线路资料、优惠码与选购分析,3523,COVERED_IN_HTML,true
+PG-023,https://jichangking.blog/brands/quanqiuyun/,L2,A,全球云深度评测：套餐价格、线路资料、优惠码与选购分析,2990,COVERED_IN_HTML,true
+PG-024,https://jichangking.blog/brands/shandianshu/,L2,A,闪电鼠深度评测：套餐价格、线路资料、优惠码与选购分析,2691,COVERED_IN_HTML,true
+PG-025,https://jichangking.blog/brands/shanyue/,L2,A,闪跃深度评测：套餐价格、线路资料、优惠码与选购分析,2818,COVERED_IN_HTML,true
+PG-026,https://jichangking.blog/brands/shenxing/,L2,A,神行深度评测：套餐价格、线路资料、优惠码与选购分析,2687,COVERED_IN_HTML,true
+PG-027,https://jichangking.blog/brands/sogoyun/,L2,A,Sogo云深度评测：套餐价格、线路资料、优惠码与选购分析,2936,COVERED_IN_HTML,true
+PG-028,https://jichangking.blog/brands/sujie/,L2,A,速界深度评测：套餐价格、线路资料、优惠码与选购分析,2530,COVERED_IN_HTML,true
+PG-029,https://jichangking.blog/brands/tiziyun/,L2,A,梯子云深度评测：套餐价格、线路资料、优惠码与选购分析,2884,COVERED_IN_HTML,true
+PG-030,https://jichangking.blog/brands/trusted-cloud/,L2,S++,可信云深度评测：套餐价格、线路资料、优惠码与选购分析,9998,COVERED_IN_HTML,true
+PG-031,https://jichangking.blog/brands/u1s1/,L2,A,U1S1深度评测：套餐价格、线路资料、优惠码与选购分析,2783,COVERED_IN_HTML,true
+PG-032,https://jichangking.blog/brands/weifeng/,L2,S+,微风网络深度评测：套餐价格、线路资料、优惠码与选购分析,3141,COVERED_IN_HTML,true
+PG-033,https://jichangking.blog/brands/weitu/,L2,A,唯兔云深度评测：套餐价格、线路资料、优惠码与选购分析,2940,COVERED_IN_HTML,true
+PG-034,https://jichangking.blog/brands/wuyou/,L2,A,无忧链接深度评测：套餐价格、线路资料、优惠码与选购分析,3044,COVERED_IN_HTML,true
+PG-035,https://jichangking.blog/brands/xingdaomeng/,L2,A,星岛梦深度评测：套餐价格、线路资料、优惠码与选购分析,2847,COVERED_IN_HTML,true
+PG-036,https://jichangking.blog/brands/yifanyun/,L2,A,一翻云深度评测：套餐价格、线路资料、优惠码与选购分析,2487,COVERED_IN_HTML,true
+PG-037,https://jichangking.blog/brands/yinxingren/,L2,A,隐形人深度评测：套餐价格、线路资料、优惠码与选购分析,2906,COVERED_IN_HTML,true
+PG-038,https://jichangking.blog/brands/yunjiexian/,L2,A,云界线深度评测：套餐价格、线路资料、优惠码与选购分析,2899,COVERED_IN_HTML,true
+PG-039,https://jichangking.blog/brands/yuzhouyun/,L2,A,宇宙云深度评测：套餐价格、线路资料、优惠码与选购分析,2774,COVERED_IN_HTML,true
+PG-040,https://jichangking.blog/changelog/,L1,B,数据与内容更新日志,203,COVERED_IN_HTML,true
+PG-041,https://jichangking.blog/clients/android/,L2,B,Android 机场客户端指南（2027）：v2rayN,793,COVERED_IN_HTML,true
+PG-042,https://jichangking.blog/clients/clash-verge/,L2,B,Clash Verge Rev 完整配置指南：从官方安装,995,COVERED_IN_HTML,true
+PG-043,https://jichangking.blog/clients/,L1,A,机场代理客户端大全与配置教程,1875,COVERED_IN_HTML,true
+PG-044,https://jichangking.blog/clients/ios/,L2,B,iOS 苹果机场客户端指南（2027）：小火箭、Stas,900,COVERED_IN_HTML,true
+PG-045,https://jichangking.blog/clients/linux/,L2,B,Linux 代理客户端全攻略：桌面图形版、Web 面板 ,602,COVERED_IN_HTML,true
+PG-046,https://jichangking.blog/clients/macos/,L2,B,macOS 机场客户端推荐与教程（2027）：Clash,776,COVERED_IN_HTML,true
+PG-047,https://jichangking.blog/clients/openwrt/,L2,B,OpenWrt 软路由代理插件指南（2027）：四大插件,708,COVERED_IN_HTML,true
+PG-048,https://jichangking.blog/clients/shadowrocket/,L2,B,Shadowrocket（小火箭）完整配置指南：从官方下,947,COVERED_IN_HTML,true
+PG-049,https://jichangking.blog/clients/v2rayn/,L2,B,v2rayN 完整指南：多核心切换（Xray / sin,690,COVERED_IN_HTML,true
+PG-050,https://jichangking.blog/clients/v2rayng/,L2,B,v2rayNG 使用指南：Android 端官方 APK,545,COVERED_IN_HTML,true
+PG-051,https://jichangking.blog/clients/windows/,L2,B,Windows 机场客户端指南（2027）：Clash ,820,COVERED_IN_HTML,true
+PG-052,https://jichangking.blog/compare/,L1,T,机场套餐横向比较器与决策工具,775,COVERED_IN_HTML,true
+PG-053,https://jichangking.blog/compare/trusted-cloud-vs-dalaoyun/,L2,B,可信云 vs 大佬云怎么选？（2027 IEPL 1x ,1496,COVERED_IN_HTML,true
+PG-054,https://jichangking.blog/compare/trusted-cloud-vs-feimao/,L2,B,可信云 vs 飞猫云怎么选？（2027 套餐价格、8 折,1419,COVERED_IN_HTML,true
+PG-055,https://jichangking.blog/compare/trusted-cloud-vs-muwang/,L2,B,可信云 vs 暮光加速怎么选？（2027 路线、8 折优,1430,COVERED_IN_HTML,true
+PG-056,https://jichangking.blog/compare/trusted-cloud-vs-weifeng/,L2,A,可信云 vs 微风网络怎么选？（2027 套餐单价、IE,1846,COVERED_IN_HTML,true
+PG-057,https://jichangking.blog/coupons/brands/,L2,B,34 家机场品牌优惠码与折扣条件总表,996,COVERED_IN_HTML,true
+PG-058,https://jichangking.blog/coupons/,L1,T,2027 机场优惠码与折扣核验专区,1764,COVERED_IN_HTML,true
+PG-059,https://jichangking.blog/coupons/trusted-cloud/,L2,B,可信云优惠码 kexin888 完整核验、结账步骤与冲突,1613,COVERED_IN_HTML,true
+PG-060,https://jichangking.blog/find/ai/,L2,B,AI 工具办公机场推荐（2027）：ChatGPT / ,1530,COVERED_IN_HTML,true
+PG-061,https://jichangking.blog/find/best/,L2,S++,2027 机场推荐完整指南：如何基于真实数据选出真正适合,13623,COVERED_IN_HTML,true
+PG-062,https://jichangking.blog/find/cheap/,L2,B,便宜与高性价比机场推荐（2027）：如何避开一元坑、选对,1431,COVERED_IN_HTML,true
+PG-063,https://jichangking.blog/find/iepl/,L2,B,2027 IEPL 专线机场推荐：1x 倍率、套餐价格与,1176,COVERED_IN_HTML,true
+PG-064,https://jichangking.blog/find/,L1,B,2027 机场推荐与场景选型专题,727,COVERED_IN_HTML,true
+PG-065,https://jichangking.blog/find/iplc/,L2,B,2027 IPLC 专线机场推荐：全库 IPLC 品牌价,911,COVERED_IN_HTML,true
+PG-066,https://jichangking.blog/find/stable/,L2,B,稳定与靠谱机场怎么选？办公与重度用户的防断网高可用架构指,1473,COVERED_IN_HTML,true
+PG-067,https://jichangking.blog/find/streaming/,L2,B,流媒体解锁机场推荐（2027）：Netflix / Di,1349,COVERED_IN_HTML,true
+PG-068,https://jichangking.blog/find/student/,L2,B,学生党机场推荐（2027）：¥79–¥99 年付小包横向,1366,COVERED_IN_HTML,true
+PG-069,https://jichangking.blog/guides/beginner/,L2,S+,新手机场购买指南（2027）：从零懂术语、挑套餐、用优惠,3650,COVERED_IN_HTML,true
+PG-070,https://jichangking.blog/guides/coupons/,L2,B,机场优惠码怎么使用？结账填写位置、常见排除陷阱与核验清单,1101,COVERED_IN_HTML,true
+PG-071,https://jichangking.blog/guides/,L1,B,机场选购与使用指南中心,498,COVERED_IN_HTML,true
+PG-072,https://jichangking.blog/guides/multiplier/,L2,B,机场流量倍率完全解析：x0.5、x1、x2 与 x5 倍,1604,COVERED_IN_HTML,true
+PG-073,https://jichangking.blog/guides/selection/,L2,A,机场怎么选择？机场King 9 维客观资料评价方法论完全,1869,COVERED_IN_HTML,true
+PG-074,https://jichangking.blog/guides/traffic/,L2,B,机场流量怎么估算？网页、AI 工具、1080P/4K 视,760,COVERED_IN_HTML,true
+PG-075,https://jichangking.blog/,L0,S,找到真正适合自己的机场，从机场King开始。,3804,COVERED_IN_HTML,true
+PG-076,https://jichangking.blog/network/bgp/,L2,B,BGP 线路是什么？为什么三网 BGP 入口决定了电信、,796,COVERED_IN_HTML,true
+PG-077,https://jichangking.blog/network/iepl/,L2,S+,IEPL 与 IPLC 专线机场完全指南：原理差异、成本,4268,COVERED_IN_HTML,true
+PG-078,https://jichangking.blog/network/,L1,B,网络技术、专线架构与协议百科,662,COVERED_IN_HTML,true
+PG-079,https://jichangking.blog/network/iplc/,L2,B,IPLC 专线是什么？底层通信特征、与 IEPL 对比及,929,COVERED_IN_HTML,true
+PG-080,https://jichangking.blog/network/latency/,L2,B,机场网络延迟与晚高峰诊断指南：读懂 RTT、抖动、丢包率,915,COVERED_IN_HTML,true
+PG-081,https://jichangking.blog/network/protocols/,L2,B,主流机场代理协议完全对比：VLESS、Trojan、Sh,731,COVERED_IN_HTML,true
+PG-082,https://jichangking.blog/network/traffic-multiplier/,L2,B,机场流量倍率底层计量逻辑：服务端如何统计上下行并计算倍率,782,COVERED_IN_HTML,true
+PG-083,https://jichangking.blog/plans/annual/,L2,B,年付机场套餐值得买吗？首付总价、折合月均与预付风险完全算,1055,COVERED_IN_HTML,true
+PG-084,https://jichangking.blog/plans/,L1,B,机场套餐价格与流量全景研究,674,COVERED_IN_HTML,true
+PG-085,https://jichangking.blog/plans/lifetime/,L2,B,不限时机场流量包完全解析：永久流量划算吗？哪些品牌最适合,1080,COVERED_IN_HTML,true
+PG-086,https://jichangking.blog/plans/monthly/,L2,B,月付机场套餐完全指南：为什么所有新手都应该从月付开始？,1138,COVERED_IN_HTML,true
+PG-087,https://jichangking.blog/plans/traffic/,L2,B,大流量机场怎么选？600GB、1TB 与 2TB 高配套,964,COVERED_IN_HTML,true
+PG-088,https://jichangking.blog/privacy/,L1,B,隐私保护与商业推广披露政策,298,COVERED_IN_HTML,true
+PG-089,https://jichangking.blog/ranking/annual/,L2,B,年付小包与一次性不限时机场排行榜,1650,COVERED_IN_HTML,true
+PG-090,https://jichangking.blog/ranking/cheap/,L2,B,便宜与低价机场排行榜：月付 ¥25 以内真实档位实录,1496,COVERED_IN_HTML,true
+PG-091,https://jichangking.blog/ranking/,L1,T,2027 机场排行榜（双轨透明评级）,1513,COVERED_IN_HTML,true
+PG-092,https://jichangking.blog/ranking/overall/,L2,B,2027 机场综合排行榜与品牌合集（商业推荐与客观评价双,1628,COVERED_IN_HTML,true
+PG-093,https://jichangking.blog/ranking/premium/,L2,B,IEPL / IPLC 高端专线机场排行榜,1373,COVERED_IN_HTML,true
+PG-094,https://jichangking.blog/ranking/traffic/,L2,B,大流量机场排行榜：面向 4K 流媒体与团队办公的高配档位,1465,COVERED_IN_HTML,true
+PG-095,https://jichangking.blog/ranking/value/,L2,B,高性价比机场排行榜：34 家品牌月付每 GB 名义成本横,1548,COVERED_IN_HTML,true
+PG-096,https://jichangking.blog/research/,L1,B,机场King 原创数据研究体系（9 项专题）,1618,COVERED_IN_HTML,true
+PG-097,https://jichangking.blog/resources/,L1,S,免费网络检测、开源软件与建站资源分享大全,3420,COVERED_IN_HTML,true
+PG-098,https://jichangking.blog/sitemap-html/,L1,B,机场King 全站 HTML 网站地图,1041,COVERED_IN_HTML,true
+PG-099,https://jichangking.blog/software/,L1,A,实用软件工具与网络排错任务速查库,2632,COVERED_IN_HTML,true
+PG-100,https://jichangking.blog/tools/,L1,T,机场消费决策工具箱,582,COVERED_IN_HTML,true

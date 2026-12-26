@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { knowledgeExtensions } from '../../lib/data';
+
+const items = knowledgeExtensions.freeResources;
+const categories = Array.from(new Set(items.map((t) => t.category)));
+---
+<BaseLayout
+  title="免费网络检测、SEO、开源与学习资源大全（48项合法入口）"
+  description="基于《通用免费资源分享大全 V1.0》收录 Cloudflare Speed Test、RIPEstat、Pagefind、Astro 等 8 大分类 48 项合法免费资源与授权条件。"
+  canonicalPath="/resources/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">免费资源库</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">FREE & OPEN RESOURCES · {items.length} 项合法资源</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.5rem);color:#ffffff;">免费网络检测、开源软件与建站资源分享大全</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        严禁盗版、破解软件与共享付费账号。以下 48 项均指向合法官方免费服务、开源软件或开放学习平台，并附带真实使用条件与限制说明。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      {categories.map((cat) => (
+        <div class="ak-card" style="margin-bottom:24px;">
+          <h2 style="margin:0 0 14px;font-size:1.2rem;color:#09132b;">{cat}</h2>
+          <div class="ak-table-wrap">
+            <table class="ak-table">
+              <thead>
+                <tr><th>资源名称</th><th>提供方</th><th>免费类型</th><th>功能与使用限制</th><th>官方入口</th></tr>
+              </thead>
+              <tbody>
+                {items
+                  .filter((t) => t.category === cat)
+                  .map((t) => (
+                    <tr>
+                      <td><strong style="color:#09132b;">{t.name}</strong></td>
+                      <td>{t.provider}</td>
+                      <td><span class="ak-pill ak-pill-emerald">{t.freeType}</span></td>
+                      <td style="font-size:0.83rem;">
+                        <div>{t.summary}</div>
+                        <div style="color:#64748b;margin-top:3px;">限制：{t.limitations}</div>
+                      </td>
+                      <td>
+                        {t.officialUrl ? (
+                          <a href={t.officialUrl} target="_blank" rel="nofollow noopener noreferrer" class="ak-btn ak-btn-secondary ak-btn-sm">
+                            官方页 ↗
+                          </a>
+                        ) : (
+                          '待核实'
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

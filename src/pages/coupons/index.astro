@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CouponVault from '../../components/CouponVault';
+import { SITE_CONFIG, brands, coupons, conflicts } from '../../lib/data';
+---
+<BaseLayout
+  title="2027 机场优惠码大全｜全站 22 条优惠记录一键复制与冲突核验"
+  description="机场King 独立优惠码数据库：汇总可信云 kexin888、暮光加速 mm88、微风网络 weifengse、飞猫云 flycatess、大佬云 dly88 等 22 条真实优惠记录与排除条款。"
+  canonicalPath="/coupons/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">优惠活动</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">COUPON DATABASE · 共 {coupons.length} 条记录</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.55rem);color:#ffffff;">2027 机场优惠码与折扣核验专区</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        每一条优惠记录均绑定来源编号、适用与不适用套餐及核验日期。未在原始资料中写死折数的优惠码（如可信云 <code>kexin888</code>、光速云 <code>AMM</code>）绝不虚构固定折数；存在字符识别冲突的记录（如 Sogo云）默认禁用复制并公开原因。
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;">
+        <a href="/coupons/trusted-cloud/" class="ak-btn ak-btn-primary ak-btn-sm">可信云优惠码专题（kexin888）</a>
+        <a href="/coupons/brands/" class="ak-btn ak-btn-glass ak-btn-sm">34 品牌折扣状态对照表</a>
+        <a href="/guides/coupons/" class="ak-btn ak-btn-glass ak-btn-sm">优惠码使用与避坑指南</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-disclosure" style="margin-bottom:22px;">
+        <strong>核验提醒：</strong>优惠活动可能随商家节日档期调整，请复制后在目标品牌结账页确认最终实付金额。{SITE_CONFIG.affiliateDisclosure}
+      </div>
+
+      <CouponVault client:load />
+
+      <div class="ak-card" style="margin-top:34px;">
+        <h2 style="margin:0 0 14px;font-size:1.25rem;color:#09132b;">已登记的优惠码与价格冲突日志（透明留痕）</h2>
+        <div class="ak-table-wrap">
+          <table class="ak-table">
+            <thead>
+              <tr>
+                <th>冲突ID</th>
+                <th>品牌</th>
+                <th>冲突字段</th>
+                <th>版本 A</th>
+                <th>版本 B</th>
+                <th>本站处理策略</th>
+              </tr>
+            </thead>
+            <tbody>
+              {conflicts.map((cf) => (
+                <tr>
+                  <td><code>{cf.conflictId}</code></td>
+                  <td><a href={`/brands/${cf.brandId}/`} style="font-weight:700;color:#09132b;">{cf.brandName}</a></td>
+                  <td>{cf.field}</td>
+                  <td>{cf.versionA}</td>
+                  <td>{cf.versionB}</td>
+                  <td>{cf.resolution}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const articles = await getCollection('articles', (e) => e.data.section === 'guides');
+---
+<BaseLayout
+  title="机场使用指南与新手选购教程中心"
+  description="涵盖新手机场购买入门、9维选购方法论、优惠码避坑与验证、流量需求估算与节点倍率计费解析。"
+  canonicalPath="/guides/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">机场指南</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">BUYING & USAGE GUIDES</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.55rem);color:#ffffff;">机场选购与使用指南中心</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        用透明的方法论替代模糊推荐：从首次购前核查清单、流量估算模型到优惠码规则排查，帮助新手与进阶用户避开隐性坑。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-grid-2">
+        {articles.map((item) => (
+          <a href={`/guides/${item.data.slug}/`} class="ak-card ak-card-3d" style="display:block;">
+            <div style="display:flex;gap:8px;margin-bottom:10px;">
+              <span class="ak-pill ak-pill-indigo">评级 {item.data.contentGrade}</span>
+              <span class="ak-pill ak-pill-glacier">{item.data.primaryKeyword}</span>
+            </div>
+            <h2 style="margin:0 0 8px;font-size:1.18rem;color:#09132b;">{item.data.h1 || item.data.title}</h2>
+            <p style="margin:0;font-size:0.88rem;color:#475569;">{item.data.description}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

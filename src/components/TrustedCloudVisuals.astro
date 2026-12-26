@@ -1,0 +1,120 @@
+---
+import { getPlansByBrandId } from '../lib/data';
+
+const leadPlans = getPlansByBrandId('trusted-cloud');
+const recurringPlans = leadPlans.filter((p) => p.billingCycle !== 'one_time' && p.nominalCnyPerGb !== null);
+const oneTimePlan = leadPlans.find((p) => p.billingCycle === 'one_time');
+
+const nodeBreakdown = [
+  { region: '中国香港 (HK)', count: 20, color: '#38BDF8' },
+  { region: '日本 (JP)', count: 10, color: '#6366F1' },
+  { region: '新加坡 (SG)', count: 10, color: '#54C6A0' },
+  { region: '美国 (US)', count: 10, color: '#A78BFA' },
+  { region: '中国台湾 (TW)', count: 5, color: '#E7B96B' },
+  { region: '马来西亚 (MY)', count: 2, color: '#F472B6' },
+];
+const listedTotal = nodeBreakdown.reduce((s, r) => s + r.count, 0);
+
+const clientCompat = [
+  { platform: 'Windows', client: '可信云自研客户端 / Clash Verge Rev / v2rayN / FlClash', mode: '双轨支持（自研 + 通用订阅）', status: '资料支持' },
+  { platform: 'macOS', client: '可信云自研客户端 / Clash Verge Rev / Surge Mac', mode: '双轨支持（区分 M 芯片/Intel）', status: '资料支持' },
+  { platform: 'iOS / iPadOS', client: 'Shadowrocket（小火箭）/ Stash / 自研方案', mode: '通用订阅导入（外区商店核对）', status: '资料支持' },
+  { platform: 'Android', client: 'v2rayNG / Clash Meta for Android / FlClash', mode: '通用订阅导入 / 自研端', status: '资料支持' },
+  { platform: 'OpenWrt 软路由', client: 'OpenClash / PassWall2（通用订阅路径）', mode: '依托第三方 Clash/通用订阅能力', status: '需按固件核实' },
+];
+---
+<section class="ak-obs-frame" style="margin:26px 0;" aria-label="可信云结构化数据可视化面板">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px;">
+    <div>
+      <div style="font-size:0.74rem;font-weight:700;color:#7dd3fc;letter-spacing:0.06em;">TRUSTED CLOUD DATA OBSERVATORY · V2.0 图表规范</div>
+      <h3 style="margin:3px 0 0;font-size:1.12rem;color:#f8fafc;">可信云 6 档单 GB 成本对照与 6 地区节点分布（资料可视化）</h3>
+    </div>
+    <span style="padding:4px 10px;border-radius:999px;background:rgba(160,170,188,0.16);border:1px solid #334155;color:#cbd5e1;font-size:0.74rem;font-weight:700;">
+      来源：SRC-02 / SRC-03 (vendor_reported) · 实测：NOT_RUN
+    </span>
+  </div>
+
+  <div class="ak-grid-2" style="gap:16px;margin-bottom:16px;">
+    <!-- Panel A: Zero-baseline Unit Cost Comparison -->
+    <div class="ak-obs-panel">
+      <div style="font-size:0.86rem;font-weight:700;color:#f1f5f9;margin-bottom:4px;">A. 周期套餐名义每 GB 成本（零基线条形图 · ¥/GB）</div>
+      <div style="font-size:0.74rem;color:#b3c0d1;margin-bottom:12px;">越低越省钱；月付全线性恒定 ¥0.1667/GB，年费小包 ¥0.1333/GB（一次性包另列，不混入周期坐标）</div>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        {recurringPlans.map((p) => {
+          const val = p.nominalCnyPerGb ?? 0;
+          const pct = Math.min(100, Math.round((val / 0.2) * 100));
+          return (
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:4px;">
+                <span style="color:#e2e8f0;">{p.planName}（¥{p.price} / {p.trafficRaw}）</span>
+                <strong class="ak-num" style="color:#54c6a0;">¥{val.toFixed(4)}/GB</strong>
+              </div>
+              <div style="height:8px;border-radius:999px;background:#29374b;overflow:hidden;">
+                <div style={`width:${pct}%;height:100%;border-radius:999px;background:linear-gradient(90deg,#38bdf8,#54c6a0);`} />
+              </div>
+            </div>
+          );
+        })}
+        {oneTimePlan && (
+          <div style="margin-top:6px;padding:10px 12px;border-radius:10px;background:rgba(231,185,107,0.12);border:1px solid rgba(231,185,107,0.35);font-size:0.78rem;color:#f3d299;">
+            <strong>一次性包独立口径：</strong>{oneTimePlan.planName}（¥{oneTimePlan.price} / {oneTimePlan.trafficRaw}）= <strong class="ak-num">¥{oneTimePlan.nominalCnyPerGb?.toFixed(4)}/GB</strong>（约周期套餐 6 倍，仅作低频热备池，不参与优惠码活动）。
+          </div>
+        )}
+      </div>
+    </div>
+
+    <!-- Panel B: Listed 6-Region Node Distribution -->
+    <div class="ak-obs-panel">
+      <div style="font-size:0.86rem;font-weight:700;color:#f1f5f9;margin-bottom:4px;">B. 资料明确列示的 6 地区节点数量分布</div>
+      <div style="font-size:0.74rem;color:#b3c0d1;margin-bottom:12px;">明确列示合计 {listedTotal} 个节点（资料另含“60+ 节点”与欧美扩展描述；仅表资料覆盖，非实时在线监控）</div>
+      <div style="display:flex;flex-direction:column;gap:9px;">
+        {nodeBreakdown.map((r) => {
+          const pct = Math.round((r.count / 20) * 100);
+          return (
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:4px;">
+                <span style="color:#e2e8f0;">{r.region}</span>
+                <strong class="ak-num" style={`color:${r.color};`}>{r.count} 节点</strong>
+              </div>
+              <div style="height:8px;border-radius:999px;background:#29374b;overflow:hidden;">
+                <div style={`width:${pct}%;height:100%;border-radius:999px;background:${r.color};`} />
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel C: Dual-Client Compatibility Matrix -->
+  <div class="ak-obs-panel">
+    <div style="font-size:0.86rem;font-weight:700;color:#f1f5f9;margin-bottom:10px;">C. 可信云全平台客户端兼容矩阵（资料整理：自研 + 第三方通用订阅双轨）</div>
+    <div class="ak-table-wrap" style="background:#101827;border-color:#334155;">
+      <table class="ak-table" style="min-width:540px;color:#e2e8f0;">
+        <thead>
+          <tr>
+            <th style="background:#172235;color:#bae6fd;">操作系统</th>
+            <th style="background:#172235;color:#bae6fd;">可用客户端形态（资料依据）</th>
+            <th style="background:#172235;color:#bae6fd;">接入方式</th>
+            <th style="background:#172235;color:#bae6fd;">核验状态</th>
+          </tr>
+        </thead>
+        <tbody>
+          {clientCompat.map((row) => (
+            <tr>
+              <td style="color:#fff;font-weight:700;">{row.platform}</td>
+              <td style="color:#cbd5e1;">{row.client}</td>
+              <td style="color:#cbd5e1;">{row.mode}</td>
+              <td><span style="color:#54c6a0;font-weight:700;">{row.status}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:12px;font-size:0.76rem;color:#b3c0d1;">
+    <span>口径声明：基础版存在 ¥20/¥25 历史资料版本冲突，上图按最新清单 V2.2 的 ¥25/月 计算；所有节点与客户端兼容均为品牌资料整理，非独立实测。</span>
+    <span style="opacity:0.65;">整理/制图：机场King · jichangking.blog</span>
+  </div>
+</section>

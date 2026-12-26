@@ -1,0 +1,112 @@
+{
+  "site": "jichangking.blog",
+  "updatedAt": "2026-12-25",
+  "evidence": [
+    {
+      "evidenceId": "EV-01",
+      "title": "推广机场品牌清单 V2.2 结构化摘录（34 家品牌）",
+      "sourceType": "vendor_reported",
+      "sourceId": "SRC-02",
+      "observedAt": "2026-12-25",
+      "verifiedStatus": "extracted_with_conflicts_logged",
+      "scope": "涵盖 34 家机场品牌注册链接、套餐价格、流量、周期、线路与优惠码标注",
+      "limitations": "来源于品牌套餐页截图与文字资料整理，不含本站独立三网晚高峰实测"
+    },
+    {
+      "evidenceId": "EV-02",
+      "title": "可信云主推品牌专题资料与冲突核验记录",
+      "sourceType": "vendor_reported",
+      "sourceId": "SRC-03",
+      "observedAt": "2026-12-25",
+      "verifiedStatus": "conflict_flagged",
+      "scope": "记录可信云 2024 年运营资料、IEPL/VLESS/自研+第三方客户端说明，以及基础版 ¥20/¥25 与 kexin888/xinyun888 冲突",
+      "limitations": "折扣比例未明确标注，结账实付需以官网实时核验为准"
+    },
+    {
+      "evidenceId": "EV-03",
+      "title": "通用机场代理客户端 V2.0 官方入口核验（28 款）",
+      "sourceType": "official_docs_checked",
+      "sourceId": "SRC-04",
+      "observedAt": "2026-12-09",
+      "verifiedStatus": "url_checked_untested",
+      "scope": "Windows/macOS/Android/iOS/Linux/OpenWrt 6 大平台 28 款代理软件项目页或应用商店入口",
+      "limitations": "核对项目页与商店入口，未逐一执行安装包签名校验或功能实测"
+    },
+    {
+      "evidenceId": "EV-04",
+      "title": "跨品牌周期与一次性套餐单价复算数据集",
+      "sourceType": "calculated_from_db",
+      "sourceId": "SRC-02",
+      "observedAt": "2026-12-25",
+      "verifiedStatus": "formula_verified",
+      "scope": "对 34 家品牌全部有效套餐按月付/年付/一次性严格分离计算名义每 GB 成本",
+      "limitations": "名义成本按标称总流量计算，未考虑未用完清零损耗及非 1x 节点倍率"
+    },
+    {
+      "evidenceId": "EV-05",
+      "title": "三网晚高峰独立网络性能实测（占位追踪）",
+      "sourceType": "independent_test",
+      "sourceId": "INTERNAL-LAB",
+      "observedAt": null,
+      "verifiedStatus": "NOT_RUN",
+      "scope": "电信/联通/移动晚高峰延迟、抖动、丢包率与多节点吞吐量研究",
+      "limitations": "当前尚未部署授权三网监测节点，严禁展示模拟测速曲线或虚构分数"
+    }
+  ],
+  "conflicts": [
+    {
+      "conflictId": "CONF-01",
+      "brandId": "trusted-cloud",
+      "brandName": "可信云",
+      "field": "基础版价格",
+      "versionA": "¥20/月（《主推可信云品牌信息》价格表）",
+      "versionB": "¥25/月（《主推可信云品牌信息》介绍正文、《品牌清单 V2.2》及项目总指令）",
+      "resolution": "主表按最新清单 V2.2 展示 ¥25/月，同时显式标注 ¥20/¥25 版本冲突并提示结账页核对。"
+    },
+    {
+      "conflictId": "CONF-02",
+      "brandId": "trusted-cloud",
+      "brandName": "可信云",
+      "field": "优惠码版本与折扣比例",
+      "versionA": "kexin888（元旦优惠卷，清单 V2.2 及总指令）",
+      "versionB": "xinyun888（《主推可信云品牌信息》末尾新人优惠码）",
+      "resolution": "主展示 kexin888，conflictNote 保留 xinyun888，折扣率置 null 不虚构。"
+    },
+    {
+      "conflictId": "CONF-04",
+      "brandId": "wuyou",
+      "brandName": "无忧链接",
+      "field": "中高流量月付档价格",
+      "versionA": "随心链接疑似 ¥61、忘忧链接疑似 ¥77",
+      "versionB": "截图识别不清晰",
+      "resolution": "两档已标记 needsVerification: true，待官网价格页人工复核。"
+    },
+    {
+      "conflictId": "CONF-03",
+      "brandId": "sogoyun",
+      "brandName": "Sogo云",
+      "field": "优惠码字符串",
+      "versionA": "截图识别结果 A",
+      "versionB": "截图识别结果 B",
+      "resolution": "优惠码设为 null，状态标 CONFLICT，暂不提供一键复制。"
+    },
+    {
+      "conflictId": "CONF-05",
+      "brandId": "dalaoyun",
+      "brandName": "大佬云",
+      "field": "完整套餐价格表",
+      "versionA": "起步档约 ¥19.99/月（150GB/月）",
+      "versionB": "其余档位本轮截图未完整提供",
+      "resolution": "仅收录有依据的起步档，其余档位保持待核实，绝不虚构。"
+    },
+    {
+      "conflictId": "CONF-06",
+      "brandId": "shenxing",
+      "brandName": "神行 / 云界线",
+      "field": "跨品牌相同优惠码字符串",
+      "versionA": "神行：yjx888（8折）",
+      "versionB": "云界线：yjx888（8折）",
+      "resolution": "两家品牌分别独立建档并记录交叉提示，使用前以各自官网结账页为准。"
+    }
+  ]
+}

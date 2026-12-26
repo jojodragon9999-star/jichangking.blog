@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { knowledgeExtensions } from '../../../lib/data';
+
+const items = knowledgeExtensions.shortDramaTools;
+const categories = Array.from(new Set(items.map((t) => t.category)));
+---
+<BaseLayout
+  title="AI 短剧与 AI 漫剧制作工具大全（40款工具与九步工作流）"
+  description="基于《通用AI短剧与AI漫剧制作大全 V1.0》整理 6 大环节 40 款制作工具、九步任务链、成本核算公式与版权商用审核要点。"
+  canonicalPath="/ai/short-drama/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><a href="/ai/" style="color:#bae6fd;">AI 工具研究</a><span>/</span><span style="color:#e2e8f0;">AI 短剧与漫剧</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">AI SHORT DRAMA WORKFLOW · {items.length} 款工具档案</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.5rem);color:#ffffff;">AI 短剧与 AI 漫剧制作工具图谱与成本治理</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        按“故事策划 → 剧本 → 角色资产 → 分镜 → 视频生成 → 配音音乐 → 剪辑后期 → 版权审核 → 数据复盘”九步链路梳理 40 款工具，明确区分工作室、模型、API 与剪辑软件，严禁虚构出片率或商用授权结论。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-card ak-prose" style="margin-bottom:28px;">
+        <h2>成本核算公式与版权审核红线</h2>
+        <ul>
+          <li><strong>视频生成计费估算：</strong>预计计费生成秒数 = 集数 × 每集成片秒数 × 返工系数；按秒费用 = 预计计费生成秒数 × 单价；积分/会员/API 分别独立核对，不强行换算。</li>
+          <li><strong>产品与模型不混同：</strong>即梦 ≠ Seedance、Google Flow ≠ Veo、剪映 ≠ CapCut 权益，购买会员与商用授权须按具体地区与条款核验。</li>
+          <li><strong>版权与肖像红线：</strong>免费额度不自动等于免水印或可商用；未经授权不得克隆真人声音、搬运受保护小说或上传私人素材。</li>
+        </ul>
+      </div>
+
+      {categories.map((cat) => (
+        <div class="ak-card" style="margin-bottom:24px;">
+          <h2 style="margin:0 0 14px;font-size:1.2rem;color:#09132b;">{cat}</h2>
+          <div class="ak-table-wrap">
+            <table class="ak-table">
+              <thead>
+                <tr><th>工具/模型</th><th>产品类型</th><th>短剧环节定位</th><th>官方入口</th></tr>
+              </thead>
+              <tbody>
+                {items
+                  .filter((t) => t.category === cat)
+                  .map((t) => (
+                    <tr>
+                      <td><strong style="color:#09132b;">{t.name}</strong></td>
+                      <td>{t.productType}</td>
+                      <td style="font-size:0.84rem;">{t.summary}</td>
+                      <td>
+                        {t.officialUrl ? (
+                          <a href={t.officialUrl} target="_blank" rel="nofollow noopener noreferrer" class="ak-btn ak-btn-secondary ak-btn-sm">
+                            官方页 ↗
+                          </a>
+                        ) : (
+                          '待核实'
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BrandDirectory from '../../components/BrandDirectory';
+import { SITE_CONFIG, brands, getSiteStats } from '../../lib/data';
+
+const stats = getSiteStats();
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: '机场King 34 家机场品牌数据库',
+  numberOfItems: brands.length,
+  itemListElement: brands.map((b, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: b.brandName,
+    url: `${SITE_CONFIG.siteUrl}/brands/${b.slug}/`,
+  })),
+};
+---
+<BaseLayout
+  title="机场品牌大全（34家独立档案）｜线路、套餐、优惠码与评测数据库"
+  description={`完整收录 ${stats.brandCount} 家机场品牌档案与 ${stats.planCount} 档真实套餐资料，支持按 IEPL/IPLC 线路、预算、不限时流量包与客观评级实时筛选。`}
+  canonicalPath="/brands/"
+  jsonLd={jsonLd}
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">机场品牌库</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">BRAND DATABASE · 共 {stats.brandCount} 家品牌</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.55rem);color:#ffffff;">机场品牌数据库与完整合集</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:760px;">
+        基于《推广机场品牌清单 V2.2》与《主推可信云品牌信息》逐条核验提取，覆盖 {stats.brandCount} 家独立品牌、{stats.planCount} 档公开套餐与 {stats.couponCount} 条优惠记录。所有未核实字段均标注待核实，绝不虚构测速或评分。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div class="ak-disclosure" style="margin-bottom:22px;">
+        <strong>透明说明：</strong>{SITE_CONFIG.affiliateDisclosure} 静态 HTML 已完整渲染全部 34 家品牌入口，上方交互筛选用于快速定位符合条件的品牌。
+      </div>
+      <BrandDirectory client:load />
+    </div>
+  </section>
+</BaseLayout>

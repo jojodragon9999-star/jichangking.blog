@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-12-25",
+  "algorithmVersion": "v1.0.0-transparent",
+  "commissionWeight": 0,
+  "counts": {
+    "totalBrands": 21,
+    "mainListBrands": 18,
+    "specialVerificationBrands": 3,
+    "totalCoupons": 22,
+    "totalPlans": 6,
+    "totalEntities": 17,
+    "totalEvidence": 11
+  },
+  "planMetrics": [
+    {
+      "planId": "xinyun-annual-mini",
+      "brandId": "xinyun",
+      "name": "年费小礼包",
+      "billingType": "recurring",
+      "priceCny": 96,
+      "monthlyEquivalentCny": 8,
+      "nominalPerGbCny": 0.133,
+      "formula": "8 / 60 (recurring)",
+      "multiplier": 1,
+      "hasPriceConflict": false
+    },
+    {
+      "planId": "xinyun-basic",
+      "brandId": "xinyun",
+      "name": "基础版",
+      "billingType": "recurring",
+      "priceCny": 25,
+      "monthlyEquivalentCny": 25,
+      "nominalPerGbCny": 0.167,
+      "formula": "25 / 150 (recurring)",
+      "multiplier": 1,
+      "hasPriceConflict": false
+    },
+    {
+      "planId": "xinyun-standard",
+      "brandId": "xinyun",
+      "name": "标准版",
+      "billingType": "recurring",
+      "priceCny": 50,
+      "monthlyEquivalentCny": 50,
+      "nominalPerGbCny": 0.167,
+      "formula": "50 / 300 (recurring)",
+      "multiplier": 1,
+      "hasPriceConflict": false
+    },
+    {
+      "planId": "xinyun-pro",
+      "brandId": "xinyun",
+      "name": "专业版",
+      "billingType": "recurring",
+      "priceCny": 100,
+      "monthlyEquivalentCny": 100,
+      "nominalPerGbCny": 0.167,
+      "formula": "100 / 600 (recurring)",
+      "multiplier": 1,
+      "hasPriceConflict": false
+    },
+    {
+      "planId": "xinyun-flagship",
+      "brandId": "xinyun",
+      "name": "旗舰版",
+      "billingType": "recurring",
+      "priceCny": 200,
+      "monthlyEquivalentCny": 200,
+      "nominalPerGbCny": 0.167,
+      "formula": "200 / 1200 (recurring)",
+      "multiplier": 1,
+      "hasPriceConflict": false
+    },
+    {
+      "planId": "xinyun-onetime-lite",
+      "brandId": "xinyun",
+      "name": "轻量不限时",
+      "billingType": "one_time",
+      "priceCny": 50,
+      "monthlyEquivalentCny": null,
+      "nominalPerGbCny": 1,
+      "formula": "50 / 50 (one_time)",
+      "multiplier": 1,
+      "hasPriceConflict": false
+    }
+  ]
+}

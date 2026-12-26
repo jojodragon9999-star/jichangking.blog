@@ -1,0 +1,155 @@
+[
+  {
+    "entityId": "ent-brand-xinyun",
+    "type": "Brand",
+    "name": "可信云",
+    "aliases": ["可信云机场", "xinyun", "kexin888"],
+    "canonicalUrl": "/brands/xinyun/",
+    "description": "本站第一商业位收录品牌，主打全 IEPL 专线与全节点 x1 倍率，具备完整 6 档套餐资料与优惠码 kexin888。",
+    "relatedEntityIds": ["ent-line-iepl", "ent-concept-multiplier", "ent-client-clash", "ent-tool-plan-compare"]
+  },
+  {
+    "entityId": "ent-line-iepl",
+    "type": "LineType",
+    "name": "IEPL 国际以太网专线",
+    "aliases": ["IEPL", "IEPL专线", "IEPL机场"],
+    "canonicalUrl": "/knowledge/iepl-vs-iplc/",
+    "description": "基于以太网二层传输的点对点国际企业专线，不经过公网国际出口拥塞段，晚高峰抖动显著低于普通公网中转。",
+    "relatedEntityIds": ["ent-line-iplc", "ent-brand-xinyun", "ent-concept-latency"]
+  },
+  {
+    "entityId": "ent-line-iplc",
+    "type": "LineType",
+    "name": "IPLC 国际私用出租线路",
+    "aliases": ["IPLC", "IPLC专线", "IPLC机场"],
+    "canonicalUrl": "/knowledge/iepl-vs-iplc/",
+    "description": "点对点物理层/TDM国际专线，具备隔离度高、路径可控的特点，常与 IEPL 一并作为高端专线机场核心卖点。",
+    "relatedEntityIds": ["ent-line-iepl", "ent-concept-latency"]
+  },
+  {
+    "entityId": "ent-concept-multiplier",
+    "type": "Concept",
+    "name": "机场流量倍率",
+    "aliases": ["流量倍率", "节点倍率", "扣量倍率", "x1倍率"],
+    "canonicalUrl": "/knowledge/traffic-multiplier/",
+    "description": "计费流量 = 实际传输流量 × 节点倍率。x1 倍率按实扣费，x2 倍率传输 10GB 计费 20GB，已计费流量不重复乘倍率。",
+    "relatedEntityIds": ["ent-tool-traffic-calc", "ent-brand-xinyun"]
+  },
+  {
+    "entityId": "ent-concept-latency",
+    "type": "Concept",
+    "name": "网络延迟与抖动",
+    "aliases": ["网络延迟", "RTT", "TCP延迟", "晚高峰丢包"],
+    "canonicalUrl": "/knowledge/network-latency/",
+    "description": "衡量代理节点响应速度的关键指标，需区分 ICMP Ping、TCP 握手延迟、URL-Test 真延迟及晚高峰抖动。",
+    "relatedEntityIds": ["ent-line-iepl", "ent-line-iplc", "ent-concept-regions"]
+  },
+  {
+    "entityId": "ent-concept-regions",
+    "type": "Region",
+    "name": "主流代理节点地区",
+    "aliases": ["香港节点", "台湾节点", "日本节点", "新加坡节点", "美国节点", "马来西亚节点"],
+    "canonicalUrl": "/knowledge/node-regions/",
+    "description": "不同地理节点在物理延迟、AI 工具可用性与流媒体版权区上的差异对比。",
+    "relatedEntityIds": ["ent-concept-latency", "ent-brand-xinyun"]
+  },
+  {
+    "entityId": "ent-client-clash",
+    "type": "Client",
+    "name": "Clash 系列客户端（Clash Verge Rev / Mihomo）",
+    "aliases": ["Clash", "Clash Verge Rev", "Mihomo", "Clash Meta"],
+    "canonicalUrl": "/clients/clash/",
+    "description": "主流跨平台规则分流代理客户端生态，支持 YAML 订阅、TUN 全局模式与精细规则集。",
+    "relatedEntityIds": ["ent-os-windows", "ent-os-macos", "ent-client-shadowrocket"]
+  },
+  {
+    "entityId": "ent-client-shadowrocket",
+    "type": "Client",
+    "name": "Shadowrocket（小火箭）",
+    "aliases": ["Shadowrocket", "小火箭", "iOS代理客户端"],
+    "canonicalUrl": "/clients/shadowrocket/",
+    "description": "iOS / iPadOS 平台应用最广泛的轻量代理客户端，需通过非国区 Apple ID 在 App Store 购买安装。",
+    "relatedEntityIds": ["ent-os-ios", "ent-client-clash"]
+  },
+  {
+    "entityId": "ent-client-v2rayn",
+    "type": "Client",
+    "name": "v2rayN",
+    "aliases": ["v2rayN", "Windows代理工具"],
+    "canonicalUrl": "/clients/v2rayn/",
+    "description": "Windows 平台开源图形化客户端，支持 Xray-core、Sing-box 等多内核与灵活路由设置。",
+    "relatedEntityIds": ["ent-os-windows", "ent-client-v2rayng"]
+  },
+  {
+    "entityId": "ent-client-v2rayng",
+    "type": "Client",
+    "name": "v2rayNG",
+    "aliases": ["v2rayNG", "Android代理工具"],
+    "canonicalUrl": "/clients/v2rayng/",
+    "description": "Android 平台轻量开源客户端，支持多协议订阅更新、分应用代理与低内存占用运行。",
+    "relatedEntityIds": ["ent-os-android", "ent-client-v2rayn"]
+  },
+  {
+    "entityId": "ent-os-windows",
+    "type": "OS",
+    "name": "Windows",
+    "aliases": ["Windows 11", "Windows 10", "Win客户端"],
+    "canonicalUrl": "/clients/windows/",
+    "description": "桌面主力系统，推荐优先使用 Clash Verge Rev 或 v2rayN 管理机场订阅。",
+    "relatedEntityIds": ["ent-client-clash", "ent-client-v2rayn"]
+  },
+  {
+    "entityId": "ent-os-macos",
+    "type": "OS",
+    "name": "macOS",
+    "aliases": ["Mac", "Apple Silicon", "macOS客户端"],
+    "canonicalUrl": "/clients/macos/",
+    "description": "苹果桌面系统，推荐 Clash Verge Rev、Mihomo Party 或 Sing-box 生态客户端。",
+    "relatedEntityIds": ["ent-client-clash"]
+  },
+  {
+    "entityId": "ent-os-android",
+    "type": "OS",
+    "name": "Android",
+    "aliases": ["安卓", "Android客户端"],
+    "canonicalUrl": "/clients/android/",
+    "description": "安卓移动平台，主流方案为 Clash Meta for Android 与 v2rayNG。",
+    "relatedEntityIds": ["ent-client-v2rayng", "ent-client-clash"]
+  },
+  {
+    "entityId": "ent-os-ios",
+    "type": "OS",
+    "name": "iOS",
+    "aliases": ["iPhone", "iPadOS", "iOS客户端"],
+    "canonicalUrl": "/clients/ios/",
+    "description": "苹果移动平台，主要依赖非国区 App Store 获取 Shadowrocket、Stash 或 Quantumult X。",
+    "relatedEntityIds": ["ent-client-shadowrocket"]
+  },
+  {
+    "entityId": "ent-tool-coupon-lookup",
+    "type": "Tool",
+    "name": "机场优惠码查询器",
+    "aliases": ["优惠码查询器", "机场优惠码搜索"],
+    "canonicalUrl": "/tools/#coupon-lookup",
+    "description": "本地即时检索 21 家品牌优惠码、核验状态、适用与不适用套餐说明。",
+    "relatedEntityIds": ["ent-brand-xinyun"]
+  },
+  {
+    "entityId": "ent-tool-plan-compare",
+    "type": "Tool",
+    "name": "机场套餐比较器",
+    "aliases": ["套餐比较器", "机场价格对比工具"],
+    "canonicalUrl": "/tools/#plan-compare",
+    "description": "严格分离周期套餐与一次性流量包，自动计算每 GB 名义单价与月均成本。",
+    "relatedEntityIds": ["ent-brand-xinyun", "ent-concept-multiplier"]
+  },
+  {
+    "entityId": "ent-tool-traffic-calc",
+    "type": "Tool",
+    "name": "机场流量计算器",
+    "aliases": ["流量计算器", "倍率计算器"],
+    "canonicalUrl": "/tools/#traffic-calc",
+    "description": "基于实际传输流量与节点倍率精准计算计费流量与剩余配额，防止重复乘倍率。",
+    "relatedEntityIds": ["ent-concept-multiplier"]
+  }
+]

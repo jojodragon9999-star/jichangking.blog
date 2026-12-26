@@ -1,0 +1,188 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_CONFIG, brands, plans, coupons, clients, sources, getSiteStats } from '../../lib/data';
+
+const stats = getSiteStats();
+const monthly = plans.filter((p) => p.billingCycle === 'monthly' && p.price !== null && p.traffic !== null);
+const annual = plans.filter((p) => p.billingCycle === 'annual' && p.price !== null && p.traffic !== null);
+const oneTime = plans.filter((p) => p.billingCycle === 'one_time' && p.price !== null && p.traffic !== null);
+
+const median = (arr: number[]) => {
+  if (!arr.length) return null;
+  const s = [...arr].sort((a, b) => a - b);
+  const mid = Math.floor(s.length / 2);
+  return s.length % 2 ? s[mid] : Number(((s[mid - 1] + s[mid]) / 2).toFixed(4));
+};
+
+const monthlyMinPrices = brands.map((b) => b.minMonthlyPrice).filter((n): n is number => n !== null);
+const annualMinPrices = brands.map((b) => b.minAnnualPrice).filter((n): n is number => n !== null);
+const monthlyUnitCosts = monthly.map((p) => p.nominalCnyPerGb).filter((n): n is number => n !== null);
+const annualUnitCosts = annual.map((p) => p.nominalCnyPerGb).filter((n): n is number => n !== null);
+const oneTimeUnitCosts = oneTime.map((p) => p.nominalCnyPerGb).filter((n): n is number => n !== null);
+
+const proprietaryOnlyCount = brands.filter((b) => b.supportsThirdPartySub === false).length;
+const thirdPartyConfirmed = brands.filter((b) => b.supportsThirdPartySub === true).length;
+const ieplCount = brands.filter((b) => b.routeType.includes('IEPL')).length;
+const iplcCount = brands.filter((b) => b.routeType.includes('IPLC')).length;
+
+const studies = [
+  {
+    id: 'RES-01',
+    title: '研究一：34 家机场套餐价格结构研究',
+    purpose: '量化中文机场市场月付与年付入门门槛的真实分布。',
+    sample: `${stats.brandCount} 家品牌 / ${monthly.length} 档月付 / ${annual.length} 档年付`,
+    formula: '中位数与区间统计（严格分离实际首付和折算月均）',
+    result: `月付起步价中位数 ¥${median(monthlyMinPrices)}（区间 ¥${Math.min(...monthlyMinPrices)}–¥${Math.max(...monthlyMinPrices)}）；年付小包中位数 ¥${median(annualMinPrices)}/年（区间 ¥${Math.min(...annualMinPrices)}–¥${Math.max(...annualMinPrices)}）。`,
+    status: 'CALCULATED',
+    limitation: '来源于 2026-12-25 公开套餐资料，未计入临时促销折后价。',
+  },
+  {
+    id: 'RES-02',
+    title: '研究二：月付 vs 年付 vs 一次性流量每 GB 成本研究',
+    purpose: '验证三种付款模式下单位流量的真实成本差距。',
+    sample: `月付 ${monthlyUnitCosts.length} 档 · 年付 ${annualUnitCosts.length} 档 · 一次性 ${oneTimeUnitCosts.length} 档`,
+    formula: '月付=月价÷月流量；年付=年价÷(12×月流量)；一次性=总价÷总流量',
+    result: `名义每 GB 中位成本：年付 ¥${median(annualUnitCosts)}/GB ＜ 月付 ¥${median(monthlyUnitCosts)}/GB ＜ 一次性不限时 ¥${median(oneTimeUnitCosts)}/GB。一次性包单价普遍高出周期套餐 3–6 倍，仅适合作为低频备用池。`,
+    status: 'CALCULATED',
+    limitation: '假设周期内流量 100% 用完且按 1x 倍率计费；实际利用率不足时周期套餐真实单价会上升。',
+  },
+  {
+    id: 'RES-03',
+    title: '研究三：机场优惠码与排除条款研究',
+    purpose: '审计优惠码真实可用率、折扣梯度与常见排除陷阱。',
+    sample: `${coupons.length} 条优惠记录（覆盖 ${stats.brandCount} 家品牌）`,
+    formula: '按状态（明确折数 / 待核验 / 识别冲突）与排除项频次统计',
+    result: `22 条优惠记录中，明确标注 78 折–9 折的占比为主体，但至少 7 家品牌明确排除年付特惠小包或一次性不限时包；3 项记录存在新旧码或 OCR 冲突。`,
+    status: 'CALCULATED',
+    limitation: '原始资料多未标注活动截止日期，实时有效性须在结账页复核。',
+  },
+  {
+    id: 'RES-04',
+    title: '研究四：机场品牌信息完整度研究',
+    purpose: '衡量各品牌在协议、节点数、退款政策与客户端规则上的披露透明度。',
+    sample: `${stats.brandCount} 家品牌`,
+    formula: 'AK-RUBRIC-2.0（8 项可核验维度满分 90 分，实测项单独隔离）',
+    result: `仅少数品牌同时完整公开协议、节点数与退款政策；绝大多数品牌对退款条款未在商品页明确公示，仅神行、极连云、光速云明确注明“不支持退款”。`,
+    status: 'CALCULATED',
+    limitation: '资料完整度不等于网络速度或服务商信誉评分。',
+  },
+  {
+    id: 'RES-05',
+    title: '研究五：IEPL / IPLC / BGP 线路资料比较研究',
+    purpose: '统计当前主流品牌宣称的跨境传输架构分布。',
+    sample: `${stats.brandCount} 家品牌`,
+    formula: '按资料明确标注的线路分类计数，未明确项归入待核实',
+    result: `库内共 ${ieplCount} 家标注含 IEPL 专线、${iplcCount} 家标注含 IPLC 专线；其余为 BGP 多线调度、中转优化或未明确。`,
+    status: 'CALCULATED',
+    limitation: '均属品牌资料声明（vendor_reported），尚待独立路由追踪与晚高峰样本核实。',
+  },
+  {
+    id: 'RES-06',
+    title: '研究六：机场客户端兼容性与封闭生态研究',
+    purpose: '评估第三方通用订阅（Clash/Shadowrocket）与专属客户端的占比趋势。',
+    sample: `${stats.brandCount} 家品牌 + ${clients.length} 款第三方客户端`,
+    formula: '统计明确“不提供订阅链接”的品牌数与通用订阅确认数',
+    result: `在 34 家品牌中，已有 ${proprietaryOnlyCount} 家在资料中明确注明“专属客户端登录、不提供订阅链接”，仅 ${thirdPartyConfirmed} 家（可信云）明确记录同时提供自研与第三方订阅，其余待实测核验。`,
+    status: 'CALCULATED',
+    limitation: '专属客户端降低新手门槛，但限制软路由与自定义分流，选购前必须优先确认。',
+  },
+  {
+    id: 'RES-07',
+    title: '研究七：套餐历史价格变化追踪',
+    purpose: '记录同一套餐跨时间点的涨跌与版本变更快照。',
+    sample: '当前已捕获可信云基础版 ¥20/月 vs ¥25/月 双版本差异',
+    formula: '仅在具备 ≥2 个可比时间点快照时计算变动，不虚构历史折线图',
+    result: '目前除可信云存在 ¥20/¥25 历史资料版本冲突外，其余品牌仅含单一时间点（2026-12-25）基准快照，已建档留存供后续周期对比。',
+    status: 'BASELINE_ESTABLISHED',
+    limitation: '单时间点品牌严禁绘制模拟历史趋势线。',
+  },
+  {
+    id: 'RES-08',
+    title: '研究八：不同消费人群套餐匹配模型研究',
+    purpose: '针对学生、办公、AI 与 4K 流媒体人群建立理性预算边界。',
+    sample: `${stats.planCount} 档全库套餐`,
+    formula: '按场景月消耗区间匹配对应最低合理档位，避免高买低用',
+    result: '轻度学习/查阅（≤50GB/月）优先百元内年付小包或 ¥15–¥20 入口月付；AI 与多端办公（100–300GB/月）集中在 ¥20–¥50/月档；4K 流媒体需 300GB–1TB 档位。',
+    status: 'CALCULATED',
+    limitation: '实际消耗受节点倍率与后台视频自动预加载影响。',
+  },
+  {
+    id: 'RES-09',
+    title: '研究九：三网晚高峰真实网络性能研究（28/90/365 天观测框架）',
+    purpose: '在自有或授权电信/联通/移动宽带环境下持续监测晚高峰延迟、抖动、丢包与吞吐量。',
+    sample: '0 场次（尚未执行实测）',
+    formula: '统一时区、固定测试目标、区分 HTTP/ICMP RTT 与十进制 Mbps 换算（1 MB/s = 8 Mbps）',
+    result: 'NOT_RUN（阻塞：尚未部署获授权三网测试环境与真实测试账户）。本站已公开完整复算字段与方法论，绝不使用任何模拟数据冒充实测结果。',
+    status: 'NOT_RUN',
+    limitation: '未完成实测前，全站所有品牌不输出速度排名或晚高峰稳定性百分比。',
+  },
+];
+---
+<BaseLayout
+  title="机场King 原创数据研究体系｜9 项消费与网络研究报告"
+  description="机场King 长期原创研究门户：基于 34 家品牌与 246 档真实套餐数据库公开 9 项研究方法、公式、样本范围、真实统计结果及未实测项状态。"
+  canonicalPath="/research/"
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><span style="color:#e2e8f0;">原创研究</span>
+      </nav>
+      <span class="ak-pill ak-pill-dark" style="margin-bottom:12px;">ORIGINAL RESEARCH · 数据可复算 · 零虚构</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.7rem,3.4vw,2.55rem);color:#ffffff;">机场King 原创数据研究体系（9 项专题）</h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        每一项研究均公开研究目的、样本规模、统计口径、计算公式、核验日期（{SITE_CONFIG.updatedAt}）与局限性。未开展独立网络测速的研究明确标注为 <code>NOT_RUN</code>。
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container">
+      <div style="display:flex;flex-direction:column;gap:20px;">
+        {studies.map((st) => (
+          <article class="ak-card">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <span class="ak-pill ak-pill-indigo">{st.id}</span>
+                <h2 style="margin:0;font-size:1.18rem;color:#09132b;">{st.title}</h2>
+              </div>
+              <span class={st.status === 'NOT_RUN' ? 'ak-pill ak-pill-rose' : st.status === 'BASELINE_ESTABLISHED' ? 'ak-pill ak-pill-amber' : 'ak-pill ak-pill-emerald'}>
+                状态：{st.status}
+              </span>
+            </div>
+            <p style="margin:0 0 12px;color:#0f172a;font-weight:600;font-size:0.95rem;">{st.result}</p>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:14px;border-radius:14px;background:#f4f7fc;font-size:0.83rem;color:#475569;">
+              <div><strong>研究目的：</strong>{st.purpose}</div>
+              <div><strong>样本范围：</strong>{st.sample}</div>
+              <div><strong>计算公式：</strong>{st.formula}</div>
+              <div><strong>局限说明：</strong>{st.limitation}</div>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <div class="ak-card" style="margin-top:32px;">
+        <h2 style="margin:0 0 12px;font-size:1.2rem;color:#09132b;">全站 9 份原始资料索引清单</h2>
+        <div class="ak-table-wrap">
+          <table class="ak-table">
+            <thead>
+              <tr><th>编号</th><th>资料名称</th><th>版本</th><th>日期</th><th>体积</th><th>状态</th></tr>
+            </thead>
+            <tbody>
+              {sources.map((s) => (
+                <tr>
+                  <td><code>{s.sourceId}</code></td>
+                  <td><strong>{s.title}</strong></td>
+                  <td>{s.version}</td>
+                  <td>{s.date}</td>
+                  <td class="ak-num">{(s.bytes / 1024).toFixed(1)} KB</td>
+                  <td><span class="ak-pill ak-pill-emerald">{s.auditStatus}</span></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

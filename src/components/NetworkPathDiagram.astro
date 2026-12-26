@@ -1,0 +1,74 @@
+---
+export interface Props {
+  title?: string;
+}
+
+const { title = 'IEPL / IPLC 专线与普通公网中转路径对比（通用技术原理示意）' } = Astro.props;
+---
+<figure class="ak-obs-frame" style="margin:0;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;">
+    <div>
+      <div style="font-size:0.75rem;font-weight:700;color:#7dd3fc;letter-spacing:0.06em;text-transform:uppercase;">NETWORK PATH OBSERVATORY · 技术原理示意</div>
+      <h2 style="margin:4px 0 0;font-size:1.08rem;color:#f8fafc;border:none;padding:0;">{title}</h2>
+    </div>
+    <span style="padding:4px 10px;border-radius:999px;background:rgba(160,170,188,0.16);border:1px solid #334155;color:#cbd5e1;font-size:0.75rem;font-weight:700;">
+      数据属性：illustration（通用原理，非任何单一品牌物理拓扑）
+    </span>
+  </div>
+
+  <div class="ak-obs-panel" style="overflow-x:auto;">
+    <svg viewBox="0 0 860 220" fill="none" style="min-width:640px;width:100%;display:block;" role="img" aria-label="普通公网直连与专线转发机制原理对比图">
+      <!-- Dedicated Path Row -->
+      <text x="16" y="34" fill="#54C6A0" font-size="12" font-weight="700">路径 A｜专线转发架构示意（如 IEPL / IPLC 内网通道机制）</text>
+      <rect x="16" y="48" width="136" height="46" rx="12" fill="#1E2B40" stroke="#54C6A0" stroke-width="1.5" />
+      <text x="84" y="68" text-anchor="middle" fill="#F1F5F9" font-size="12" font-weight="700">用户终端设备</text>
+      <text x="84" y="84" text-anchor="middle" fill="#B3C0D1" font-size="10">本地客户端 / 协议封装</text>
+
+      <line x1="152" y1="71" x2="210" y2="71" stroke="#8CA9D6" stroke-width="2" />
+      <polygon points="210,71 202,66 202,76" fill="#8CA9D6" />
+
+      <rect x="212" y="48" width="152" height="46" rx="12" fill="#1E2B40" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="288" y="68" text-anchor="middle" fill="#F1F5F9" font-size="12" font-weight="700">本地/BGP 入口节点</text>
+      <text x="288" y="84" text-anchor="middle" fill="#B3C0D1" font-size="10">三网优化接入（按品牌配置）</text>
+
+      <line x1="364" y1="71" x2="452" y2="71" stroke="#54C6A0" stroke-width="2.6" />
+      <polygon points="452,71 444,66 444,76" fill="#54C6A0" />
+      <text x="408" y="62" text-anchor="middle" fill="#54C6A0" font-size="10" font-weight="700">内网专线通道</text>
+
+      <rect x="454" y="48" width="160" height="46" rx="12" fill="#1E2B40" stroke="#54C6A0" stroke-width="1.5" />
+      <text x="534" y="68" text-anchor="middle" fill="#F1F5F9" font-size="12" font-weight="700">海外落地出口节点</text>
+      <text x="534" y="84" text-anchor="middle" fill="#B3C0D1" font-size="10">HK / JP / SG / US 等</text>
+
+      <line x1="614" y1="71" x2="674" y2="71" stroke="#8CA9D6" stroke-width="2" />
+      <polygon points="674,71 666,66 666,76" fill="#8CA9D6" />
+
+      <rect x="676" y="48" width="164" height="46" rx="12" fill="#1E2B40" stroke="#A78BFA" stroke-width="1.5" />
+      <text x="758" y="68" text-anchor="middle" fill="#F1F5F9" font-size="12" font-weight="700">目标应用 / 服务</text>
+      <text x="758" y="84" text-anchor="middle" fill="#B3C0D1" font-size="10">AI / 流媒体 / 跨区办公</text>
+
+      <!-- Public Internet Row -->
+      <text x="16" y="134" fill="#E7B96B" font-size="12" font-weight="700">路径 B｜常规公网传输示意（易受晚高峰国际出口拥塞波动影响）</text>
+      <rect x="16" y="148" width="136" height="46" rx="12" fill="#1E2B40" stroke="#334155" stroke-width="1.5" />
+      <text x="84" y="175" text-anchor="middle" fill="#F1F5F9" font-size="12" font-weight="700">用户终端设备</text>
+
+      <line x1="152" y1="171" x2="296" y2="171" stroke="#E7B96B" stroke-width="2" stroke-dasharray="6 6" />
+      <polygon points="296,171 288,166 288,176" fill="#E7B96B" />
+      <text x="224" y="162" text-anchor="middle" fill="#E7B96B" font-size="10">公共互联网国际跳点</text>
+
+      <rect x="298" y="148" width="236" height="46" rx="12" fill="#1E2B40" stroke="#E7B96B" stroke-width="1.5" stroke-dasharray="4 4" />
+      <text x="416" y="168" text-anchor="middle" fill="#F1F5F9" font-size="12" font-weight="700">公网国际骨干路由（易拥塞）</text>
+      <text x="416" y="184" text-anchor="middle" fill="#B3C0D1" font-size="10">晚高峰可能出现延迟抬升与抖动</text>
+
+      <line x1="534" y1="171" x2="674" y2="171" stroke="#8CA9D6" stroke-width="2" stroke-dasharray="6 6" />
+      <polygon points="674,171 666,166 666,176" fill="#8CA9D6" />
+
+      <rect x="676" y="148" width="164" height="46" rx="12" fill="#1E2B40" stroke="#334155" stroke-width="1.5" />
+      <text x="758" y="175" text-anchor="middle" fill="#F1F5F9" font-size="12" font-weight="700">目标应用 / 服务</text>
+    </svg>
+  </div>
+
+  <figcaption style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:12px;font-size:0.79rem;color:#b3c0d1;">
+    <span>说明：实线示意专线级转发逻辑，虚线示意常规公网路径；各品牌具体节点是否全程专线及其入口城市须以独立实测为准，本图不构成对任何品牌实际拓扑的背书。</span>
+    <span style="opacity:0.65;">整理/制图：机场King · jichangking.blog</span>
+  </figcaption>
+</figure>

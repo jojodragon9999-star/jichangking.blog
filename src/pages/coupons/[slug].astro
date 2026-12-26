@@ -1,0 +1,228 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CouponVault from '../../components/CouponVault';
+import { SITE_CONFIG, brands, coupons, getLeadBrand, getPlansByBrandId, getConflictsByBrandId } from '../../lib/data';
+
+export function getStaticPaths() {
+  return [
+    { params: { slug: 'trusted-cloud' } },
+    { params: { slug: 'brands' } },
+  ];
+}
+
+const { slug } = Astro.params;
+const lead = getLeadBrand();
+const leadPlans = getPlansByBrandId(lead.brandId);
+const leadCoupons = coupons.filter((c) => c.brandId === 'trusted-cloud');
+const leadConflicts = getConflictsByBrandId('trusted-cloud');
+const isLead = slug === 'trusted-cloud';
+
+const leadFaqs = [
+  {
+    question: '可信云优惠码 kexin888 到底打几折？',
+    answer:
+      '原始资料（SRC-02/SRC-03）明确提供了优惠码 kexin888，但未写死固定折扣百分比。遵循机场King 零虚构红线，本站绝不凭空编造“8 折”或“9 折”，请在结账页点击“验证”实时查看当期活动抵扣金额。',
+  },
+  {
+    question: '为什么在老资料里还看到过 xinyun888 这个优惠码？',
+    answer:
+      '《主推可信云品牌信息》文档顶部记录元旦优惠码 kexin888，尾部出现新人优惠码 xinyun888，属于不同活动档期的历史版本并存。本站以 kexin888 为首选核验码，如提示不适用可在官网公告核实或尝试核验 xinyun888。',
+  },
+  {
+    question: '可信云轻量不限时包（¥50 / 50GB）能叠加优惠码吗？',
+    answer:
+      '不能。两份原始资料均明确写明「轻量不限时包：50GB、一次性购买、永久有效；不参与活动」。若想测试优惠码，请选择年费小礼包或基础/标准/专业/旗舰周期套餐。',
+  },
+  {
+    question: '在可信云结账页输入 kexin888 提示无效怎么办？',
+    answer:
+      '按四步排查：① 检查首尾是否多复制了空格，确保全小写 kexin888；② 确认所选商品不是明确排除的「轻量不限时包」；③ 检查是否已点输入框右侧的“验证”按钮；④ 查看官网用户中心公告栏，确认当期节日活动是否更换了新码。',
+  },
+];
+
+const jsonLd = isLead
+  ? [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: leadFaqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
+      },
+    ]
+  : undefined;
+---
+<BaseLayout
+  title={isLead ? '可信云优惠码 kexin888 使用指南、6档适用对照与版本冲突核验' : '34 家机场品牌优惠码与折扣状态完整汇总表'}
+  description={
+    isLead
+      ? '全面核验可信云优惠码 kexin888 与历史新人码 xinyun888 差异、基础版 ¥20/¥25 价格冲突、轻量不限时包排除条款、结账验证步骤及常见问题排查。'
+      : '一表查阅全站 34 家机场品牌优惠码、标注折数（78折/8折/9折）、排除年付小包条款及待核实状态。'
+  }
+  canonicalPath={`/coupons/${slug}/`}
+  jsonLd={jsonLd}
+>
+  <section style="background:var(--ak-grad-hero);color:#f8fafc;padding:44px 0 52px;">
+    <div class="ak-container">
+      <nav class="ak-breadcrumb" aria-label="面包屑导航" style="color:#94a3b8;">
+        <a href="/" style="color:#bae6fd;">首页</a><span>/</span><a href="/coupons/" style="color:#bae6fd;">优惠活动</a><span>/</span><span style="color:#e2e8f0;">{isLead ? '可信云优惠码' : '全品牌折扣表'}</span>
+      </nav>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        <span class="ak-pill ak-pill-dark">{isLead ? '第一商业主推优惠核验专题' : '34 品牌折扣矩阵'}</span>
+        <span class="ak-pill ak-pill-dark">核验日期：{SITE_CONFIG.updatedAt}</span>
+      </div>
+      <h1 style="margin:0 0 12px;font-size:clamp(1.65rem,3.2vw,2.45rem);color:#ffffff;">
+        {isLead ? '可信云优惠码 kexin888 完整核验、结账步骤与冲突说明' : '34 家机场品牌优惠码与折扣条件总表'}
+      </h1>
+      <p style="margin:0;color:#cbd5e1;max-width:780px;">
+        {isLead
+          ? '一站式核对可信云当前优惠码 kexin888、历史新人码 xinyun888 冲突留痕、轻量不限时包排除规则以及 6 档套餐实付核对流程，拒绝虚构固定折数。'
+          : '全库 34 家品牌逐一列示优惠码状态：区分资料标注 78 折/8 折/9 折、待结账页核验、存在 OCR 冲突与暂无优惠码四类状态。'}
+      </p>
+    </div>
+  </section>
+
+  <section class="ak-section">
+    <div class="ak-container" style="max-width:1040px;">
+      {isLead ? (
+        <div style="display:flex;flex-direction:column;gap:24px;">
+          <div class="ak-answer-first" style="margin:0;">
+            <div style="font-size:0.78rem;font-weight:800;color:var(--ak-glacier-deep);margin-bottom:6px;">ANSWER-FIRST 核心结论</div>
+            <p style="margin:0;color:#09132b;">
+              可信云当前主基准优惠码为 <code>kexin888</code>（另在早期补充资料中出现过新人码 <code>xinyun888</code>），适用于周期套餐结账页实时验证，<strong>轻量不限时包（¥50/50GB）明确不参与活动</strong>。因原始资料未写死折数，请复制后前往官网结账页点击“验证”以实付金额为准，同时复核基础版当前标价为 ¥25 还是历史 ¥20。
+            </p>
+          </div>
+
+          <CouponVault client:load brandId="trusted-cloud" />
+
+          <div class="ak-card ak-prose">
+            <h2>一、可信云优惠码结账填写与四步核验流程</h2>
+            <p>
+              为了确保您顺利应用优惠并避免“未点验证直接按原价下单”的常见失误，请按以下四步操作：
+            </p>
+            <ol>
+              <li><strong>通过官方推广注册入口开户：</strong>点击 <a href={lead.affiliateUrl!} target="_blank" rel="nofollow sponsored noopener">可信云官方注册页</a>，使用独立邮箱与独立高强度密码完成注册并登录控制台。</li>
+              <li><strong>选择合规适用套餐并核对原价：</strong>进入商店挑选目标周期档位（新手首次强烈建议优先单月「基础版 Basic 150GB/月」试水本地晚高峰；学生轻度老用户可选「年费小礼包 ¥96/年」）。注意避开明确标注不参与活动的「轻量不限时包」。</li>
+              <li><strong>粘贴优惠码并点击「验证」：</strong>在订单确认页找到“优惠券 / Promo Code”输入框，粘贴 <code>kexin888</code>（注意去掉首尾多余空格），<strong>务必点击输入框右侧的「验证」按钮</strong>，不要直接跳去扫码支付。</li>
+              <li><strong>确认实付总额与支付方式：</strong>核对页面是否出现明确的“优惠抵扣”明细以及最终应付金额，随后使用支付宝、微信支付或 USDT 完成结算；付款后若 2 分钟未到账，刷新“我的订单”再联系工单，切勿重复付款。</li>
+            </ol>
+
+            <h2>二、可信云 6 档套餐优惠适用性与每 GB 成本对照表</h2>
+            <table>
+              <thead>
+                <tr><th>套餐名称</th><th>参考标价</th><th>标称流量</th><th>付费周期</th><th>名义每 GB</th><th>活动参与情况（资料描述）</th></tr>
+              </thead>
+              <tbody>
+                {leadPlans.map((p) => (
+                  <tr>
+                    <td><strong>{p.planName}</strong></td>
+                    <td class="ak-num">¥{p.price}</td>
+                    <td class="ak-num">{p.trafficRaw}</td>
+                    <td>{p.billingLabel}</td>
+                    <td class="ak-num">{p.nominalCnyPerGb ? `¥${p.nominalCnyPerGb.toFixed(4)}/GB` : '待核实'}</td>
+                    <td>{p.planName.includes('不限时') ? '资料明确标注：不参与活动' : '以结账页输入 kexin888 实时验证为准'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+
+            <h2>三、已登记的两项版本冲突透明说明（绝不静默覆盖）</h2>
+            <table>
+              <thead>
+                <tr><th>冲突编号</th><th>涉及字段</th><th>资料版本 A</th><th>资料版本 B</th><th>机场King 处理策略</th></tr>
+              </thead>
+              <tbody>
+                {leadConflicts.map((cf) => (
+                  <tr>
+                    <td><code>{cf.conflictId}</code></td>
+                    <td><strong>{cf.field}</strong></td>
+                    <td>{cf.versionA}</td>
+                    <td>{cf.versionB}</td>
+                    <td>{cf.resolution}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+
+            <h2>四、优惠码失效自查与 1v1 竞品对比延伸</h2>
+            <p>
+              如果在结账页测试 <code>kexin888</code> 发现已过期或未生效，请先检查官网首页公告栏当期最新节日码；同时不要只为了追逐折扣码而忽略底层需求——如果您最看重的是 Clash/Shadowrocket 第三方通用订阅与全节点 1x 倍率，可信云依然具备独特架构优势；如果您更偏好明确标注 8 折或 9 折的专属客户端竞品，可直接通过以下四篇 1v1 深度对比快速决断：
+            </p>
+            <div class="ak-grid-2" style="gap:10px;margin:16px 0;">
+              <a href="/compare/trusted-cloud-vs-weifeng/" class="ak-card" style="padding:14px;border-radius:12px;">
+                <strong>可信云 vs 微风网络（weifengse 9折）→</strong>
+                <div style="font-size:0.8rem;color:#475569;margin-top:4px;">对比第三方订阅开放度与 1200GB 低单价</div>
+              </a>
+              <a href="/compare/trusted-cloud-vs-muwang/" class="ak-card" style="padding:14px;border-radius:12px;">
+                <strong>可信云 vs 暮光加速（mm88 8折）→</strong>
+                <div style="font-size:0.8rem;color:#475569;margin-top:4px;">对比全 IEPL 1x 与 BGP 8 折月付梯度</div>
+              </a>
+              <a href="/compare/trusted-cloud-vs-feimao/" class="ak-card" style="padding:14px;border-radius:12px;">
+                <strong>可信云 vs 飞猫云（flycatess 8折）→</strong>
+                <div style="font-size:0.8rem;color:#475569;margin-top:4px;">对比专线透明度与 ¥84 年付门槛</div>
+              </a>
+              <a href="/compare/trusted-cloud-vs-dalaoyun/" class="ak-card" style="padding:14px;border-radius:12px;">
+                <strong>可信云 vs 大佬云（dly88 8折）→</strong>
+                <div style="font-size:0.8rem;color:#475569;margin-top:4px;">对比 6 档全表与约 ¥19.99 起步档</div>
+              </a>
+            </div>
+            <p style="font-size:0.86rem;color:#64748b;">
+              进一步查阅可信云 20 项完整深度评测与节点/单价可视化图表，请返回 <a href="/brands/trusted-cloud/">可信云万字深度评测主页面</a>。{SITE_CONFIG.affiliateDisclosure}
+            </p>
+          </div>
+
+          <section>
+            <h2 style="margin:0 0 14px;font-size:1.25rem;color:#09132b;">可信云优惠码常见问题（FAQ）</h2>
+            {leadFaqs.map((f) => (
+              <details class="ak-faq-item">
+                <summary>
+                  <span>{f.question}</span>
+                  <span aria-hidden="true" style="color:var(--ak-glacier-deep);">+</span>
+                </summary>
+                <div class="ak-faq-body">{f.answer}</div>
+              </details>
+            ))}
+          </section>
+        </div>
+      ) : (
+        <div class="ak-card">
+          <div class="ak-table-wrap">
+            <table class="ak-table">
+              <thead>
+                <tr>
+                  <th>品牌</th>
+                  <th>优惠码</th>
+                  <th>资料标注折扣</th>
+                  <th>排除条件 / 冲突说明</th>
+                  <th>详情与入口</th>
+                </tr>
+              </thead>
+              <tbody>
+                {brands.map((b) => (
+                  <tr>
+                    <td><a href={`/brands/${b.slug}/`} style="font-weight:700;color:#09132b;">{b.brandName}</a></td>
+                    <td>
+                      {b.couponCode ? <code>{b.couponCode}</code> : b.couponStatus === 'CONFLICT' ? <span class="ak-pill ak-pill-rose">识别冲突</span> : <span style="color:#94a3b8;">暂无记录</span>}
+                    </td>
+                    <td>{b.couponDiscountLabel || '—'}</td>
+                    <td style="font-size:0.82rem;">{b.couponConditions || '暂无公开优惠条款'}</td>
+                    <td>
+                      <div style="display:flex;gap:6px;">
+                        <a href={`/brands/${b.slug}/`} class="ak-btn ak-btn-secondary ak-btn-sm">评测</a>
+                        {b.affiliateUrl && (
+                          <a href={b.affiliateUrl} target="_blank" rel="nofollow sponsored noopener" class="ak-btn ak-btn-primary ak-btn-sm">官网</a>
+                        )}
+                      </div>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>
